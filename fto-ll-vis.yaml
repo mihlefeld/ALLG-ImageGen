@@ -1,0 +1,48 @@
+colors:
+  W: white
+  R: red
+  G: green
+  P: purple
+  Z: gray
+  O: orange
+  B: blue
+  Y: yellow
+svg: |
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100.0 88.02371541501977">
+  <style>
+  polygon { stroke: black; stroke-width: 0.5px; stroke-linejoin: round;}
+  </style>
+  <polygon fill='{{ colors[pieces['WRGP'][0][(-pieces['WRGP'][1]) % 4]] | to_hex }}' points='49.94 57.06 59.90 48.16 40.10 48.16'/>
+  <polygon fill='{{ colors[pieces['WRGP'][0][(-pieces['WRGP'][1] + 1) % 4]] | to_hex }}' points='49.94 57.06 59.90 48.16 59.90 65.95'/>
+  <polygon fill='{{ colors[pieces['WRGP'][0][(-pieces['WRGP'][1] + 2) % 4]] | to_hex }}' points='49.94 57.06 40.10 65.95 59.90 65.95'/>
+  <polygon fill='{{ colors[pieces['WRGP'][0][(-pieces['WRGP'][1] + 3) % 4]] | to_hex }}' points='49.94 57.06 40.10 48.16 40.10 65.95'/>
+  <polygon fill='{{ colors[pieces['P2'][0][pieces['P2'][1]]] | to_hex }}' points='40.10 65.95 40.10 48.16 27.41 44.01'/>
+  <polygon fill='{{ colors[pieces['WP'][0][(pieces['WP'][1] + 1) % 2]] | to_hex }}' points='40.10 48.16 27.41 44.01 30.26 31.09'/>
+  <polygon fill='{{ colors[pieces['P1'][0][pieces['P1'][1]]] | to_hex }}' points='27.41 44.01 30.26 31.09 14.84 22.19'/>
+  <polygon fill='{{ colors[pieces['WPOB'][0][-pieces['WPOB'][1]]] | to_hex }}' points='40.10 13.89 27.41 18.04 30.26 31.09'/>
+  <polygon fill='{{ colors[pieces['WPOB'][0][(-pieces['WPOB'][1] + 1) % 4]] | to_hex }}' points='30.26 31.09 14.84 22.19 27.41 18.04'/>
+  <polygon fill='{{ colors[pieces['WPOB'][0][(-pieces['WPOB'][1] + 2) % 4]] | to_hex }}' points='27.41 18.04 14.84 22.19 24.68 5.00'/>
+  <polygon fill='{{ colors[pieces['WPOB'][0][(-pieces['WPOB'][1] + 3) % 4]] | to_hex }}' points='27.41 18.04 24.68 5.00 40.10 13.89'/>
+  <polygon fill='{{ colors[pieces['B2'][0][pieces['B2'][1]]] | to_hex }}' points='24.68 5.00 40.10 13.89 49.94 5.00'/>
+  <polygon fill='{{ colors[pieces['WB'][0][(pieces['WB'][1] + 1) % 2]] | to_hex }}' points='59.90 13.89 40.10 13.89 49.94 5.00'/>
+  <polygon fill='{{ colors[pieces['B1'][0][pieces['B1'][1]]] | to_hex }}' points='59.90 13.89 49.94 5.00 75.32 5.00'/>
+  <polygon fill='{{ colors[pieces['WBZR'][0][pieces['WBZR'][1]]] | to_hex }}' points='69.74 31.09 59.90 13.89 72.47 18.04'/>
+  <polygon fill='{{ colors[pieces['WBZR'][0][(pieces['WBZR'][1] + 1) % 4]] | to_hex }}' points='72.47 18.04 59.90 13.89 75.32 5.00'/>
+  <polygon fill='{{ colors[pieces['WBZR'][0][(pieces['WBZR'][1] + 2) % 4]] | to_hex }}' points='72.47 18.04 75.32 5.00 85.16 22.19'/>
+  <polygon fill='{{ colors[pieces['WBZR'][0][(pieces['WBZR'][1] + 3) % 4]] | to_hex }}' points='69.74 31.09 72.47 18.04 85.16 22.19'/>
+  <polygon fill='{{ colors[pieces['R2'][0][pieces['R2'][1]]] | to_hex }}' points='69.74 31.09 85.16 22.19 72.47 44.01'/>
+  <polygon fill='{{ colors[pieces['WR'][0][(pieces['WR'][1] + 1) % 2]] | to_hex }}' points='59.90 48.16 69.74 31.09 72.47 44.01'/>
+  <polygon fill='{{ colors[pieces['R1'][0][pieces['R1'][1]]] | to_hex }}' points='59.90 48.16 72.47 44.01 59.90 65.95'/>
+  <polygon fill='#222' points='40.10 65.95 59.90 65.95 49.94 74.84'/>
+  <polygon fill='#222' points='14.84 22.19 24.68 5.00 12.11 9.15'/>
+  <polygon fill='#222' points='75.32 5.00 85.16 22.19 87.89 9.15'/>
+  <polygon fill='{{ colors[pieces['W3'][0][pieces['W3'][1]]] | to_hex }}' points='49.94 31.09 59.90 48.16 40.10 48.16'/>
+  <polygon fill='{{ colors[pieces['WP'][0][pieces['WP'][1]]] | to_hex }}' points='49.94 31.09 30.26 31.09 40.10 48.16'/>
+  <polygon fill='{{ colors[pieces['W1'][0][pieces['W1'][1]]] | to_hex }}' points='49.94 31.09 40.10 13.89 30.26 31.09'/>
+  <polygon fill='{{ colors[pieces['WB'][0][pieces['WB'][1]]] | to_hex }}' points='49.94 31.09 59.90 13.89 40.10 13.89'/>
+  <polygon fill='{{ colors[pieces['W2'][0][pieces['W2'][1]]] | to_hex }}' points='49.94 31.09 59.90 13.89 69.74 31.09'/>
+  <polygon fill='{{ colors[pieces['WR'][0][pieces['WR'][1]]] | to_hex }}' points='59.90 48.16 49.94 31.09 69.74 31.09'/>
+  <polygon fill='#222' points='59.90 65.95 49.94 74.84 40.10 65.95 49.94 83.02'/>
+  <polygon fill='#222' points='14.84 22.19 12.11 9.15 24.68 5.00 5.00 5.00'/>
+  <polygon fill='#222' points='85.16 22.19 87.89 9.15 75.32 5.00 95.00 5.00'/>
+  </svg>

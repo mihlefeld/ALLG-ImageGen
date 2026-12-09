@@ -1,0 +1,44 @@
+name: FTO LL
+vis: fto-ll-vis.yaml
+puzzle: fto.yaml
+metadata:
+  trainerTitle: FTO LL Trainer
+  maxAlgsPerRow: 12
+  preRotations: 
+    - ""
+  postRotations: 
+    - ""
+  preMoves:
+    - U
+    - U'
+  postMoves: 
+    - U
+    - U'
+  includeName: true
+  includeImage: true
+  selectionArrayKey: "ftollSelection"
+  timesArrayKey: ""
+solver:
+  equivalences: |
+    {Y1 Y2 Y3}
+    {W1 W2 W3}
+    {G2 G3}
+    {P1 P2}
+    {R1 R2}
+    {B1 B2}
+    {O2 O3}
+    {Z2 Z3}
+    {W R G P O B Z Y}
+  prune: 8
+  search: 8
+  subgroup: R U L B BR
+parser:
+  document_format: allg-csv
+  notation: fto-bracket
+  source_link:
+  source_path: "data/FTO/LL/ftoll.csv"
+  refrot:
+    rotsets:
+      - ["", "t xl ", "t' ", "t ", "xr ", "xr' t ", "xl ", "xr' "]
+      - ["", "y", "y'"]
+    reference: YZBO

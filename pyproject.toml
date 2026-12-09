@@ -14,6 +14,7 @@ dependencies = [
     "typer",
     "rich",
     "jinja2",
+    "pydantic>=2",
     "odfpy",
     "polars>=2.1.0",
     "isort>=9.0.2",
