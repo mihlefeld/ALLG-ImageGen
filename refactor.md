@@ -95,7 +95,7 @@ The proposed `sticker_color(position, sticker_index)` helper:
 5. Returns a color name for use with `to_hex`:
 
 ```jinja2
-{{ 'WRGP' | sticker_color(0) | to_hex }}
+{{ 'WRGP' | sticker_color_hex(0) }}
 ```
 
 This helper should be validated against the piece-aware portion of the old `BaseColorizer.get_sticker_colors_from_cube()` behavior before it is used to simplify migrations. Fixed-position overrides remain template concerns. While that behavior is still being proven, migrated templates may retain explicit `pieces[...]` expressions like the FTO LL template.

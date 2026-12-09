@@ -145,8 +145,12 @@ class Visualizer:
     def render(self, cube: Cube | None = None) -> str:
         rendered_cube = (cube or self.cube).clone()
         environment = self._environment.overlay()
-        environment.filters["sticker_color"] = self._sticker_color_filter(
-            rendered_cube
+        sticker_color = self._sticker_color_filter(rendered_cube)
+        environment.filters["sticker_color"] = sticker_color
+        environment.filters["sticker_color_hex"] = (
+            lambda position, sticker_index: self.to_hex(
+                sticker_color(position, sticker_index)
+            )
         )
         environment.filters["has_sticker"] = self._has_sticker_filter(
             rendered_cube

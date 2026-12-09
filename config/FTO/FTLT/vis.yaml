@@ -38,69 +38,69 @@ svg: |
   <style>
   polygon { stroke: black; stroke-width: 0.5px; stroke-linejoin: round;}
   </style>
-  {% if 'YZBO' | has_sticker(0) %}<polygon fill='{{ 'YZBO' | sticker_color(0) | to_hex }}' points='12.52 75.75 23.63 82.18 34.73 75.75'/>{% endif %}
-  {% if 'Y3' | has_sticker(0) %}<polygon fill='{{ 'Y3' | sticker_color(0) | to_hex }}' points='45.87 82.17 34.73 75.75 23.63 82.18'/>{% endif %}
-  {% if 'ZY' | has_sticker(1) %}<polygon fill='{{ 'ZY' | sticker_color(1) | to_hex }}' points='34.73 75.75 45.87 82.17 56.96 75.75'/>{% endif %}
-  {% if 'Y2' | has_sticker(0) %}<polygon fill='{{ 'Y2' | sticker_color(0) | to_hex }}' points='68.08 82.17 56.96 75.75 45.87 82.17'/>{% endif %}
-  {% if 'YGRZ' | has_sticker(0) %}<polygon fill='{{ 'YGRZ' | sticker_color(0) | to_hex }}' points='56.96 75.75 68.08 82.17 79.19 75.75'/>{% endif %}
-  {% if 'OY' | has_sticker(1) %}<polygon fill='{{ 'OY' | sticker_color(1) | to_hex }}' points='23.63 82.18 34.76 88.59 45.87 82.17'/>{% endif %}
-  {% if 'Y1' | has_sticker(0) %}<polygon fill='{{ 'Y1' | sticker_color(0) | to_hex }}' points='56.96 88.59 45.87 82.17 34.76 88.59'/>{% endif %}
-  {% if 'GY' | has_sticker(1) %}<polygon fill='{{ 'GY' | sticker_color(1) | to_hex }}' points='45.87 82.17 56.96 88.59 68.08 82.17'/>{% endif %}
-  {% if 'YOPG' | has_sticker(0) %}<polygon fill='{{ 'YOPG' | sticker_color(0) | to_hex }}' points='34.76 88.59 45.85 95.00 56.96 88.59'/>{% endif %}
-  {% if 'WPOB' | has_sticker(3) %}<polygon fill='{{ 'WPOB' | sticker_color(3) | to_hex }}' points='16.13 17.80 5.00 24.24 5.00 37.07'/>{% endif %}
-  {% if 'B2' | has_sticker(0) %}<polygon fill='{{ 'B2' | sticker_color(0) | to_hex }}' points='5.00 37.07 16.12 30.65 16.13 17.80'/>{% endif %}
-  {% if 'WB' | has_sticker(1) %}<polygon fill='{{ 'WB' | sticker_color(1) | to_hex }}' points='27.22 11.41 16.13 17.80 16.12 30.65'/>{% endif %}
-  {% if 'B1' | has_sticker(0) %}<polygon fill='{{ 'B1' | sticker_color(0) | to_hex }}' points='16.12 30.65 27.23 24.24 27.22 11.41'/>{% endif %}
-  {% if 'WBZR' | has_sticker(1) %}<polygon fill='{{ 'WBZR' | sticker_color(1) | to_hex }}' points='38.33 5.00 27.22 11.41 27.23 24.24'/>{% endif %}
-  {% if 'OB' | has_sticker(1) %}<polygon fill='{{ 'OB' | sticker_color(1) | to_hex }}' points='16.12 30.65 5.00 37.07 5.00 49.90'/>{% endif %}
+  {% if 'YZBO' | has_sticker(0) %}<polygon fill='{{ 'YZBO' | sticker_color_hex(0) }}' points='12.52 75.75 23.63 82.18 34.73 75.75'/>{% endif %}
+  {% if 'Y3' | has_sticker(0) %}<polygon fill='{{ 'Y3' | sticker_color_hex(0) }}' points='45.87 82.17 34.73 75.75 23.63 82.18'/>{% endif %}
+  {% if 'ZY' | has_sticker(1) %}<polygon fill='{{ 'ZY' | sticker_color_hex(1) }}' points='34.73 75.75 45.87 82.17 56.96 75.75'/>{% endif %}
+  {% if 'Y2' | has_sticker(0) %}<polygon fill='{{ 'Y2' | sticker_color_hex(0) }}' points='68.08 82.17 56.96 75.75 45.87 82.17'/>{% endif %}
+  {% if 'YGRZ' | has_sticker(0) %}<polygon fill='{{ 'YGRZ' | sticker_color_hex(0) }}' points='56.96 75.75 68.08 82.17 79.19 75.75'/>{% endif %}
+  {% if 'OY' | has_sticker(1) %}<polygon fill='{{ 'OY' | sticker_color_hex(1) }}' points='23.63 82.18 34.76 88.59 45.87 82.17'/>{% endif %}
+  {% if 'Y1' | has_sticker(0) %}<polygon fill='{{ 'Y1' | sticker_color_hex(0) }}' points='56.96 88.59 45.87 82.17 34.76 88.59'/>{% endif %}
+  {% if 'GY' | has_sticker(1) %}<polygon fill='{{ 'GY' | sticker_color_hex(1) }}' points='45.87 82.17 56.96 88.59 68.08 82.17'/>{% endif %}
+  {% if 'YOPG' | has_sticker(0) %}<polygon fill='{{ 'YOPG' | sticker_color_hex(0) }}' points='34.76 88.59 45.85 95.00 56.96 88.59'/>{% endif %}
+  {% if 'WPOB' | has_sticker(3) %}<polygon fill='{{ 'WPOB' | sticker_color_hex(3) }}' points='16.13 17.80 5.00 24.24 5.00 37.07'/>{% endif %}
+  {% if 'B2' | has_sticker(0) %}<polygon fill='{{ 'B2' | sticker_color_hex(0) }}' points='5.00 37.07 16.12 30.65 16.13 17.80'/>{% endif %}
+  {% if 'WB' | has_sticker(1) %}<polygon fill='{{ 'WB' | sticker_color_hex(1) }}' points='27.22 11.41 16.13 17.80 16.12 30.65'/>{% endif %}
+  {% if 'B1' | has_sticker(0) %}<polygon fill='{{ 'B1' | sticker_color_hex(0) }}' points='16.12 30.65 27.23 24.24 27.22 11.41'/>{% endif %}
+  {% if 'WBZR' | has_sticker(1) %}<polygon fill='{{ 'WBZR' | sticker_color_hex(1) }}' points='38.33 5.00 27.22 11.41 27.23 24.24'/>{% endif %}
+  {% if 'OB' | has_sticker(1) %}<polygon fill='{{ 'OB' | sticker_color_hex(1) }}' points='16.12 30.65 5.00 37.07 5.00 49.90'/>{% endif %}
   <polygon fill='#F28E2B' points='5.00 49.90 16.12 43.49 16.12 30.65'/>
-  {% if 'ZB' | has_sticker(1) %}<polygon fill='{{ 'ZB' | sticker_color(1) | to_hex }}' points='27.23 24.24 16.12 30.65 16.12 43.49'/>{% endif %}
-  {% if 'YZBO' | has_sticker(2) %}<polygon fill='{{ 'YZBO' | sticker_color(2) | to_hex }}' points='16.12 43.49 5.00 49.90 5.00 62.73'/>{% endif %}
-  {% if 'WBZR' | has_sticker(3) %}<polygon fill='{{ 'WBZR' | sticker_color(3) | to_hex }}' points='64.48 24.27 64.48 11.41 53.38 5.00'/>{% endif %}
-  {% if 'R2' | has_sticker(0) %}<polygon fill='{{ 'R2' | sticker_color(0) | to_hex }}' points='64.48 11.41 64.48 24.27 75.59 30.64'/>{% endif %}
-  {% if 'WR' | has_sticker(1) %}<polygon fill='{{ 'WR' | sticker_color(1) | to_hex }}' points='75.59 30.64 75.59 17.82 64.48 11.41'/>{% endif %}
-  {% if 'R1' | has_sticker(0) %}<polygon fill='{{ 'R1' | sticker_color(0) | to_hex }}' points='75.59 17.82 75.59 30.64 86.69 37.04'/>{% endif %}
-  {% if 'WRGP' | has_sticker(1) %}<polygon fill='{{ 'WRGP' | sticker_color(1) | to_hex }}' points='86.69 37.04 86.70 24.24 75.59 17.82'/>{% endif %}
-  {% if 'ZR' | has_sticker(1) %}<polygon fill='{{ 'ZR' | sticker_color(1) | to_hex }}' points='75.59 43.49 75.59 30.64 64.48 24.27'/>{% endif %}
+  {% if 'ZB' | has_sticker(1) %}<polygon fill='{{ 'ZB' | sticker_color_hex(1) }}' points='27.23 24.24 16.12 30.65 16.12 43.49'/>{% endif %}
+  {% if 'YZBO' | has_sticker(2) %}<polygon fill='{{ 'YZBO' | sticker_color_hex(2) }}' points='16.12 43.49 5.00 49.90 5.00 62.73'/>{% endif %}
+  {% if 'WBZR' | has_sticker(3) %}<polygon fill='{{ 'WBZR' | sticker_color_hex(3) }}' points='64.48 24.27 64.48 11.41 53.38 5.00'/>{% endif %}
+  {% if 'R2' | has_sticker(0) %}<polygon fill='{{ 'R2' | sticker_color_hex(0) }}' points='64.48 11.41 64.48 24.27 75.59 30.64'/>{% endif %}
+  {% if 'WR' | has_sticker(1) %}<polygon fill='{{ 'WR' | sticker_color_hex(1) }}' points='75.59 30.64 75.59 17.82 64.48 11.41'/>{% endif %}
+  {% if 'R1' | has_sticker(0) %}<polygon fill='{{ 'R1' | sticker_color_hex(0) }}' points='75.59 17.82 75.59 30.64 86.69 37.04'/>{% endif %}
+  {% if 'WRGP' | has_sticker(1) %}<polygon fill='{{ 'WRGP' | sticker_color_hex(1) }}' points='86.69 37.04 86.70 24.24 75.59 17.82'/>{% endif %}
+  {% if 'ZR' | has_sticker(1) %}<polygon fill='{{ 'ZR' | sticker_color_hex(1) }}' points='75.59 43.49 75.59 30.64 64.48 24.27'/>{% endif %}
   <polygon fill='#59A14F' points='75.59 30.64 75.59 43.49 86.71 49.92'/>
-  {% if 'GR' | has_sticker(1) %}<polygon fill='{{ 'GR' | sticker_color(1) | to_hex }}' points='86.71 49.92 86.69 37.04 75.59 30.64'/>{% endif %}
-  {% if 'YGRZ' | has_sticker(2) %}<polygon fill='{{ 'YGRZ' | sticker_color(2) | to_hex }}' points='86.70 62.73 86.71 49.92 75.59 43.49'/>{% endif %}
-  {% if 'WPOB' | has_sticker(1) %}<polygon fill='{{ 'WPOB' | sticker_color(1) | to_hex }}' points='12.67 28.58 23.79 47.83 34.91 28.58'/>{% endif %}
-  {% if 'P1' | has_sticker(0) %}<polygon fill='{{ 'P1' | sticker_color(0) | to_hex }}' points='46.01 47.83 34.91 28.58 23.79 47.83'/>{% endif %}
-  {% if 'WP' | has_sticker(1) %}<polygon fill='{{ 'WP' | sticker_color(1) | to_hex }}' points='34.91 28.58 46.01 47.83 57.12 28.58'/>{% endif %}
-  {% if 'P2' | has_sticker(0) %}<polygon fill='{{ 'P2' | sticker_color(0) | to_hex }}' points='68.23 47.83 57.12 28.58 46.01 47.83'/>{% endif %}
-  {% if 'WRGP' | has_sticker(3) %}<polygon fill='{{ 'WRGP' | sticker_color(3) | to_hex }}' points='57.12 28.58 68.23 47.83 79.34 28.58'/>{% endif %}
-  {% if 'OP' | has_sticker(1) %}<polygon fill='{{ 'OP' | sticker_color(1) | to_hex }}' points='23.79 47.83 34.88 67.07 46.01 47.83'/>{% endif %}
-  {% if 'P3' | has_sticker(0) %}<polygon fill='{{ 'P3' | sticker_color(0) | to_hex }}' points='57.11 67.07 46.01 47.83 34.88 67.07'/>{% endif %}
-  {% if 'GP' | has_sticker(1) %}<polygon fill='{{ 'GP' | sticker_color(1) | to_hex }}' points='46.01 47.83 57.11 67.07 68.23 47.83'/>{% endif %}
-  {% if 'YOPG' | has_sticker(2) %}<polygon fill='{{ 'YOPG' | sticker_color(2) | to_hex }}' points='34.88 67.07 46.00 86.32 57.11 67.07'/>{% endif %}
-  {% if 'WBZR' | has_sticker(0) %}<polygon fill='{{ 'WBZR' | sticker_color(0) | to_hex }}' points='57.11 15.75 45.99 9.34 34.88 15.75'/>{% endif %}
-  {% if 'WB' | has_sticker(0) %}<polygon fill='{{ 'WB' | sticker_color(0) | to_hex }}' points='45.99 22.17 34.88 15.75 23.77 22.17'/>{% endif %}
-  {% if 'W2' | has_sticker(0) %}<polygon fill='{{ 'W2' | sticker_color(0) | to_hex }}' points='34.88 15.75 45.99 22.17 57.11 15.75'/>{% endif %}
-  {% if 'WR' | has_sticker(0) %}<polygon fill='{{ 'WR' | sticker_color(0) | to_hex }}' points='68.21 22.17 57.11 15.75 45.99 22.17'/>{% endif %}
-  {% if 'WPOB' | has_sticker(0) %}<polygon fill='{{ 'WPOB' | sticker_color(0) | to_hex }}' points='34.91 28.58 23.77 22.17 12.67 28.58'/>{% endif %}
-  {% if 'W1' | has_sticker(0) %}<polygon fill='{{ 'W1' | sticker_color(0) | to_hex }}' points='23.77 22.17 34.91 28.58 45.99 22.17'/>{% endif %}
-  {% if 'WP' | has_sticker(0) %}<polygon fill='{{ 'WP' | sticker_color(0) | to_hex }}' points='57.12 28.58 45.99 22.17 34.91 28.58'/>{% endif %}
-  {% if 'W3' | has_sticker(0) %}<polygon fill='{{ 'W3' | sticker_color(0) | to_hex }}' points='45.99 22.17 57.12 28.58 68.21 22.17'/>{% endif %}
-  {% if 'WRGP' | has_sticker(0) %}<polygon fill='{{ 'WRGP' | sticker_color(0) | to_hex }}' points='79.34 28.58 68.21 22.17 57.12 28.58'/>{% endif %}
-  {% if 'WRGP' | has_sticker(2) %}<polygon fill='{{ 'WRGP' | sticker_color(2) | to_hex }}' points='68.23 47.83 79.33 41.41 79.34 28.58'/>{% endif %}
-  {% if 'GP' | has_sticker(0) %}<polygon fill='{{ 'GP' | sticker_color(0) | to_hex }}' points='57.11 67.07 68.22 60.67 68.23 47.83'/>{% endif %}
-  {% if 'G1' | has_sticker(0) %}<polygon fill='{{ 'G1' | sticker_color(0) | to_hex }}' points='79.33 41.41 68.23 47.83 68.22 60.67'/>{% endif %}
-  {% if 'GR' | has_sticker(0) %}<polygon fill='{{ 'GR' | sticker_color(0) | to_hex }}' points='68.22 60.67 79.33 54.25 79.33 41.41'/>{% endif %}
-  {% if 'YOPG' | has_sticker(3) %}<polygon fill='{{ 'YOPG' | sticker_color(3) | to_hex }}' points='46.00 86.32 57.12 79.90 57.11 67.07'/>{% endif %}
-  {% if 'G3' | has_sticker(0) %}<polygon fill='{{ 'G3' | sticker_color(0) | to_hex }}' points='68.22 60.67 57.11 67.07 57.12 79.90'/>{% endif %}
-  {% if 'GY' | has_sticker(0) %}<polygon fill='{{ 'GY' | sticker_color(0) | to_hex }}' points='57.12 79.90 68.22 73.49 68.22 60.67'/>{% endif %}
-  {% if 'G2' | has_sticker(0) %}<polygon fill='{{ 'G2' | sticker_color(0) | to_hex }}' points='79.33 54.25 68.22 60.67 68.22 73.49'/>{% endif %}
-  {% if 'YGRZ' | has_sticker(1) %}<polygon fill='{{ 'YGRZ' | sticker_color(1) | to_hex }}' points='68.22 73.49 79.33 67.07 79.33 54.25'/>{% endif %}
-  {% if 'WPOB' | has_sticker(2) %}<polygon fill='{{ 'WPOB' | sticker_color(2) | to_hex }}' points='12.67 28.58 12.66 41.41 23.79 47.83'/>{% endif %}
-  {% if 'OB' | has_sticker(0) %}<polygon fill='{{ 'OB' | sticker_color(0) | to_hex }}' points='12.66 41.41 12.66 54.24 23.77 60.65'/>{% endif %}
-  {% if 'O1' | has_sticker(0) %}<polygon fill='{{ 'O1' | sticker_color(0) | to_hex }}' points='23.77 60.65 23.79 47.83 12.66 41.41'/>{% endif %}
-  {% if 'OP' | has_sticker(0) %}<polygon fill='{{ 'OP' | sticker_color(0) | to_hex }}' points='23.79 47.83 23.77 60.65 34.88 67.07'/>{% endif %}
-  {% if 'YZBO' | has_sticker(3) %}<polygon fill='{{ 'YZBO' | sticker_color(3) | to_hex }}' points='12.66 54.24 12.66 67.07 23.77 73.49'/>{% endif %}
-  {% if 'O3' | has_sticker(0) %}<polygon fill='{{ 'O3' | sticker_color(0) | to_hex }}' points='23.77 73.49 23.77 60.65 12.66 54.24'/>{% endif %}
-  {% if 'OY' | has_sticker(0) %}<polygon fill='{{ 'OY' | sticker_color(0) | to_hex }}' points='23.77 60.65 23.77 73.49 34.88 79.90'/>{% endif %}
-  {% if 'O2' | has_sticker(0) %}<polygon fill='{{ 'O2' | sticker_color(0) | to_hex }}' points='34.88 79.90 34.88 67.07 23.77 60.65'/>{% endif %}
-  {% if 'YOPG' | has_sticker(1) %}<polygon fill='{{ 'YOPG' | sticker_color(1) | to_hex }}' points='34.88 67.07 34.88 79.90 46.00 86.32'/>{% endif %}
+  {% if 'GR' | has_sticker(1) %}<polygon fill='{{ 'GR' | sticker_color_hex(1) }}' points='86.71 49.92 86.69 37.04 75.59 30.64'/>{% endif %}
+  {% if 'YGRZ' | has_sticker(2) %}<polygon fill='{{ 'YGRZ' | sticker_color_hex(2) }}' points='86.70 62.73 86.71 49.92 75.59 43.49'/>{% endif %}
+  {% if 'WPOB' | has_sticker(1) %}<polygon fill='{{ 'WPOB' | sticker_color_hex(1) }}' points='12.67 28.58 23.79 47.83 34.91 28.58'/>{% endif %}
+  {% if 'P1' | has_sticker(0) %}<polygon fill='{{ 'P1' | sticker_color_hex(0) }}' points='46.01 47.83 34.91 28.58 23.79 47.83'/>{% endif %}
+  {% if 'WP' | has_sticker(1) %}<polygon fill='{{ 'WP' | sticker_color_hex(1) }}' points='34.91 28.58 46.01 47.83 57.12 28.58'/>{% endif %}
+  {% if 'P2' | has_sticker(0) %}<polygon fill='{{ 'P2' | sticker_color_hex(0) }}' points='68.23 47.83 57.12 28.58 46.01 47.83'/>{% endif %}
+  {% if 'WRGP' | has_sticker(3) %}<polygon fill='{{ 'WRGP' | sticker_color_hex(3) }}' points='57.12 28.58 68.23 47.83 79.34 28.58'/>{% endif %}
+  {% if 'OP' | has_sticker(1) %}<polygon fill='{{ 'OP' | sticker_color_hex(1) }}' points='23.79 47.83 34.88 67.07 46.01 47.83'/>{% endif %}
+  {% if 'P3' | has_sticker(0) %}<polygon fill='{{ 'P3' | sticker_color_hex(0) }}' points='57.11 67.07 46.01 47.83 34.88 67.07'/>{% endif %}
+  {% if 'GP' | has_sticker(1) %}<polygon fill='{{ 'GP' | sticker_color_hex(1) }}' points='46.01 47.83 57.11 67.07 68.23 47.83'/>{% endif %}
+  {% if 'YOPG' | has_sticker(2) %}<polygon fill='{{ 'YOPG' | sticker_color_hex(2) }}' points='34.88 67.07 46.00 86.32 57.11 67.07'/>{% endif %}
+  {% if 'WBZR' | has_sticker(0) %}<polygon fill='{{ 'WBZR' | sticker_color_hex(0) }}' points='57.11 15.75 45.99 9.34 34.88 15.75'/>{% endif %}
+  {% if 'WB' | has_sticker(0) %}<polygon fill='{{ 'WB' | sticker_color_hex(0) }}' points='45.99 22.17 34.88 15.75 23.77 22.17'/>{% endif %}
+  {% if 'W2' | has_sticker(0) %}<polygon fill='{{ 'W2' | sticker_color_hex(0) }}' points='34.88 15.75 45.99 22.17 57.11 15.75'/>{% endif %}
+  {% if 'WR' | has_sticker(0) %}<polygon fill='{{ 'WR' | sticker_color_hex(0) }}' points='68.21 22.17 57.11 15.75 45.99 22.17'/>{% endif %}
+  {% if 'WPOB' | has_sticker(0) %}<polygon fill='{{ 'WPOB' | sticker_color_hex(0) }}' points='34.91 28.58 23.77 22.17 12.67 28.58'/>{% endif %}
+  {% if 'W1' | has_sticker(0) %}<polygon fill='{{ 'W1' | sticker_color_hex(0) }}' points='23.77 22.17 34.91 28.58 45.99 22.17'/>{% endif %}
+  {% if 'WP' | has_sticker(0) %}<polygon fill='{{ 'WP' | sticker_color_hex(0) }}' points='57.12 28.58 45.99 22.17 34.91 28.58'/>{% endif %}
+  {% if 'W3' | has_sticker(0) %}<polygon fill='{{ 'W3' | sticker_color_hex(0) }}' points='45.99 22.17 57.12 28.58 68.21 22.17'/>{% endif %}
+  {% if 'WRGP' | has_sticker(0) %}<polygon fill='{{ 'WRGP' | sticker_color_hex(0) }}' points='79.34 28.58 68.21 22.17 57.12 28.58'/>{% endif %}
+  {% if 'WRGP' | has_sticker(2) %}<polygon fill='{{ 'WRGP' | sticker_color_hex(2) }}' points='68.23 47.83 79.33 41.41 79.34 28.58'/>{% endif %}
+  {% if 'GP' | has_sticker(0) %}<polygon fill='{{ 'GP' | sticker_color_hex(0) }}' points='57.11 67.07 68.22 60.67 68.23 47.83'/>{% endif %}
+  {% if 'G1' | has_sticker(0) %}<polygon fill='{{ 'G1' | sticker_color_hex(0) }}' points='79.33 41.41 68.23 47.83 68.22 60.67'/>{% endif %}
+  {% if 'GR' | has_sticker(0) %}<polygon fill='{{ 'GR' | sticker_color_hex(0) }}' points='68.22 60.67 79.33 54.25 79.33 41.41'/>{% endif %}
+  {% if 'YOPG' | has_sticker(3) %}<polygon fill='{{ 'YOPG' | sticker_color_hex(3) }}' points='46.00 86.32 57.12 79.90 57.11 67.07'/>{% endif %}
+  {% if 'G3' | has_sticker(0) %}<polygon fill='{{ 'G3' | sticker_color_hex(0) }}' points='68.22 60.67 57.11 67.07 57.12 79.90'/>{% endif %}
+  {% if 'GY' | has_sticker(0) %}<polygon fill='{{ 'GY' | sticker_color_hex(0) }}' points='57.12 79.90 68.22 73.49 68.22 60.67'/>{% endif %}
+  {% if 'G2' | has_sticker(0) %}<polygon fill='{{ 'G2' | sticker_color_hex(0) }}' points='79.33 54.25 68.22 60.67 68.22 73.49'/>{% endif %}
+  {% if 'YGRZ' | has_sticker(1) %}<polygon fill='{{ 'YGRZ' | sticker_color_hex(1) }}' points='68.22 73.49 79.33 67.07 79.33 54.25'/>{% endif %}
+  {% if 'WPOB' | has_sticker(2) %}<polygon fill='{{ 'WPOB' | sticker_color_hex(2) }}' points='12.67 28.58 12.66 41.41 23.79 47.83'/>{% endif %}
+  {% if 'OB' | has_sticker(0) %}<polygon fill='{{ 'OB' | sticker_color_hex(0) }}' points='12.66 41.41 12.66 54.24 23.77 60.65'/>{% endif %}
+  {% if 'O1' | has_sticker(0) %}<polygon fill='{{ 'O1' | sticker_color_hex(0) }}' points='23.77 60.65 23.79 47.83 12.66 41.41'/>{% endif %}
+  {% if 'OP' | has_sticker(0) %}<polygon fill='{{ 'OP' | sticker_color_hex(0) }}' points='23.79 47.83 23.77 60.65 34.88 67.07'/>{% endif %}
+  {% if 'YZBO' | has_sticker(3) %}<polygon fill='{{ 'YZBO' | sticker_color_hex(3) }}' points='12.66 54.24 12.66 67.07 23.77 73.49'/>{% endif %}
+  {% if 'O3' | has_sticker(0) %}<polygon fill='{{ 'O3' | sticker_color_hex(0) }}' points='23.77 73.49 23.77 60.65 12.66 54.24'/>{% endif %}
+  {% if 'OY' | has_sticker(0) %}<polygon fill='{{ 'OY' | sticker_color_hex(0) }}' points='23.77 60.65 23.77 73.49 34.88 79.90'/>{% endif %}
+  {% if 'O2' | has_sticker(0) %}<polygon fill='{{ 'O2' | sticker_color_hex(0) }}' points='34.88 79.90 34.88 67.07 23.77 60.65'/>{% endif %}
+  {% if 'YOPG' | has_sticker(1) %}<polygon fill='{{ 'YOPG' | sticker_color_hex(1) }}' points='34.88 67.07 34.88 79.90 46.00 86.32'/>{% endif %}
   </svg>
 pre_moves: y'
 post_moves: y

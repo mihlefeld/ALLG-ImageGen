@@ -12,25 +12,25 @@ svg: |
   <style>
   polygon { stroke: black; stroke-width: 0.5px; stroke-linejoin: round;}
   </style>
-  {% if 'ULB' | has_sticker(2) %}<polygon fill='{{ 'ULB' | sticker_color(2) | to_hex }}' points='16.84 5.00 35.79 5.00 38.16 14.47 14.47 14.47'/>{% endif %}
-  {% if 'UB' | has_sticker(1) %}<polygon fill='{{ 'UB' | sticker_color(1) | to_hex }}' points='40.53 5.00 59.47 5.00 61.84 14.47 38.16 14.47'/>{% endif %}
-  {% if 'UBR' | has_sticker(1) %}<polygon fill='{{ 'UBR' | sticker_color(1) | to_hex }}' points='64.21 5.00 83.16 5.00 85.53 14.47 61.84 14.47'/>{% endif %}
-  {% if 'ULB' | has_sticker(1) %}<polygon fill='{{ 'ULB' | sticker_color(1) | to_hex }}' points='5.00 16.84 14.47 14.47 14.47 38.16 5.00 35.79'/>{% endif %}
-  {% if 'ULB' | has_sticker(0) %}<polygon fill='{{ 'ULB' | sticker_color(0) | to_hex }}' points='14.47 14.47 38.16 14.47 38.16 38.16 14.47 38.16'/>{% endif %}
-  {% if 'UB' | has_sticker(0) %}<polygon fill='{{ 'UB' | sticker_color(0) | to_hex }}' points='38.16 14.47 61.84 14.47 61.84 38.16 38.16 38.16'/>{% endif %}
-  {% if 'UBR' | has_sticker(0) %}<polygon fill='{{ 'UBR' | sticker_color(0) | to_hex }}' points='61.84 14.47 85.53 14.47 85.53 38.16 61.84 38.16'/>{% endif %}
-  {% if 'UBR' | has_sticker(2) %}<polygon fill='{{ 'UBR' | sticker_color(2) | to_hex }}' points='85.53 14.47 95.00 16.84 95.00 35.79 85.53 38.16'/>{% endif %}
-  {% if 'UL' | has_sticker(1) %}<polygon fill='{{ 'UL' | sticker_color(1) | to_hex }}' points='5.00 40.53 14.47 38.16 14.47 61.84 5.00 59.47'/>{% endif %}
-  {% if 'UL' | has_sticker(0) %}<polygon fill='{{ 'UL' | sticker_color(0) | to_hex }}' points='14.47 38.16 38.16 38.16 38.16 61.84 14.47 61.84'/>{% endif %}
-  {% if 'U' | has_sticker(0) %}<polygon fill='{{ 'U' | sticker_color(0) | to_hex }}' points='38.16 38.16 61.84 38.16 61.84 61.84 38.16 61.84'/>{% endif %}
-  {% if 'UR' | has_sticker(0) %}<polygon fill='{{ 'UR' | sticker_color(0) | to_hex }}' points='61.84 38.16 85.53 38.16 85.53 61.84 61.84 61.84'/>{% endif %}
-  {% if 'UR' | has_sticker(1) %}<polygon fill='{{ 'UR' | sticker_color(1) | to_hex }}' points='85.53 38.16 95.00 40.53 95.00 59.47 85.53 61.84'/>{% endif %}
-  {% if 'UFL' | has_sticker(2) %}<polygon fill='{{ 'UFL' | sticker_color(2) | to_hex }}' points='5.00 64.21 14.47 61.84 14.47 85.53 5.00 83.16'/>{% endif %}
-  {% if 'UFL' | has_sticker(0) %}<polygon fill='{{ 'UFL' | sticker_color(0) | to_hex }}' points='14.47 61.84 38.16 61.84 38.16 85.53 14.47 85.53'/>{% endif %}
-  {% if 'UF' | has_sticker(0) %}<polygon fill='{{ 'UF' | sticker_color(0) | to_hex }}' points='38.16 61.84 61.84 61.84 61.84 85.53 38.16 85.53'/>{% endif %}
-  {% if 'URF' | has_sticker(0) %}<polygon fill='{{ 'URF' | sticker_color(0) | to_hex }}' points='61.84 61.84 85.53 61.84 85.53 85.53 61.84 85.53'/>{% endif %}
-  {% if 'URF' | has_sticker(1) %}<polygon fill='{{ 'URF' | sticker_color(1) | to_hex }}' points='85.53 61.84 95.00 64.21 95.00 83.16 85.53 85.53'/>{% endif %}
-  {% if 'UFL' | has_sticker(1) %}<polygon fill='{{ 'UFL' | sticker_color(1) | to_hex }}' points='14.47 85.53 38.16 85.53 35.79 95.00 16.84 95.00'/>{% endif %}
-  {% if 'UF' | has_sticker(1) %}<polygon fill='{{ 'UF' | sticker_color(1) | to_hex }}' points='38.16 85.53 61.84 85.53 59.47 95.00 40.53 95.00'/>{% endif %}
-  {% if 'URF' | has_sticker(2) %}<polygon fill='{{ 'URF' | sticker_color(2) | to_hex }}' points='61.84 85.53 85.53 85.53 83.16 95.00 64.21 95.00'/>{% endif %}
+  {% if 'ULB' | has_sticker(2) %}<polygon fill='{{ 'ULB' | sticker_color_hex(2) }}' points='16.84 5.00 35.79 5.00 38.16 14.47 14.47 14.47'/>{% endif %}
+  {% if 'UB' | has_sticker(1) %}<polygon fill='{{ 'UB' | sticker_color_hex(1) }}' points='40.53 5.00 59.47 5.00 61.84 14.47 38.16 14.47'/>{% endif %}
+  {% if 'UBR' | has_sticker(1) %}<polygon fill='{{ 'UBR' | sticker_color_hex(1) }}' points='64.21 5.00 83.16 5.00 85.53 14.47 61.84 14.47'/>{% endif %}
+  {% if 'ULB' | has_sticker(1) %}<polygon fill='{{ 'ULB' | sticker_color_hex(1) }}' points='5.00 16.84 14.47 14.47 14.47 38.16 5.00 35.79'/>{% endif %}
+  {% if 'ULB' | has_sticker(0) %}<polygon fill='{{ 'ULB' | sticker_color_hex(0) }}' points='14.47 14.47 38.16 14.47 38.16 38.16 14.47 38.16'/>{% endif %}
+  {% if 'UB' | has_sticker(0) %}<polygon fill='{{ 'UB' | sticker_color_hex(0) }}' points='38.16 14.47 61.84 14.47 61.84 38.16 38.16 38.16'/>{% endif %}
+  {% if 'UBR' | has_sticker(0) %}<polygon fill='{{ 'UBR' | sticker_color_hex(0) }}' points='61.84 14.47 85.53 14.47 85.53 38.16 61.84 38.16'/>{% endif %}
+  {% if 'UBR' | has_sticker(2) %}<polygon fill='{{ 'UBR' | sticker_color_hex(2) }}' points='85.53 14.47 95.00 16.84 95.00 35.79 85.53 38.16'/>{% endif %}
+  {% if 'UL' | has_sticker(1) %}<polygon fill='{{ 'UL' | sticker_color_hex(1) }}' points='5.00 40.53 14.47 38.16 14.47 61.84 5.00 59.47'/>{% endif %}
+  {% if 'UL' | has_sticker(0) %}<polygon fill='{{ 'UL' | sticker_color_hex(0) }}' points='14.47 38.16 38.16 38.16 38.16 61.84 14.47 61.84'/>{% endif %}
+  {% if 'U' | has_sticker(0) %}<polygon fill='{{ 'U' | sticker_color_hex(0) }}' points='38.16 38.16 61.84 38.16 61.84 61.84 38.16 61.84'/>{% endif %}
+  {% if 'UR' | has_sticker(0) %}<polygon fill='{{ 'UR' | sticker_color_hex(0) }}' points='61.84 38.16 85.53 38.16 85.53 61.84 61.84 61.84'/>{% endif %}
+  {% if 'UR' | has_sticker(1) %}<polygon fill='{{ 'UR' | sticker_color_hex(1) }}' points='85.53 38.16 95.00 40.53 95.00 59.47 85.53 61.84'/>{% endif %}
+  {% if 'UFL' | has_sticker(2) %}<polygon fill='{{ 'UFL' | sticker_color_hex(2) }}' points='5.00 64.21 14.47 61.84 14.47 85.53 5.00 83.16'/>{% endif %}
+  {% if 'UFL' | has_sticker(0) %}<polygon fill='{{ 'UFL' | sticker_color_hex(0) }}' points='14.47 61.84 38.16 61.84 38.16 85.53 14.47 85.53'/>{% endif %}
+  {% if 'UF' | has_sticker(0) %}<polygon fill='{{ 'UF' | sticker_color_hex(0) }}' points='38.16 61.84 61.84 61.84 61.84 85.53 38.16 85.53'/>{% endif %}
+  {% if 'URF' | has_sticker(0) %}<polygon fill='{{ 'URF' | sticker_color_hex(0) }}' points='61.84 61.84 85.53 61.84 85.53 85.53 61.84 85.53'/>{% endif %}
+  {% if 'URF' | has_sticker(1) %}<polygon fill='{{ 'URF' | sticker_color_hex(1) }}' points='85.53 61.84 95.00 64.21 95.00 83.16 85.53 85.53'/>{% endif %}
+  {% if 'UFL' | has_sticker(1) %}<polygon fill='{{ 'UFL' | sticker_color_hex(1) }}' points='14.47 85.53 38.16 85.53 35.79 95.00 16.84 95.00'/>{% endif %}
+  {% if 'UF' | has_sticker(1) %}<polygon fill='{{ 'UF' | sticker_color_hex(1) }}' points='38.16 85.53 61.84 85.53 59.47 95.00 40.53 95.00'/>{% endif %}
+  {% if 'URF' | has_sticker(2) %}<polygon fill='{{ 'URF' | sticker_color_hex(2) }}' points='61.84 85.53 85.53 85.53 83.16 95.00 64.21 95.00'/>{% endif %}
   </svg>

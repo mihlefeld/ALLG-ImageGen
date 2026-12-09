@@ -79,7 +79,7 @@ class VisualizerTest(unittest.TestCase):
         visualizer = Visualizer.from_dict(
             {
                 "colors": {"A": "red", "B": "blue", "C": "green", "D": "yellow"},
-                "svg": "{{ 'ABC' | sticker_color(0) | to_hex }}",
+                "svg": "{{ 'ABC' | sticker_color_hex(0) }}",
             },
             {"name": "test", "def": "A: (ABC ABD)"},
         )
@@ -94,7 +94,7 @@ class VisualizerTest(unittest.TestCase):
             {
                 "colors": {"A": "red", "B": "blue", "C": "green", "D": "yellow"},
                 "piece_overrides": {"ABC": "black"},
-                "svg": "{{ 'ABC' | sticker_color(0) | to_hex }}",
+                "svg": "{{ 'ABC' | sticker_color_hex(0) }}",
             },
             {"name": "test", "def": "A: (ABC ABD)"},
         )
