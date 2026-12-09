@@ -1,20 +1,86 @@
 import re
 import sys
+from pathlib import Path
+from typing import Any
+
+import yaml
+from pydantic import BaseModel, ConfigDict, Field, ValidationError, field_validator
 
 
 def sign(num):
     return 1 if num >= 0 else -1
 
+class CubeConfig(BaseModel):
+    model_config = ConfigDict(extra="forbid", populate_by_name=True)
+
+    name: str = Field(min_length=1)
+    definition: str = Field(min_length=1, alias="def")
+
+    @field_validator("name")
+    @classmethod
+    def validate_name(cls, value: str) -> str:
+        value = value.strip()
+        if not value:
+            raise ValueError("name must not be blank")
+        return value
+
+    @field_validator("definition")
+    @classmethod
+    def validate_definition(cls, value: str) -> str:
+        definitions = [line.strip() for line in value.splitlines() if line.strip()]
+        if not definitions:
+            raise ValueError("def must contain at least one move definition")
+        for definition in definitions:
+            if not re.fullmatch(
+                r"\d*[A-Za-z]+:\s*(?:\([A-Za-z0-9+\- ]+\)\s*)+",
+                definition,
+            ):
+                raise ValueError(f"invalid cube move definition: {definition!r}")
+        return value
+
+
 class Cube:
-    def __init__(self, mdefs) -> None:
-        self.mdefs = mdefs
+    def __init__(self, name: str, definition: str | None = None) -> None:
+        if definition is None:
+            definition = name
+            name = "Cube"
+        config = CubeConfig.model_validate({"name": name, "def": definition})
+        self.name = config.name
+        self.mdefs = config.definition
         self.pieces = {}
         self.moves = {}
         self.max_cycles = {}
-        self.read_move_definitions(mdefs)
+        self.read_move_definitions(self.mdefs)
+
+    @classmethod
+    def from_dict(cls, config: dict[str, Any]) -> "Cube":
+        validated = CubeConfig.model_validate(config)
+        return cls(validated.name, validated.definition)
+
+    @classmethod
+    def from_yaml(cls, path: str | Path) -> "Cube":
+        path = Path(path)
+        try:
+            with path.open(encoding="utf-8") as stream:
+                data = yaml.safe_load(stream)
+        except yaml.YAMLError as exc:
+            raise ValidationError.from_exception_data(
+                "CubeConfig",
+                [
+                    {
+                        "type": "value_error",
+                        "loc": ("yaml",),
+                        "input": str(path),
+                        "ctx": {"error": exc},
+                    }
+                ],
+            ) from exc
+        if not isinstance(data, dict):
+            raise ValueError(f"cube YAML must contain a mapping: {path}")
+        return cls.from_dict(data)
 
     def getName(self) -> str:
-        return "Cube"
+        return self.name
 
     def read_move_definition(self, move):
         cycles = re.findall(r'\([A-Za-z0-9+\- ]+\)', move)
@@ -46,6 +112,8 @@ class Cube:
     def read_move_definitions(self, move_definitions):
         mdefs = move_definitions.split("\n")
         for mdef in mdefs:
+            if not mdef.strip():
+                continue
             self.read_move_definition(mdef)
 
         for move in self.moves:
@@ -117,14 +185,65 @@ class Cube:
         self.reset()
         self.move(moves)
 
-    def inverse(self, moves):
-        moves = re.findall(r"\d?[A-z]+'?\d?'?", moves)
-        inverted_moves = []
-        for move in moves[::-1]:
-            inverted = move[:-1] if move[-1] == "'" else move + "'"
-            inverted_moves.append(inverted)
-        scramble = " ".join(inverted_moves)
+    def _tokenize(self, moves: str) -> list[tuple[str, int]]:
+        pattern = re.compile(
+            r"(?P<move>\d*[A-Za-z]+)(?P<suffix>[\d']*)"
+        )
+        tokens: list[tuple[str, int]] = []
+        position = 0
+        for match in pattern.finditer(moves):
+            if moves[position : match.start()].strip():
+                raise ValueError(f"invalid move notation: {moves[position:match.start()]!r}")
+            move = match.group("move")
+            if move not in self.moves:
+                raise ValueError(f"unknown move {move!r}")
+            suffix = match.group("suffix")
+            if suffix.count("'") > 1:
+                raise ValueError(f"invalid move notation: {match.group(0)!r}")
+            digits = suffix.replace("'", "")
+            quantity = int(digits or 1)
+            if "'" in suffix:
+                quantity *= -1
+            tokens.append((move, quantity))
+            position = match.end()
+        if moves[position:].strip():
+            raise ValueError(f"invalid move notation: {moves[position:]!r}")
+        return tokens
+
+    def _invert_tokens(
+        self, tokens: list[tuple[str, int]]
+    ) -> list[tuple[str, int]]:
+        return [
+            (move, (-quantity) % self.max_cycles[move])
+            for move, quantity in reversed(tokens)
+        ]
+
+    def invert(self, moves: str) -> str:
+        inverted: list[str] = []
+        for move, quantity in self._invert_tokens(self._tokenize(moves)):
+            if quantity == 0:
+                continue
+            max_cycles = self.max_cycles[move]
+            if quantity * 2 > max_cycles:
+                quantity = quantity - max_cycles
+            suffix = "" if abs(quantity) == 1 else str(abs(quantity))
+            if quantity < 0:
+                suffix += "'"
+            inverted.append(move + suffix)
+        scramble = " ".join(inverted)
         self.scramble(scramble)
+        return scramble
+
+    def inverse(self, moves: str) -> str:
+        return self.invert(moves)
+
+    def clone(self) -> "Cube":
+        cube = type(self).__new__(type(self))
+        cube.__dict__ = {
+            key: value.copy() if isinstance(value, dict) else value
+            for key, value in self.__dict__.items()
+        }
+        return cube
 
     def debug(self):
         for loc, piece in self.pieces.items():
@@ -181,6 +300,14 @@ class Cube:
                 move_string += "'"
             clean_ms.append(move_string)
         return " ".join(clean_ms)
+
+
+def cube_from_yaml(path: str | Path) -> Cube:
+    return Cube.from_yaml(path)
+
+
+def cube_from_dict(config: dict[str, Any]) -> Cube:
+    return Cube.from_dict(config)
 
 
 

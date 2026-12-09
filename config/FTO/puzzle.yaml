@@ -1,5 +1,5 @@
-name: fto
-def: |
+name: Cube
+def: |-
   U: (WRGP WPOB WBZR) (WR WP WB) (W1 W2 W3) (R1 P1 B1) (R2 P2 B2)
   R: (WRGP+2 WBZR-1 YGRZ-1) (WR ZR GR) (R1 R2 R3) (W2 Z3 G1) (W3 Z1 G2)
   L: (WPOB+2 WRGP-1 YOPG-1) (WP GP OP) (P1 P2 P3) (W1 G1 O2) (W3 G3 O1)

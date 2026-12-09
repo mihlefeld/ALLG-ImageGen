@@ -1,0 +1,44 @@
+cube: ../puzzle.yaml
+colors:
+  B: blue
+  R: red
+  F: green
+  b: blue
+  f: green
+  r: red
+  D: yellow
+  d: yellow
+piece_overrides: {}
+svg: |
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100.0 87.94">
+  <style>
+  polygon { stroke: black; stroke-width: 0.5px; stroke-linejoin: round;}
+  </style>
+  {% if 'fbd' | has_sticker(0) %}<polygon fill='{{ 'fbd' | sticker_color(0) | to_hex }}' points='65.03 82.94 79.97 75.11 95.00 82.94'/>{% endif %}
+  {% if 'FBD' | has_sticker(0) %}<polygon fill='{{ 'FBD' | sticker_color(0) | to_hex }}' points='50.00 75.11 65.03 82.94 79.97 75.11'/>{% endif %}
+  {% if 'DF' | has_sticker(1) %}<polygon fill='{{ 'DF' | sticker_color(1) | to_hex }}' points='34.97 82.94 50.00 75.11 65.03 82.94'/>{% endif %}
+  {% if 'FDR' | has_sticker(0) %}<polygon fill='{{ 'FDR' | sticker_color(0) | to_hex }}' points='20.03 75.11 34.97 82.94 50.00 75.11'/>{% endif %}
+  {% if 'fdr' | has_sticker(0) %}<polygon fill='{{ 'fdr' | sticker_color(0) | to_hex }}' points='5.00 82.94 20.03 75.11 34.97 82.94'/>{% endif %}
+  {% if 'brd' | has_sticker(1) %}<polygon fill='{{ 'brd' | sticker_color(1) | to_hex }}' points='34.97 31.01 50.00 23.18 50.00 5.00'/>{% endif %}
+  {% if 'BRD' | has_sticker(1) %}<polygon fill='{{ 'BRD' | sticker_color(1) | to_hex }}' points='34.97 49.19 34.97 31.01 50.00 23.18'/>{% endif %}
+  {% if 'RD' | has_sticker(0) %}<polygon fill='{{ 'RD' | sticker_color(0) | to_hex }}' points='20.03 56.93 34.97 49.19 34.97 31.01'/>{% endif %}
+  {% if 'FDR' | has_sticker(2) %}<polygon fill='{{ 'FDR' | sticker_color(2) | to_hex }}' points='20.03 75.11 20.03 56.93 34.97 49.19'/>{% endif %}
+  {% if 'fdr' | has_sticker(2) %}<polygon fill='{{ 'fdr' | sticker_color(2) | to_hex }}' points='5.00 82.94 20.03 75.11 20.03 56.93'/>{% endif %}
+  {% if 'brd' | has_sticker(0) %}<polygon fill='{{ 'brd' | sticker_color(0) | to_hex }}' points='65.03 31.01 50.00 23.18 50.00 5.00'/>{% endif %}
+  {% if 'BRD' | has_sticker(0) %}<polygon fill='{{ 'BRD' | sticker_color(0) | to_hex }}' points='65.03 49.19 65.03 31.01 50.00 23.18'/>{% endif %}
+  {% if 'BD' | has_sticker(0) %}<polygon fill='{{ 'BD' | sticker_color(0) | to_hex }}' points='79.97 56.93 65.03 49.19 65.03 31.01'/>{% endif %}
+  {% if 'FBD' | has_sticker(1) %}<polygon fill='{{ 'FBD' | sticker_color(1) | to_hex }}' points='79.97 75.11 79.97 56.93 65.03 49.19'/>{% endif %}
+  {% if 'fbd' | has_sticker(1) %}<polygon fill='{{ 'fbd' | sticker_color(1) | to_hex }}' points='79.97 75.11 95.00 82.94 79.97 56.93'/>{% endif %}
+  {% if 'FB' | has_sticker(0) %}<polygon fill='{{ 'FB' | sticker_color(0) | to_hex }}' points='79.97 75.11 65.03 67.37 50.00 75.11'/>{% endif %}
+  {% if 'BFR' | has_sticker(1) %}<polygon fill='{{ 'BFR' | sticker_color(1) | to_hex }}' points='50.00 75.11 34.97 67.37 65.03 67.37'/>{% endif %}
+  {% if 'RF' | has_sticker(1) %}<polygon fill='{{ 'RF' | sticker_color(1) | to_hex }}' points='20.03 75.11 34.97 67.37 50.00 75.11'/>{% endif %}
+  {% if 'RF' | has_sticker(0) %}<polygon fill='{{ 'RF' | sticker_color(0) | to_hex }}' points='34.97 49.19 20.03 75.11 34.97 67.37'/>{% endif %}
+  {% if 'BFR' | has_sticker(2) %}<polygon fill='{{ 'BFR' | sticker_color(2) | to_hex }}' points='34.97 49.19 50.00 41.36 34.97 67.37'/>{% endif %}
+  {% if 'BR' | has_sticker(1) %}<polygon fill='{{ 'BR' | sticker_color(1) | to_hex }}' points='34.97 49.19 50.00 23.18 50.00 41.36'/>{% endif %}
+  {% if 'BR' | has_sticker(0) %}<polygon fill='{{ 'BR' | sticker_color(0) | to_hex }}' points='50.00 23.18 65.03 49.19 50.00 41.36'/>{% endif %}
+  {% if 'BFR' | has_sticker(0) %}<polygon fill='{{ 'BFR' | sticker_color(0) | to_hex }}' points='65.03 49.19 50.00 41.36 65.03 67.37'/>{% endif %}
+  {% if 'FB' | has_sticker(1) %}<polygon fill='{{ 'FB' | sticker_color(1) | to_hex }}' points='65.03 49.19 79.97 75.11 65.03 67.37'/>{% endif %}
+  {% if 'bfr' | has_sticker(1) %}<polygon fill='{{ 'bfr' | sticker_color(1) | to_hex }}' points='65.03 67.37 50.00 59.54 34.97 67.37'/>{% endif %}
+  {% if 'bfr' | has_sticker(2) %}<polygon fill='{{ 'bfr' | sticker_color(2) | to_hex }}' points='34.97 67.37 50.00 41.36 50.00 59.54'/>{% endif %}
+  {% if 'bfr' | has_sticker(0) %}<polygon fill='{{ 'bfr' | sticker_color(0) | to_hex }}' points='65.03 67.37 50.00 41.36 50.00 59.54'/>{% endif %}
+  </svg>

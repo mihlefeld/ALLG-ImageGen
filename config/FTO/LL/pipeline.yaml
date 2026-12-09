@@ -1,6 +1,6 @@
 name: FTO LL
-vis: fto-ll-vis.yaml
-puzzle: fto.yaml
+vis: config/FTO/LL/vis.yaml
+puzzle: config/FTO/puzzle.yaml
 metadata:
   trainerTitle: FTO LL Trainer
   maxAlgsPerRow: 12
