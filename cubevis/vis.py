@@ -223,6 +223,10 @@ class Visualizer:
 
         return has_sticker
 
+def scramble_with_yaml_vis(vis_path, scramble, output):
+    vis = Visualizer.from_yaml(vis_path)
+    with open(output, "w") as file:
+        file.write(vis.scramble(scramble))
 
 def visualizer_from_yaml(
     path: str | Path, cube_path: str | Path | None = None
