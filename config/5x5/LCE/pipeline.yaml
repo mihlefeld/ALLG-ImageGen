@@ -1,0 +1,36 @@
+name: 5×5 LCE Trainer
+vis: config/5x5/Hoya/vis.yaml
+puzzle: config/5x5/puzzle.yaml
+metadata:
+  trainerTitle: 5×5 LCE Trainer
+  preRotations:
+  - ''
+  postRotations:
+  - ''
+  preMoves:
+  - ''
+  postMoves:
+  - ''
+  maxAlgsPerRow: 10
+  includeName: false
+  includeImage: true
+  selectionArrayKey: 5x5lceselection
+  timesArrayKey: 5x5lceTimes
+solver:
+  equivalences: ''
+  prune: 0
+  search: 0
+  subgroup: ''
+  pre_adjust: U
+  post_adjust: U
+parser:
+  document_format: allg-csv
+  notation: cleanup
+  source_link: null
+  source_path: data/5x5/LCE/hoyalce.csv
+  algsets:
+  - LCE
+  refrot: null
+output:
+  solution_notation: 5x5-trainer
+  solution_limit: 20

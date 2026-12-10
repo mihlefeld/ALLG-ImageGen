@@ -1,0 +1,66 @@
+name: Megaminx OLL Trainer
+vis: config/Megaminx/OLL/vis.yaml
+puzzle: config/Megaminx/puzzle.yaml
+metadata:
+  trainerTitle: Megaminx OLL Trainer
+  preRotations:
+  - ''
+  postRotations:
+  - ''
+  preMoves:
+  - ''
+  - U
+  - U'
+  - U2
+  - U2'
+  postMoves:
+  - ''
+  - U
+  - U'
+  - U2
+  - U2'
+  maxAlgsPerRow: 12
+  includeName: false
+  includeImage: true
+  selectionArrayKey: ollSelection
+  timesArrayKey: ollTimesArray
+solver:
+  equivalences: |-
+    {UR UF UL UA UB}
+    {URF UFL ULA UAB UBR}
+    1: URF UFL ULA UAB UBR
+  prune: 7
+  search: 6
+  subgroup: R U F
+  pre_adjust: U
+  post_adjust: U
+parser:
+  document_format: allg-csv
+  notation: cleanup
+  source_link: null
+  source_path: data/Megaminx/OLL/megaminx_oll.csv
+  algsets:
+  - ND
+  - D
+  refrot:
+    rotsets:
+    - - ''
+      - 'x '
+      - 'x2 '
+      - 'x2'' '
+      - 'x'' '
+      - 'y '
+      - 'y'' '
+      - 'y2'' '
+      - 'xl2 '
+      - 'xl2 y '
+      - 'xl2 y2 '
+    - - ''
+      - z
+      - z2
+      - z2'
+      - z'
+    reference: FCD
+output:
+  solution_notation: cube-notation
+  solution_limit: 20

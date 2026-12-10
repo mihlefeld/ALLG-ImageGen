@@ -1,0 +1,62 @@
+name: FTO L3T Trainer
+vis: config/FTO/L3T/vis.yaml
+puzzle: config/FTO/puzzle.yaml
+metadata:
+  trainerTitle: FTO L3T Trainer
+  preRotations:
+  - ''
+  postRotations:
+  - ''
+  preMoves:
+  - ''
+  - U
+  - U'
+  postMoves:
+  - ''
+  - U
+  - U'
+  maxAlgsPerRow: 9
+  includeName: true
+  includeImage: true
+  selectionArrayKey: octaminxL3TSelection
+  timesArrayKey: octaminxL3TTimesArray
+solver:
+  equivalences: |-
+    {Y1 Y2 Y3}
+    {W1 W2 W3}
+    {G2 G3}
+    {P1 P2}
+    {R1 R2}
+    {B1 B2}
+    {O2 O3}
+    {Z2 Z3}
+    {W R G P O B Z Y}
+  prune: 8
+  search: 8
+  subgroup: R U L B BR
+  pre_adjust: U
+  post_adjust: U
+parser:
+  document_format: allg-csv
+  notation: fto-bracket
+  source_link: null
+  source_path: data/FTO/L3T/ftol3t.csv
+  algsets:
+  - 1L3T
+  refrot:
+    rotsets:
+    - - ''
+      - 't xl '
+      - 't'' '
+      - 't '
+      - 'xr '
+      - 'xr'' t '
+      - 'xl '
+      - 'xr'' '
+    - - ''
+      - y
+      - y'
+    reference: YZBO
+output:
+  solution_notation: cube-notation
+  solution_limit: 20

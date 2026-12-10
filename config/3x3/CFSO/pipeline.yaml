@@ -1,0 +1,54 @@
+name: 3x3 CFSO Trainer
+vis: config/3x3/CFSO/vis.yaml
+puzzle: config/3x3/puzzle.yaml
+metadata:
+  trainerTitle: 3x3 CFSO Trainer
+  preRotations:
+  - ''
+  postRotations:
+  - ''
+  preMoves:
+  - U
+  - U'
+  - U2
+  postMoves:
+  - U
+  - U'
+  - U2
+  maxAlgsPerRow: 8
+  includeName: false
+  includeImage: true
+  selectionArrayKey: 3x3cfsoSelection
+  timesArrayKey: 3x3cfsoTimesArray
+solver:
+  equivalences: |
+    {UF UR UB UL}
+    {URF UBR ULB UFL}
+  prune: 7
+  search: 7
+  subgroup: R U D F
+  pre_adjust: U
+  post_adjust: U
+parser:
+  document_format: allg-csv
+  notation: cleanup
+  source_link: null
+  source_path: data/3x3/CFSO/3x3cfso.csv
+  algsets:
+  - CFSO
+  refrot:
+    rotsets:
+    - - ''
+      - 'x '
+      - 'x2 '
+      - 'x'' '
+      - 'z '
+      - 'z'' '
+    - - ''
+      - y
+      - y2
+      - y'
+    reference: DBL
+output:
+  solution_notation: cube-notation
+  solution_limit: 20

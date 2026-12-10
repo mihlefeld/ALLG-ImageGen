@@ -1,0 +1,59 @@
+name: 3x3 FSO Trainer
+vis: config/3x3/FSO/vis.yaml
+puzzle: config/3x3/puzzle.yaml
+metadata:
+  trainerTitle: 3x3 FSO Trainer
+  preRotations:
+  - ''
+  postRotations:
+  - ''
+  preMoves:
+  - U
+  - U'
+  - U2
+  postMoves:
+  - U
+  - U'
+  - U2
+  maxAlgsPerRow: 8
+  includeName: false
+  includeImage: true
+  selectionArrayKey: 3x3fsoSelection.1
+  timesArrayKey: 3x3fsoTimesArray.1
+solver:
+  equivalences: |
+    {UF UR UB UL}
+    {URF UBR ULB UFL}
+  prune: 7
+  search: 7
+  subgroup: R U D F
+  pre_adjust: U
+  post_adjust: U
+parser:
+  document_format: allg-csv
+  notation: cleanup
+  source_link: null
+  source_path: data/3x3/FSO/3x3fso.csv
+  algsets:
+  - FSO Corner
+  - FSO 3 Edges
+  - FSO 2 Edges (Angle)
+  - FSO 2 Edges (Bar)
+  - FSO 1 Edge
+  - FSO Dot
+  refrot:
+    rotsets:
+    - - ''
+      - 'x '
+      - 'x2 '
+      - 'x'' '
+      - 'z '
+      - 'z'' '
+    - - ''
+      - y
+      - y2
+      - y'
+    reference: DBL
+output:
+  solution_notation: cube-notation
+  solution_limit: 20

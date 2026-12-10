@@ -1,0 +1,64 @@
+name: Megaminx PLL Trainer
+vis: config/Megaminx/LL/vis.yaml
+puzzle: config/Megaminx/puzzle.yaml
+metadata:
+  trainerTitle: Megaminx PLL Trainer
+  preRotations:
+  - ''
+  postRotations:
+  - ''
+  preMoves:
+  - ''
+  - U
+  - U'
+  - U2
+  - U2'
+  postMoves:
+  - ''
+  - U
+  - U'
+  - U2
+  - U2'
+  maxAlgsPerRow: 6
+  includeName: true
+  includeImage: true
+  selectionArrayKey: pllSelection
+  timesArrayKey: pllTimesArray
+solver:
+  equivalences: ''
+  prune: 8
+  search: 7
+  subgroup: |-
+    R U
+    R U F
+  pre_adjust: U
+  post_adjust: U
+parser:
+  document_format: allg-csv
+  notation: cleanup
+  source_link: null
+  source_path: data/Megaminx/PLL/megaminx_pll.csv
+  algsets:
+  - PLL
+  refrot:
+    rotsets:
+    - - ''
+      - 'x '
+      - 'x2 '
+      - 'x2'' '
+      - 'x'' '
+      - 'y '
+      - 'y'' '
+      - 'y2'' '
+      - 'xl2 '
+      - 'xl2 y '
+      - 'xl2 y2 '
+    - - ''
+      - z
+      - z2
+      - z2'
+      - z'
+    reference: FCD
+output:
+  solution_notation: cube-notation
+  solution_limit: 20

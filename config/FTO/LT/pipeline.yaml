@@ -1,0 +1,54 @@
+name: FTO LT Trainer
+vis: config/FTO/LT/vis.yaml
+puzzle: config/FTO/puzzle.yaml
+metadata:
+  trainerTitle: FTO LT Trainer
+  preRotations:
+  - ''
+  postRotations:
+  - ''
+  preMoves:
+  - ''
+  postMoves:
+  - ''
+  - U
+  - U'
+  maxAlgsPerRow: 7
+  includeName: false
+  includeImage: true
+  selectionArrayKey: ftoltSelection
+  timesArrayKey: ftoltTimesArray
+solver:
+  equivalences: |
+    {R1 R2 P1 P2 B1 B2}
+    {WBZR WPOB WRGP}
+    1: WBZR WPOB WRGP
+  prune: 7
+  search: 7
+  subgroup: R BR F U
+  pre_adjust: U
+  post_adjust: U
+parser:
+  document_format: allg-csv
+  notation: fto-bracket
+  source_link: null
+  source_path: data/FTO/LT/ftolt.csv
+  algsets:
+  - LT
+  refrot:
+    rotsets:
+    - - ''
+      - 't xl '
+      - 't'' '
+      - 't '
+      - 'xr '
+      - 'xr'' t '
+      - 'xl '
+      - 'xr'' '
+    - - ''
+      - y
+      - y'
+    reference: YZBO
+output:
+  solution_notation: cube-notation
+  solution_limit: 20

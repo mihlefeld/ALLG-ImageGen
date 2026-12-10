@@ -1,0 +1,58 @@
+name: Pyraminx L4E Trainer
+vis: config/Pyraminx/Full/vis.yaml
+puzzle: config/Pyraminx/puzzle.yaml
+metadata:
+  trainerTitle: Pyraminx L4E Trainer
+  preRotations:
+  - ''
+  - y
+  - y'
+  - x
+  - x y
+  - x z'
+  - z
+  - z'
+  - y z
+  - y z'
+  postRotations:
+  - ''
+  preMoves:
+  - ''
+  - U
+  - U'
+  postMoves:
+  - ''
+  - U
+  - U'
+  maxAlgsPerRow: 8
+  includeName: false
+  includeImage: true
+  selectionArrayKey: l4eSelection
+  timesArrayKey: l4eTimesArray
+solver:
+  equivalences: ''
+  prune: 6
+  search: 5
+  subgroup: R U L B
+  pre_adjust: U
+  post_adjust: U
+parser:
+  document_format: allg-csv
+  notation: pyraminx-bracket
+  source_link: null
+  source_path: data/Pyraminx/L4E/pyraminx_algs.csv
+  algsets:
+  - L4E
+  refrot:
+    rotsets:
+    - - ''
+      - 'x '
+      - 'x'' '
+      - 'xl '
+    - - ''
+      - z
+      - z2
+    reference: FBD
+output:
+  solution_notation: cube-notation
+  solution_limit: 20

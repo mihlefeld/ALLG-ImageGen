@@ -1,0 +1,54 @@
+name: FTO FTLT Trainer
+vis: config/FTO/FTLT/vis.yaml
+puzzle: config/FTO/puzzle.yaml
+metadata:
+  trainerTitle: FTO FTLT Trainer
+  preRotations:
+  - ''
+  postRotations:
+  - ''
+  preMoves:
+  - ''
+  postMoves:
+  - ''
+  - U
+  - U'
+  maxAlgsPerRow: 8
+  includeName: false
+  includeImage: true
+  selectionArrayKey: ftoftltSelection
+  timesArrayKey: ftoftltTimesArray
+solver:
+  equivalences: |
+    {R1 R2 P1 P2 B1 B2 Y2}
+    {WBZR WPOB WRGP}
+    1: WBZR WPOB WRGP
+  prune: 6
+  search: 6
+  subgroup: R BR F U
+  pre_adjust: U
+  post_adjust: U
+parser:
+  document_format: allg-csv
+  notation: fto-bracket
+  source_link: null
+  source_path: data/FTO/FTLT/ftoftlt.csv
+  algsets:
+  - FTLT
+  refrot:
+    rotsets:
+    - - ''
+      - 't xl '
+      - 't'' '
+      - 't '
+      - 'xr '
+      - 'xr'' t '
+      - 'xl '
+      - 'xr'' '
+    - - ''
+      - y
+      - y'
+    reference: YZBO
+output:
+  solution_notation: cube-notation
+  solution_limit: 20

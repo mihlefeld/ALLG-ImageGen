@@ -1,0 +1,74 @@
+name: 2×2 TCLL Trainer
+vis: config/2x2/LL/vis.yaml
+puzzle: config/2x2/puzzle.yaml
+metadata:
+  trainerTitle: 2×2 TCLL Trainer
+  preRotations:
+  - ''
+  - y
+  - y2
+  - y'
+  - x
+  - x y
+  - x y2
+  - x y'
+  - z'
+  - z' y
+  - z' y2
+  - z' y'
+  - z
+  - z y
+  - z y2
+  - z y'
+  - z2 y'
+  - z2
+  - x2
+  - z2 y
+  postRotations:
+  - ''
+  preMoves:
+  - ''
+  - U
+  - U'
+  - U2
+  postMoves:
+  - ''
+  - U
+  - U'
+  - U2
+  maxAlgsPerRow: 6
+  includeName: false
+  includeImage: true
+  selectionArrayKey: 2x2tcllSelection
+  timesArrayKey: 2x2tcllTimes
+solver:
+  equivalences: ''
+  prune: 6
+  search: 5
+  subgroup: R U F
+  pre_adjust: U
+  post_adjust: U
+parser:
+  document_format: allg-csv
+  notation: cleanup
+  source_link: null
+  source_path: data/2x2/TEG/2x2teg.csv
+  algsets:
+  - TCLL+
+  - TCLL-
+  refrot:
+    rotsets:
+    - - ''
+      - 'x '
+      - 'x2 '
+      - 'x'' '
+      - 'z '
+      - 'z'' '
+    - - ''
+      - y
+      - y2
+      - y'
+    reference: DBL
+output:
+  solution_notation: cube-notation
+  solution_limit: 20

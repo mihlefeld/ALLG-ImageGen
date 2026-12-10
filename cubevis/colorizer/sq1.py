@@ -4,6 +4,7 @@ import numpy as np
 
 from cubevis.colorizer.colorizer import BaseColorizer, colors
 from cubevis.cube import SquareOne
+from cubevis.notation import convert_notation
 
 
 class SquareOneColorizer(BaseColorizer):
@@ -71,7 +72,7 @@ class SquareOneColorizer(BaseColorizer):
         return True
 
     def inverse(self, moves, path=None):
-        moves = self.cube.to_self_notation(moves)
+        moves = convert_notation("sq1-slash", moves, self.cube)
         moves = re.findall(r"\d?[A-z]+'?\d?'?", moves)
         inverted_moves = []
         for move in moves[::-1]:
@@ -87,7 +88,9 @@ class SquareOneColorizer(BaseColorizer):
         return scramble
 
     def fix_last_move_to_cubeshape(self, alg: str) -> str:
-        cube: SquareOne = self.cube
+        if not isinstance(self.cube, SquareOne):
+            raise TypeError("SquareOneColorizer requires a SquareOne cube")
+        cube = self.cube
         cube.scramble(alg)
         cube_state = dict(cube.pieces)
         move_parts = alg.split("/")

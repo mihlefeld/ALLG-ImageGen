@@ -701,26 +701,6 @@ U: (UFL ULB UBR URF) (UL UB UR UF) (X1 X2 X3 X4)
 D: (DLF DFR DRB DBL) (DF DR DB DL) (X5 X6 X7 X8)
 W: (UFL DFR) (UL DR) (X1 X6) (ULB DRB) (UB DB) (X2 X7) (UBR DBL) (UR DL) (X3 X8) (URF DLF) (UF DF) (X4 X5)""")
 
-    def to_self_notation(self, moves: str):
-        if "/" in moves:
-            parts = moves.split("/")
-            transcoded = []
-            for part in parts:
-                if part.strip() == "":
-                    transcoded.append(" ")
-                    continue
-                top, down = [int(x.strip("() ")) % 12 for x in part.split(",")]
-                part_moves = []
-                if top != 0:
-                    part_moves.append(f"u{top}" if top <= 6 else f"u{12 - top}'")
-                if down != 0:
-                    part_moves.append(f"d{down}" if down <= 6 else f"d{12 - down}'")
-                transcoded.append(" ".join(part_moves))
-            return " s ".join(transcoded).strip().replace("1", "")
-
-    def scramble(self, moves):
-        return super().scramble(self.to_self_notation(moves))
-
     def getName(self):
         return "Square-1"
 

@@ -1,0 +1,36 @@
+name: 5×5 L2E Trainer
+vis: config/5x5/L2E/vis.yaml
+puzzle: config/5x5/puzzle.yaml
+metadata:
+  trainerTitle: 5×5 L2E Trainer
+  preRotations:
+  - ''
+  postRotations:
+  - ''
+  preMoves:
+  - ''
+  postMoves:
+  - ''
+  maxAlgsPerRow: 8
+  includeName: false
+  includeImage: true
+  selectionArrayKey: 5x5l2eselection
+  timesArrayKey: 5x5l2eTimes
+solver:
+  equivalences: ''
+  prune: 0
+  search: 0
+  subgroup: ''
+  pre_adjust: U
+  post_adjust: U
+parser:
+  document_format: allg-csv
+  notation: cleanup
+  source_link: null
+  source_path: data/5x5/L2E/5x5l2e.csv
+  algsets:
+  - L2E
+  refrot: null
+output:
+  solution_notation: 5x5-trainer
+  solution_limit: 20

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Alg set viewer</title>
+<style>
+  :root { color-scheme: dark; --bg:#0e1116; --panel:#161b22; --card:#1c222b; --line:#2a313c; --text:#e6edf3; --muted:#8b949e; --accent:#58d68d; --chip:#262d38; }
+  * { box-sizing: border-box; }
+  body { font: 12px/1.4 Inter, system-ui, sans-serif; margin: 0; background: var(--bg); color: var(--text); }
+  header { position: sticky; top: 0; z-index: 2; background: rgba(22,27,34,.85); backdrop-filter: blur(8px);
+           border-bottom: 1px solid var(--line); padding: .6em 1em; display: flex; gap: 1em; align-items: center; flex-wrap: wrap; }
+  header input[type=text] { background: var(--card); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: .35em .7em; min-width: 14em; }
+  header input[type=file] { color: var(--muted); }
+  header input::file-selector-button { background: var(--chip); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: .3em .8em; cursor: pointer; }
+  #status { color: var(--muted); }
+  main { padding: .8em 1em; }
+  details.algset { margin-bottom: .8em; }
+  details.algset > summary { font-size: 1.25em; font-weight: 700; cursor: pointer; padding: .3em 0; }
+  .group { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; margin: 0 0 .6em; padding: .6em .7em; }
+  .group h3 { margin: 0 0 .5em; font-size: 1em; color: var(--text); }
+  .group h3 small { font-weight: 400; color: var(--muted); }
+  .cases { display: grid; grid-template-columns: repeat(auto-fill, minmax(13em, 1fr)); gap: .6em; }
+  .case { display: flex; flex-direction: column; gap: .4em; border: 1px solid var(--line); border-radius: 8px; padding: .5em; background: var(--card); min-width: 0; }
+  .name { font-weight: 700; display: flex; justify-content: space-between; align-items: baseline; gap: .5em; }
+  .name small { font-weight: 400; color: var(--muted); }
+  .case img { width: 100%; min-width: 5em; min-height: 5em; max-height: 9em; object-fit: contain; align-self: center; background: #fff1; border-radius: 6px; }
+  .info { min-width: 0; overflow-wrap: anywhere; display: flex; flex-direction: column; gap: .3em; }
+  .setup { color: var(--muted); font-family: ui-monospace, monospace; }
+  .setup::before { content: "setup "; font-family: Inter, system-ui, sans-serif; opacity: .6; }
+  .algs { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: .25em; font-family: ui-monospace, monospace; }
+  .algs li { background: var(--chip); border-radius: 6px; padding: .25em .5em; color: var(--text); }
+  .algs li:first-child { background: #1f3a2c; color: var(--accent); font-weight: 600; }
+  .setup.clickable { cursor: pointer; }
+  .setup.clickable:hover { color: var(--accent); text-decoration: underline dotted; }
+  dialog { background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 12px; padding: 0; width: min(46em, 92vw); max-height: 85vh; }
+  dialog::backdrop { background: rgba(0,0,0,.6); }
+  dialog form { display: flex; flex-direction: column; max-height: 85vh; }
+  dialog header { position: static; display: flex; justify-content: space-between; background: none; backdrop-filter: none; }
+  dialog button { background: var(--chip); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: .3em .8em; cursor: pointer; }
+  #scrambles { margin: 0; padding: 0 1em 1em 3em; overflow: auto; font-family: ui-monospace, monospace; }
+  #scrambles li { padding: .15em 0; }
+  .ungrouped > summary { color: #e0a060; }
+</style>
+</head>
+<body>
+<header>
+  <label><b>Directory:</b> <input type="file" id="dir" webkitdirectory></label>
+  <input type="text" id="filter" placeholder="filter name / alg…">
+  <span id="status">Choose a directory containing combined.json, algs_info.json, groups_info.json, algsets_info.json</span>
+</header>
+<main id="out"></main>
+<dialog id="dlg"><form method="dialog"><header><b id="dlgTitle"></b><button>Close</button></header><ol id="scrambles"></ol></form></dialog>
+<script>
+const $ = id => document.getElementById(id);
+const REQUIRED = ["combined", "algs_info", "groups_info", "algsets_info"];
+let urls = [];
+let scrambles = {};
+
+$("dir").addEventListener("change", async e => {
+  const files = [...e.target.files];
+  const byName = {};
+  // Prefer the shallowest match if subdirectories contain same-named files.
+  for (const f of files.sort((a, b) => a.webkitRelativePath.length - b.webkitRelativePath.length)) {
+    const m = f.name.match(/^(.*)\.json$/);
+    if (m && !(m[1] in byName)) byName[m[1]] = f;
+  }
+  const missing = REQUIRED.filter(k => !byName[k]);
+  if (missing.length) { $("status").textContent = "Missing: " + missing.map(k => k + ".json").join(", "); return; }
+  const data = {};
+  for (const k of REQUIRED) data[k] = JSON.parse(await byName[k].text());
+  scrambles = byName.scrambles ? JSON.parse(await byName.scrambles.text()) : {};
+  render(data);
+});
+$("filter").addEventListener("input", () => {
+  const q = $("filter").value.trim().toLowerCase();
+  document.querySelectorAll(".case").forEach(c => c.hidden = q && !c.dataset.text.includes(q));
+  document.querySelectorAll(".group").forEach(g => g.hidden = !g.querySelector(".case:not([hidden])"));
+});
+
+function el(tag, cls, text) {
+  const n = document.createElement(tag);
+  if (cls) n.className = cls;
+  if (text !== undefined) n.textContent = text;
+  return n;
+}
+
+function showScrambles(name, list) {
+  $("dlgTitle").textContent = `${name} – ${list.length} scrambles`;
+  $("scrambles").replaceChildren(...list.map(x => el("li", "", x)));
+  $("dlg").showModal();
+}
+
+function caseNode(id, info, svg) {
+  const c = el("div", "case");
+  const algs = info?.a || [];
+  c.dataset.text = [info?.name, info?.s, ...algs].join(" ").toLowerCase();
+  const n = el("div", "name", info?.name ?? "?");
+  n.append(el("small", "", "#" + id));
+  c.append(n);
+  const img = el("img");
+  img.alt = info?.name ?? id;
+  if (svg) {
+    const u = URL.createObjectURL(new Blob([svg], { type: "image/svg+xml" }));
+    urls.push(u);
+    img.src = u;
+  }
+  c.append(img);
+  const i = el("div", "info");
+  if (info?.s) {
+    const st = el("div", "setup", info.s);
+    if (scrambles[id]) {
+      st.classList.add("clickable");
+      st.title = "Show all scrambles";
+      st.addEventListener("click", () => showScrambles(info?.name ?? id, scrambles[id]));
+    }
+    i.append(st);
+  }
+  const ul = el("ul", "algs");
+  algs.forEach(a => ul.append(el("li", "", a)));
+  i.append(ul);
+  c.append(i);
+  return c;
+}
+
+function render({ combined, algs_info, groups_info, algsets_info }) {
+  urls.forEach(URL.revokeObjectURL); urls = [];
+  const out = $("out");
+  out.replaceChildren();
+  const used = new Set();
+  let nCases = 0;
+
+  const groupNode = (gname, ids, algset = "") => {
+    const g = el("section", "group");
+    const h = el("h3", "", gname.startsWith(algset + " ") ? gname.slice(algset.length + 1) : gname);
+    h.append(el("small", "", ` (${ids.length})`));
+    g.append(h);
+    const grid = el("div", "cases");
+    ids.forEach(id => {
+      used.add(String(id)); nCases++;
+      grid.append(caseNode(id, algs_info[id], combined[id]));
+    });
+    g.append(grid);
+    return g;
+  };
+
+  const placed = new Set();
+  for (const [algset, groups] of Object.entries(algsets_info)) {
+    const d = el("details", "algset");
+    d.open = true;
+    d.append(el("summary", "", `${algset} (${groups.length} groups)`));
+    groups.forEach(gn => {
+      placed.add(gn);
+      d.append(groupNode(gn, groups_info[gn] || [], algset));
+    });
+    out.append(d);
+  }
+  const loose = Object.keys(groups_info).filter(g => !placed.has(g));
+  if (loose.length) {
+    const d = el("details", "algset ungrouped"); d.open = true;
+    d.append(el("summary", "", "Groups without algset"));
+    loose.forEach(gn => d.append(groupNode(gn, groups_info[gn])));
+    out.append(d);
+  }
+  const orphans = Object.keys(algs_info).filter(id => !used.has(id));
+  if (orphans.length) {
+    const d = el("details", "algset ungrouped"); d.open = true;
+    d.append(el("summary", "", "Cases without group"));
+    d.append(groupNode("(none)", orphans));
+    out.append(d);
+  }
+  $("status").textContent = `${Object.keys(algsets_info).length} algsets, ${Object.keys(groups_info).length} groups, ${nCases} cases`;
+  $("filter").dispatchEvent(new Event("input"));
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+name: FTO TCP Trainer
+vis: config/FTO/Full/vis.yaml
+puzzle: config/FTO/puzzle.yaml
+metadata:
+  trainerTitle: FTO TCP Trainer
+  preRotations:
+  - ''
+  postRotations:
+  - ''
+  preMoves:
+  - ''
+  - U
+  - U'
+  postMoves:
+  - ''
+  - U
+  - U'
+  maxAlgsPerRow: 6
+  includeName: true
+  includeImage: true
+  selectionArrayKey: ftoTCPSelection
+  timesArrayKey: ftoTCPTimesArray
+solver:
+  equivalences: ''
+  prune: 8
+  search: 8
+  subgroup: R U L B BR
+  pre_adjust: U
+  post_adjust: U
+parser:
+  document_format: allg-csv
+  notation: fto-bracket
+  source_link: null
+  source_path: data/FTO/TCP/ftotcp.csv
+  algsets:
+  - TCP
+  refrot:
+    rotsets:
+    - - ''
+      - 't xl '
+      - 't'' '
+      - 't '
+      - 'xr '
+      - 'xr'' t '
+      - 'xl '
+      - 'xr'' '
+    - - ''
+      - y
+      - y'
+    reference: YZBO
+output:
+  solution_notation: cube-notation
+  solution_limit: 20

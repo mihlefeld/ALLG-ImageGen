@@ -1,0 +1,72 @@
+name: Square-1 OBL Trainer
+vis: config/Square-1/OBL/vis.yaml
+puzzle: config/Square-1/puzzle.yaml
+metadata:
+  trainerTitle: Square-1 OBL Trainer
+  preRotations:
+  - ''
+  postRotations:
+  - ''
+  preMoves:
+  - 3,0
+  - 6,0
+  - -3,0
+  - 0,-3
+  - 0,3
+  - 0,6
+  - 3,3
+  - 3,-3
+  - 3,6
+  - 6,3
+  - 6,-3
+  - 6,6
+  - -3,3
+  - -3,-3
+  - -3,6
+  - 0,0
+  postMoves:
+  - 3,0
+  - 6,0
+  - -3,0
+  - 0,-3
+  - 0,3
+  - 0,6
+  - 3,3
+  - 3,-3
+  - 3,6
+  - 6,3
+  - 6,-3
+  - 6,6
+  - -3,3
+  - -3,-3
+  - -3,6
+  - 0,0
+  maxAlgsPerRow: 8
+  includeName: true
+  includeImage: true
+  selectionArrayKey: sq1oblSelection
+  timesArrayKey: sq1oblTimesArray
+solver:
+  equivalences: |-
+    {UR UL UF UB}
+    {DR DL DF DB}
+    {X1 X2 X3 X4}
+    {X5 X6 X7 X8}
+    {UFL ULB UBR URF}
+    {DLF DFR DRB DBL}
+  prune: 7
+  search: 6
+  subgroup: U D T t
+  pre_adjust: U D
+  post_adjust: U D
+parser:
+  document_format: allg-csv
+  notation: sq1-slash
+  source_link: null
+  source_path: data/Sq1/OBL/sq1obl.csv
+  algsets:
+  - OBL
+  refrot: null
+output:
+  solution_notation: sq1-standard
+  solution_limit: 20

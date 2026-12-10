@@ -1,0 +1,68 @@
+name: Skewb Alg Trainer
+vis: config/Skewb/Full/vis.yaml
+puzzle: config/Skewb/puzzle.yaml
+metadata:
+  trainerTitle: Skewb Alg Trainer
+  preRotations:
+  - ''
+  - y
+  - y2
+  - y'
+  - x
+  - x y
+  - x y2
+  - x y'
+  - z'
+  - z' y
+  - z' y2
+  - z' y'
+  - z
+  - z y
+  - z y2
+  - z y'
+  - z2 y'
+  - z2
+  - x2
+  - z2 y
+  postRotations:
+  - ''
+  preMoves:
+  - ''
+  postMoves:
+  - ''
+  maxAlgsPerRow: 8
+  includeName: false
+  includeImage: true
+  selectionArrayKey: skewbSelection
+  timesArrayKey: skewbTimesArray
+solver:
+  equivalences: ''
+  prune: 7
+  search: 6
+  subgroup: r l B b
+  pre_adjust: ''
+  post_adjust: ''
+parser:
+  document_format: allg-csv-skewb
+  notation: cleanup
+  source_link: null
+  source_path: data/Skewb/NS2/skewb_algs.csv
+  algsets:
+  - NS2
+  - EG2
+  refrot:
+    rotsets:
+    - - ''
+      - 'x '
+      - 'x2 '
+      - 'x'' '
+      - 'z '
+      - 'z'' '
+    - - ''
+      - y
+      - y2
+      - y'
+    reference: URF
+output:
+  solution_notation: skewb-trainer
+  solution_limit: 20

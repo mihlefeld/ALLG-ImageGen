@@ -1,0 +1,56 @@
+name: 3×3 BLD UF Trainer
+puzzle: config/3x3/puzzle.yaml
+metadata:
+  trainerTitle: 3×3 BLD UF Trainer
+  preRotations:
+  - ''
+  postRotations:
+  - ''
+  preMoves:
+  - ''
+  postMoves:
+  - ''
+  maxAlgsPerRow: 7
+  includeName: true
+  includeImage: false
+  selectionArrayKey: 3x3bldEdgesSelection
+  timesArrayKey: 3x3bldEdgesTimes
+solver:
+  equivalences: ''
+  prune: 8
+  search: 7
+  subgroup: R U F
+  pre_adjust: U
+  post_adjust: U
+parser:
+  document_format: allg-csv
+  notation: cleanup
+  source_link: null
+  source_path: data/3x3/BLD-UF/3x3-bld-uf.csv
+  algsets:
+  - UF
+  - UB
+  - UR
+  - UL
+  - DF
+  - DB
+  - FR
+  - FL
+  - DR
+  - DL
+  refrot:
+    rotsets:
+    - - ''
+      - 'x '
+      - 'x2 '
+      - 'x'' '
+      - 'z '
+      - 'z'' '
+    - - ''
+      - y
+      - y2
+      - y'
+    reference: DBL
+output:
+  solution_notation: cube-notation
+  solution_limit: 20

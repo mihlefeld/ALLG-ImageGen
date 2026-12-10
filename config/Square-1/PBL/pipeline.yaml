@@ -1,0 +1,65 @@
+name: Square-1 PBL Trainer
+puzzle: config/Square-1/puzzle.yaml
+metadata:
+  trainerTitle: Square-1 PBL Trainer
+  preRotations:
+  - ''
+  postRotations:
+  - ''
+  preMoves:
+  - 3,0
+  - 6,0
+  - -3,0
+  - 0,-3
+  - 0,3
+  - 0,6
+  - 3,3
+  - 3,-3
+  - 3,6
+  - 6,3
+  - 6,-3
+  - 6,6
+  - -3,3
+  - -3,-3
+  - -3,6
+  - 0,0
+  postMoves:
+  - 3,0
+  - 6,0
+  - -3,0
+  - 0,-3
+  - 0,3
+  - 0,6
+  - 3,3
+  - 3,-3
+  - 3,6
+  - 6,3
+  - 6,-3
+  - 6,6
+  - -3,3
+  - -3,-3
+  - -3,6
+  - 0,0
+  maxAlgsPerRow: 8
+  includeName: true
+  includeImage: false
+  selectionArrayKey: sq1pblSelection
+  timesArrayKey: sq1pblTimesArray
+solver:
+  equivalences: ''
+  prune: 7
+  search: 6
+  subgroup: U D T t
+  pre_adjust: U D
+  post_adjust: U D
+parser:
+  document_format: allg-csv
+  notation: sq1-slash
+  source_link: null
+  source_path: data/Sq1/PBL/sq1pbl.csv
+  algsets:
+  - PBL
+  refrot: null
+output:
+  solution_notation: sq1-standard
+  solution_limit: 20

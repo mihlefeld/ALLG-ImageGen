@@ -1,0 +1,67 @@
+name: Square-1 CPEP Trainer
+vis: config/Square-1/Full/vis.yaml
+puzzle: config/Square-1/puzzle.yaml
+metadata:
+  trainerTitle: Square-1 CPEP Trainer
+  preRotations:
+  - ''
+  postRotations:
+  - ''
+  preMoves:
+  - 3,0
+  - 6,0
+  - -3,0
+  - 0,-3
+  - 0,3
+  - 0,6
+  - 3,3
+  - 3,-3
+  - 3,6
+  - 6,3
+  - 6,-3
+  - 6,6
+  - -3,3
+  - -3,-3
+  - -3,6
+  - 0,0
+  postMoves:
+  - 3,0
+  - 6,0
+  - -3,0
+  - 0,-3
+  - 0,3
+  - 0,6
+  - 3,3
+  - 3,-3
+  - 3,6
+  - 6,3
+  - 6,-3
+  - 6,6
+  - -3,3
+  - -3,-3
+  - -3,6
+  - 0,0
+  maxAlgsPerRow: 8
+  includeName: true
+  includeImage: true
+  selectionArrayKey: sq1cpepSelection
+  timesArrayKey: sq1cpepTimesArray
+solver:
+  equivalences: ''
+  prune: 7
+  search: 6
+  subgroup: U D T t
+  pre_adjust: U D
+  post_adjust: U D
+parser:
+  document_format: allg-csv
+  notation: sq1-slash
+  source_link: null
+  source_path: data/Sq1/CPEP/sq1cpep.csv
+  algsets:
+  - CP
+  - EP
+  refrot: null
+output:
+  solution_notation: sq1-standard
+  solution_limit: 20

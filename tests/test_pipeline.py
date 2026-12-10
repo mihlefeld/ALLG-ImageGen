@@ -1,0 +1,218 @@
+import json
+import unittest
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+from cubevis.cube import Cube
+from cubevis.output import convert_solution
+from cubevis.parse import ParsedRecord
+from cubevis.pipeline import PipelineConfig, build_outputs, prepare_pipeline, run_pipeline
+from cubevis.solver.solver import BatchResult, CaseResult
+
+
+class PipelineTest(unittest.TestCase):
+    def setUp(self) -> None:
+        self.cube = Cube("test", "A: (ABC ABD)\nB: (ABC ABE)")
+        self.config = PipelineConfig.model_validate(
+            {
+                "name": "test",
+                "puzzle": "config/unused.yaml",
+                "metadata": {
+                    "trainerTitle": "Test Trainer",
+                    "preRotations": [""],
+                    "postRotations": [""],
+                    "preMoves": [""],
+                    "postMoves": [""],
+                    "maxAlgsPerRow": 6,
+                    "includeName": True,
+                    "includeImage": False,
+                    "selectionArrayKey": "selection",
+                    "timesArrayKey": "times",
+                },
+                "solver": {
+                    "equivalences": "",
+                    "prune": 4,
+                    "search": 3,
+                    "subgroup": "A B\nA",
+                    "pre_adjust": "",
+                    "post_adjust": "",
+                },
+                "parser": {
+                    "document_format": "allg-csv",
+                    "notation": "cleanup",
+                    "source_path": "algs.csv",
+                },
+                "output": {
+                    "solution_notation": "cube-notation",
+                    "solution_limit": 20,
+                },
+            }
+        )
+        self.records = [
+            ParsedRecord(
+                index=0,
+                algset="set",
+                group="group",
+                name="one",
+                algs=["A"],
+                parsed_alg="A",
+            ),
+            ParsedRecord(
+                index=1,
+                algset="set",
+                group="group",
+                name="two",
+                algs=["B"],
+                parsed_alg="B",
+            ),
+        ]
+
+    def test_prepares_solver_and_rejects_duplicate_setups(self) -> None:
+        prepared = prepare_pipeline(self.config, self.cube, self.records)
+
+        self.assertEqual(set(prepared.setups), {"A", "B"})
+        self.assertEqual(
+            [subgroup.subgroup for subgroup in prepared.batch_input.subgroups],
+            ["A B", "A"],
+        )
+        duplicate = self.records + [
+            self.records[0].model_copy(update={"name": "duplicate"})
+        ]
+
+        with self.assertRaisesRegex(ValueError, "duplicate solver setup"):
+            prepare_pipeline(self.config, self.cube, duplicate)
+
+    def test_maps_reordered_batch_results_by_setup(self) -> None:
+        prepared = prepare_pipeline(self.config, self.cube, self.records)
+        result = BatchResult(
+            cases=[
+                CaseResult(index=0, case_num=1, setup="B", solutions=["A B"]),
+                CaseResult(index=1, case_num=2, setup="A", solutions=["B A"]),
+            ]
+        )
+
+        outputs = build_outputs(prepared, result)
+
+        self.assertEqual(outputs["algs_info.json"]["1"]["name"], "one")
+        self.assertEqual(outputs["scrambles.json"]["1"], ["A B"])
+        self.assertEqual(outputs["scrambles.json"]["2"], ["B A"])
+        self.assertNotIn("selected_algsets.json", outputs)
+
+    def test_rejects_missing_unknown_and_repeated_solver_setups(self) -> None:
+        prepared = prepare_pipeline(self.config, self.cube, self.records)
+        bad_results = (
+            BatchResult(
+                cases=[
+                    CaseResult(index=0, case_num=1, setup="A", solutions=["A"])
+                ]
+            ),
+            BatchResult(
+                cases=[
+                    CaseResult(index=0, case_num=1, setup="A", solutions=["A"]),
+                    CaseResult(index=1, case_num=2, setup="unknown", solutions=["B"]),
+                ]
+            ),
+            BatchResult(
+                cases=[
+                    CaseResult(index=0, case_num=1, setup="A", solutions=["A"]),
+                    CaseResult(index=1, case_num=2, setup="A", solutions=["A"]),
+                ]
+            ),
+        )
+
+        for result in bad_results:
+            with self.subTest(result=result), self.assertRaises(ValueError):
+                build_outputs(prepared, result)
+
+    def test_exports_placeholder_when_case_has_no_solution(self) -> None:
+        prepared = prepare_pipeline(self.config, self.cube, self.records)
+        result = BatchResult(
+            cases=[
+                CaseResult(index=0, case_num=1, setup="A", solutions=[]),
+                CaseResult(index=1, case_num=2, setup="B", solutions=[""]),
+            ]
+        )
+
+        outputs = build_outputs(prepared, result)
+
+        self.assertEqual(
+            outputs["scrambles.json"]["1"], ["error: no solution"]
+        )
+        self.assertEqual(
+            outputs["algs_info.json"]["1"]["s"], "error: no solution"
+        )
+        self.assertEqual(
+            outputs["scrambles.json"]["2"], ["error: no solution"]
+        )
+
+    def test_solution_converters_preserve_legacy_transformations(self) -> None:
+        self.assertEqual(
+            convert_solution("skewb-trainer", "r l B b"),
+            "R L U B",
+        )
+        self.assertEqual(
+            convert_solution("sq1-standard", "U D T U' t"),
+            "4,3 / -4,-1 / 0,1",
+        )
+        self.assertEqual(
+            convert_solution("5x5-trainer", "U rur2 lul U"),
+            "r U2 r' l' U l",
+        )
+
+    def test_run_pipeline_writes_complete_outputs_without_selected_algsets(
+        self,
+    ) -> None:
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "cube.yaml").write_text(
+                "name: test\ndef: |\n  A: (ABC ABD)\n  B: (ABC ABE)\n",
+                encoding="utf-8",
+            )
+            (root / "algs.csv").write_text(
+                "Algset,Group,Name,Algs\nset,group,one,A\n",
+                encoding="utf-8",
+            )
+            config = self.config.model_dump(mode="json")
+            config["puzzle"] = str(root / "cube.yaml")
+            config["parser"]["source_path"] = str(root / "algs.csv")
+            entry = root / "pipeline.yaml"
+            entry.write_text(json.dumps(config), encoding="utf-8")
+
+            def runner(batch_input, **_kwargs):
+                return BatchResult(
+                    num_states=1,
+                    cases=[
+                        CaseResult(
+                            index=0,
+                            case_num=1,
+                            setup="A",
+                            solutions=["B"],
+                        )
+                    ],
+                )
+
+            destination = root / "output"
+            destination.mkdir()
+            (destination / "selected_algsets.json").write_text(
+                '{"set": true}', encoding="utf-8"
+            )
+            result = run_pipeline(entry, destination, runner=runner)
+
+            self.assertEqual(result.case_count, 1)
+            filenames = {path.name for path in result.output_paths}
+            self.assertEqual(
+                filenames,
+                {
+                    "metadata.json",
+                    "algs_info.json",
+                    "groups_info.json",
+                    "algsets_info.json",
+                    "scrambles.json",
+                    "solver.json",
+                },
+            )
+            self.assertFalse((destination / "selected_algsets.json").exists())
+
+
+if __name__ == "__main__":
+    unittest.main()

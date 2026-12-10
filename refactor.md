@@ -107,6 +107,8 @@ Static black polygons should also remain literal colors during a migration if th
 Each trainer's parser configuration identifies implementations through registries:
 
 - `document_format` names a document-structure parser. The initial format is `allg-csv`, for example `data/FTO/LL/ftoll.csv`.
+- `allg-csv-skewb` uses the same CSV structure but selects the first algorithm line containing neither `H` nor `S`.
+- `algsets` optionally limits a shared document to the trainer's configured algsets.
 - `notation` names the notation conversion needed to produce cube-definition-compatible notation. Conversions are not chained.
 - `refrot` configures optional reference-orientation handling; `null` means no reference rotation.
 
@@ -114,6 +116,7 @@ Reference-orientation configuration contains:
 
 - `rotsets`: a list of lists of rotation strings. Try combinations by selecting one entry from each list and concatenating the selected strings.
 - `reference`: the reference piece that should be solved after rotation.
+- `overrides`: an optional mapping from an algset name to the reference piece used for that algset.
 
 For each alg to parse, apply the alg to a solved cube and test the candidate rotations in configured order. Choose the first candidate for which applying the alg followed by the rotation leaves the reference piece solved. If no candidate matches, log an error and skip that alg from further processing.
 
@@ -146,14 +149,110 @@ The parser output reaches the solver as `notation + reference rotation`. The pip
 - Invert `parsed_alg` before handing it to the solver as a setup.
 - Invert the solutions returned by the solver before exposing them as trainer scrambles.
 
-The exact solver metadata and invocation contract can be settled when this part of the pipeline is migrated.
+The YAML `solver` object supplies the `BatchInput` fields directly:
+
+- `equivalences`: value for `BatchInput.ignore`.
+- `prune`: the prune depth for one or more subgroups.
+- `search`: the search depth for one or more subgroups.
+- `subgroup`: the solver moves; multiline values create one `SubgroupSpec` per non-blank line, with the configured depths.
+- `pre_adjust`: value for `BatchInput.preAdjust`.
+- `post_adjust`: value for `BatchInput.postAdjust`.
+
+`prune`, `search`, `pre_adjust`, and `post_adjust` must be explicit in every pipeline YAML. The old defaults from `BaseColorizer` must not be inferred at runtime. A future multi-subgroup schema can replace the scalar depth fields if depths need to differ per line.
+
+The remaining `BatchInput` options stay out of the trainer YAML until a real pipeline needs them. The solver wrapper constructs and validates the input, calls `run_batch`, verifies that the case count equals the number of parsed records, and returns a `BatchResult`. The raw `BatchResult` is serialized as `solver.json` in the destination directory for reproducibility. Solver failures are raised; they are not converted to an `"ERROR"` trainer scramble.
 
 ## `pipeline.py`
 
-The pipeline will load a single entry YAML file and the YAML files it references, then instantiate the cube, parser, optional visualizer, and solver and run them in sequence. The final output is a set of JSON files that can initialize the trainer.
+The pipeline loads one entry YAML and all YAML files it references, then instantiates the cube, optional visualizer, parser, and solver. Relative paths are resolved from the repository/current execution root, not from the destination directory. A destination directory is always required; the pipeline has no destination default and creates the directory only after all configuration has validated.
+
+The public API is:
+
+```python
+run_pipeline(entry_path: str | Path, destination: str | Path) -> PipelineResult
+```
+
+`entry_path` identifies a `pipeline.yaml`. `destination` is required positionally or through the required CLI argument. The CLI name can remain `full` for the migration commit, but it must accept only the entry YAML and destination; the old `algset + visualizer-name` convention is removed.
+
+### Entry configuration
+
+The Pydantic `PipelineConfig` validates:
+
+- `name`
+- `puzzle`: cube YAML path
+- optional `vis`: visualizer YAML path
+- `metadata`: the trainer-facing metadata object copied to `metadata.json`
+- `solver`: the `BatchInput` mapping described above
+- `parser`: `ParserConfig`
+
+Unknown keys are errors. Referenced YAML files are loaded and validated before parsing source data or invoking Node.js. The source's `algsets` selection must be a subset of the algsets observed in the document.
+
+`preRotations`, `postRotations`, `preMoves`, and `postMoves` in `metadata` are trainer behavior and must not be confused with `solver.pre_adjust` and `solver.post_adjust`.
 
 Pipeline configurations are valid without a visualizer. In that mode, parser records do not contain rendered SVG data.
 
+### Execution contract
+
+1. **Load and validate.** Resolve the cube, visualizer, parser, and solver configuration. Reject missing files, unknown registry names, unknown moves in rotation candidates, and an empty algset selection.
+2. **Parse.** Run `Parser.parse()` once. The returned record order is the pipeline case order.
+3. **Prepare solver setups.** Assign dense output IDs starting at `1`. For each record:
+   - render the record SVG from `parsed_alg` when a visualizer exists;
+   - call `cube.invert(record.parsed_alg)` to produce the setup.
+
+   Record `parsed_alg` must remain unchanged. SVG rendering and setup generation must operate on cloned cubes so neither operation mutates another case. Reject duplicate setup strings before calling the solver. A trainer document is invalid if two distinct records resolve to the same setup; silently deduplicating records would break trainer case identity and `algs_info`.
+4. **Build `BatchInput`.** Set `puzzle=cube.mdefs`, `ignore=solver.equivalences`, and `solve` to the dense list of setups. Convert each subgroup line into `SubgroupSpec`. Use the explicit pre/post adjustment values. Do not call the old colorizer methods.
+5. **Solve.** Call the existing `run_batch`. Match every solver result to its dense case by the exact `setup` string. BatchSolver2 may reorder cases, so result indexes and `case_num` values are not trusted for association. Build a validated `setup -> case ID` mapping before solving. After solving, reject unknown or repeated setup strings and require exactly one result for every setup.
+6. **Expose scrambles.** Invert every returned solver solution with `cube.invert(solution)`. Keep source solver order, remove exact duplicates while preserving first occurrence, and discard empty solutions before the limit is applied.
+7. **Apply output conversion.** Run configured solution post-processing after inversion:
+   - `cube-notation` does nothing.
+   - `skewb-trainer` applies the current Skewb face-name translation.
+   - `sq1-standard` converts solver notation to standard Square-1 slash notation.
+   - `5x5-trainer` expands the current `rur`/`lul` notation and removes boundary U moves as the existing 5x5 output requires.
+
+   These conversions are registered, named, and single-pass, just like notation conversion. `solution_notation` and optional `solution_limit` belong under `output`, not `metadata` or `solver`. A missing `solution_notation` defaults to `cube-notation`; if a case has no usable solutions, its exported scramble list is `["error: no solution"]`.
+8. **Write output atomically.** Construct all objects first, validate cross-references, then write through temporary files and replace the final files. The destination is not used as scratch storage by the solver.
+
+### Output files
+
+The destination contains:
+
+- `metadata.json`: the entry YAML's `metadata` object.
+- `combined.json`: dense case ID to SVG mapping when a visualizer is configured. Omit this file for visualizer-less pipelines.
+- `algs_info.json`: dense case ID to `{a, name, group, algset, s}`. `a` is the original algorithms list and `s` is the first exposed scramble.
+- `groups_info.json`: `{algset} {group}` to the ordered dense case IDs.
+- `algsets_info.json`: algset to its ordered unique group keys.
+- `scrambles.json`: dense case ID to the ordered, deduplicated scramble list, capped by `solution_limit` (the current default is 20).
+- `solver.json`: the raw `BatchResult` for diagnosis and reproducibility.
+
+Case IDs are strings in JSON and start at 1. They are not parser source indexes. The parser `index` remains available for ordering and diagnostics only.
+
+`index.json` management is deliberately out of scope for this migration.
+
+`selected_algsets.json` is obsolete and must not be written by the new pipeline.
+
+### Implementation sequence
+
+1. Add `PipelineConfig`, `SolverConfig`, and output post-processing registry models/functions.
+2. Add explicit `pre_adjust`, `post_adjust`, and `output` values to every pipeline YAML and remove any remaining puzzle-name checks.
+3. Refactor the solver setup construction into a testable function that accepts parsed records and returns dense setup IDs plus `BatchInput`.
+4. Refactor result handling into a testable function that maps `BatchResult` cases back to IDs and exposes inverted/post-processed scrambles.
+5. Implement metadata-object assembly and atomic JSON writing.
+6. Add one CLI command that requires `entry_path` and `destination`, plus a focused no-Node integration test that injects a fake solver.
+7. Remove `full_pipeline.py`, `images.py`, `jsons.py`, and the old `full`/`images`/`jsons` entry points only after output equivalence is proven on representative trainers.
+8. Add fixture-based end-to-end coverage for every configured puzzle family and every special output path:
+   - 2x2
+   - 3x3, including CMLL/ZBLS-style equivalences and ZBLL
+   - 5x5, including Hoya/LCE post-processing
+   - FTO
+   - Megaminx, including equivalences
+   - Pyraminx
+   - Skewb
+   - Square-1
+   - visualizer-less trainers
+   - duplicate source rows that group into one record
+   - a duplicate final setup, which must fail before the solver is called
+   - BatchSolver2 results returned in a different order, mapped by setup
+
 The old `full`, `images`, and `jsons` commands should be removed when the YAML pipeline is introduced, rather than retained as parallel entry points.
 
-The entry-YAML schema and detailed pipeline/output contracts remain to be specified during the parser and pipeline migration.
+Until output equivalence is proven, the legacy commands may be used only as migration tools; they must not become alternate configuration paths for the new `pipeline.py`.
