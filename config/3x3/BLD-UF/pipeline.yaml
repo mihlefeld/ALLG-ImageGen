@@ -1,5 +1,6 @@
 name: 3×3 BLD UF Trainer
 puzzle: config/3x3/puzzle.yaml
+destination: alggen/3X3/BLD-UF
 metadata:
   trainerTitle: 3×3 BLD UF Trainer
   preRotations:
@@ -26,7 +27,7 @@ parser:
   document_format: allg-csv
   notation: cleanup
   source_link: null
-  source_path: data/3x3/BLD-UF/3x3-bld-uf.csv
+  source_path: algdocs/3x3/bld-uf.csv
   algsets:
   - UF
   - UB

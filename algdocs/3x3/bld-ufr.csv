@@ -1,0 +1,1009 @@
+Algset,Group,Name,Algs
+UFR,UFR A,AB,R D R': U'/R D' R'
+UFR,UFR A,AD,"R' D' R U': U', R' D R"
+UFR,UFR A,AF,"F: U2, R' D' R"
+UFR,UFR A,AG,"R' D R, U2"
+UFR,UFR A,AH,U'/R D' R'
+UFR,UFR A,AI,l' D': U/R D R'
+UFR,UFR A,AK,D: U'/R D R'
+UFR,UFR A,AL,D': U'/R D' R'
+UFR,UFR A,AN,"R' U D R: R U' R', D'"
+UFR,UFR A,AO,U'/R D R'
+UFR,UFR A,AP,"R' D' R, U2"
+UFR,UFR A,AQ,R' D: U/R D R'
+UFR,UFR A,AS,D': U'/R D R'
+UFR,UFR A,AT,D: U'/R D' R'
+UFR,UFR A,AU,R F' R': U'/R D R'
+UFR,UFR A,AV,"U' R' D R: R D' R', U2"
+UFR,UFR A,AW,"R D' R': R' D R, U2"
+UFR,UFR A,AX,"R' D' U' R: R U' R', D"
+UFR,UFR B,BA,R D R': U/R D' R'
+UFR,UFR B,BD,R' D' R: U/R' D R
+UFR,UFR B,BE,"R: U, R D R'"
+UFR,UFR B,BF,"R': R' D' R, U'"
+UFR,UFR B,BG,"R' D R, U"
+UFR,UFR B,BH,"U', R D' R'"
+UFR,UFR B,BI,"R: U2, R D R'"
+UFR,UFR B,BK,"D': R' D R, U"
+UFR,UFR B,BL,"D: R' D' R, U"
+UFR,UFR B,BO,"U', R D R'"
+UFR,UFR B,BP,"R' D' R, U"
+UFR,UFR B,BR,"R': R' D' R, U2"
+UFR,UFR B,BS,"R' D2 R, U"
+UFR,UFR B,BT,"D: U', R D' R'"
+UFR,UFR B,BU,"F2, U R' U' R"
+UFR,UFR B,BV,"R' D R U' R D' R', U"
+UFR,UFR B,BW,"U', R D' R' U R' D R"
+UFR,UFR B,BX,"R' B: D', R U R'"
+UFR,UFR D,DA,"R' D' R U': R' D R, U'"
+UFR,UFR D,DB,"R' D' R U': R' D R, U2"
+UFR,UFR D,DE,"R U R': U2, R' D' R"
+UFR,UFR D,DG,"R' D R, U'"
+UFR,UFR D,DH,"U': R D' R', U'"
+UFR,UFR D,DK,"D': R' D R, U'"
+UFR,UFR D,DL,"D: R' D' R, U'"
+UFR,UFR D,DN,"U' R': U2, R' D' R"
+UFR,UFR D,DO,"U': R D R', U'"
+UFR,UFR D,DP,"R' D' R, U'"
+UFR,UFR D,DQ,"R' D': U', R' D R"
+UFR,UFR D,DR,"U' R': U', R' D' R"
+UFR,UFR D,DS,"D: R' D R, U'"
+UFR,UFR D,DT,"D': R' D' R, U'"
+UFR,UFR D,DU,"R' U' R: F2, R' U R U'"
+UFR,UFR D,DV,"R' D R U' R D' R', U'"
+UFR,UFR D,DW,"R D' R': R' D R, U'"
+UFR,UFR D,DX,"R' D' R: R U' R', D"
+UFR,UFR E,EB,"R: R D R', U"
+UFR,UFR E,ED,"R U R': R' D' R, U2"
+UFR,UFR E,EF,"L, U' R' U"
+UFR,UFR E,EG,"U R': U', R' D R"
+UFR,UFR E,EH,"R D': R D R', U"
+UFR,UFR E,EI,l': U/R D' R'
+UFR,UFR E,EK,"R U R': R' D' R, U'"
+UFR,UFR E,EL,"R U: R' D R, U"
+UFR,UFR E,EN,"R: R D' R' U R' D R, U"
+UFR,UFR E,EO,"U' R: R U' R', D'"
+UFR,UFR E,EP,"U R' U2: R D R', U"
+UFR,UFR E,EQ,"U R': U', R' D' R"
+UFR,UFR E,ES,"U D R': U', R' D R"
+UFR,UFR E,ET,"R U: R' D' R, U"
+UFR,UFR E,EU,"D' R: R D' R', U"
+UFR,UFR E,EV,"U R' D': U', R' D' R"
+UFR,UFR E,EW,"D R: R D' R', U"
+UFR,UFR E,EX,"R: R D' R', U"
+UFR,UFR F,FA,"F: R' D' R, U2"
+UFR,UFR F,FB,"R': U', R' D' R"
+UFR,UFR F,FE,"U' R' U, L"
+UFR,UFR F,FG,"R' U': D, R U R'"
+UFR,UFR F,FH,"U' R U': D', R' U R"
+UFR,UFR F,FK,"R: F, R' U R U'"
+UFR,UFR F,FL,"D R' U': D', R U R'"
+UFR,UFR F,FN,"R U' D' R': D, R' U R"
+UFR,UFR F,FO,R': U'/R' D' R
+UFR,UFR F,FP,"R' U': D', R U R'"
+UFR,UFR F,FQ,"R' F: R U R', D"
+UFR,UFR F,FR,"R' U': R' D' R, U'"
+UFR,UFR F,FS,"R' U': D2, R U R'"
+UFR,UFR F,FT,"F: D', R U R'"
+UFR,UFR F,FU,"U' R' U: R U' R', D"
+UFR,UFR F,FV,"R U' R': R' D' R, U2"
+UFR,UFR F,FW,"R U' R': D, R' U R"
+UFR,UFR F,FX,"R2 D2: R U' R', D"
+UFR,UFR G,GA,"U2, R' D R"
+UFR,UFR G,GB,"U, R' D R"
+UFR,UFR G,GD,"U', R' D R"
+UFR,UFR G,GE,"U R': R' D R, U'"
+UFR,UFR G,GF,"R' U': R U R', D"
+UFR,UFR G,GH,"D R': F', R D' R' D"
+UFR,UFR G,GI,"D R': F2, R D' R' D"
+UFR,UFR G,GK,"D, U R U' R'"
+UFR,UFR G,GN,"U R U: R' D R, U2"
+UFR,UFR G,GO,U: D/R U' R'
+UFR,UFR G,GP,U R': D/R U' R'
+UFR,UFR G,GQ,"R' U: R U' R', D"
+UFR,UFR G,GR,"U' R' D: U', R' D' R"
+UFR,UFR G,GS,"U D: R U' R', D"
+UFR,UFR G,GT,U R': U/R' D R
+UFR,UFR G,GV,"U D R D': U', R' D R"
+UFR,UFR G,GW,"U R: D, R U' R'"
+UFR,UFR G,GX,"D R: R' U R U', F2"
+UFR,UFR H,HA,U/R D' R'
+UFR,UFR H,HB,"R D' R', U'"
+UFR,UFR H,HD,"U2: R D' R', U"
+UFR,UFR H,HE,"R D': U, R D R'"
+UFR,UFR H,HF,"U' R U': R' U R, D'"
+UFR,UFR H,HG,"D R': R D' R' D, F'"
+UFR,UFR H,HI,R D: U'/R' D R
+UFR,UFR H,HK,"U R U': R D' R', U'"
+UFR,UFR H,HL,"D2: R U R', D'"
+UFR,UFR H,HN,"U R: R D' R', U2"
+UFR,UFR H,HO,R: D'/R' U' R
+UFR,UFR H,HP,"D2, R U R'"
+UFR,UFR H,HQ,"U' R U: R' U' R, D'"
+UFR,UFR H,HR,"U2 R: R D' R', U"
+UFR,UFR H,HT,"D2: R U R', D"
+UFR,UFR H,HU,D' R U': D/R' U R
+UFR,UFR H,HV,"D2 R: R D' R', U'"
+UFR,UFR H,HW,"R D' R': R' D R, U"
+UFR,UFR I,IA,l' D': U'/R D R'
+UFR,UFR I,IB,"R: R D R', U2"
+UFR,UFR I,IE,l': U'/R D' R'
+UFR,UFR I,IG,"R' D: F2, D' R D R'"
+UFR,UFR I,IH,R D: U/R' D R
+UFR,UFR I,IK,"D' R' D: F2, D' R D R'"
+UFR,UFR I,IL,R: U/R' D R
+UFR,UFR I,IN,"R': U', R2 D' R2 D R2"
+UFR,UFR I,IO,R D': U/R' D R
+UFR,UFR I,IP,D R: U/R' D' R
+UFR,UFR I,IQ,R D': U/R' D' R
+UFR,UFR I,IR,R U R' D: U/R D R'
+UFR,UFR I,IS,"D R' D: F2, D' R D R'"
+UFR,UFR I,IT,R: U/R' D' R
+UFR,UFR I,IU,R D: U/R' D' R
+UFR,UFR I,IV,D' R D: U/R' D' R
+UFR,UFR I,IW,"D R: R D' R', U2"
+UFR,UFR I,IX,"R: R D' R', U2"
+UFR,UFR K,KA,D: U/R D R'
+UFR,UFR K,KB,"D': U, R' D R"
+UFR,UFR K,KD,"D': U', R' D R"
+UFR,UFR K,KE,"R U R': U', R' D' R"
+UFR,UFR K,KF,"U R U': F, U R' U' R"
+UFR,UFR K,KG,"U R U' R', D"
+UFR,UFR K,KH,"U R U': U', R D' R'"
+UFR,UFR K,KI,"R': F2, R D' R' D"
+UFR,UFR K,KL,"R': F', R D' R' D"
+UFR,UFR K,KN,U' R': U/R D R'
+UFR,UFR K,KO,"U: R U' R', D'"
+UFR,UFR K,KQ,"D' R' U: R U' R', D"
+UFR,UFR K,KR,"D R' U: R' D' R, U"
+UFR,UFR K,KS,"U: R U' R', D2"
+UFR,UFR K,KT,D R: D/R' U' R
+UFR,UFR K,KU,"U R U': F2, U R' U' R"
+UFR,UFR K,KW,"U R D': U', R' D R"
+UFR,UFR K,KX,"R' D' R: R U R', D"
+UFR,UFR L,LA,D': U/R D' R'
+UFR,UFR L,LB,"D: U, R' D' R"
+UFR,UFR L,LD,"D: U', R' D' R"
+UFR,UFR L,LE,"R U2: R' D R, U'"
+UFR,UFR L,LF,"D R' U': R U R', D'"
+UFR,UFR L,LH,"D: R U R', D"
+UFR,UFR L,LI,R: U'/R' D R
+UFR,UFR L,LK,"D' R' D: F', D' R D R'"
+UFR,UFR L,LN,"U D' R: R D' R', U2"
+UFR,UFR L,LO,"R D2: R' U' R, D'"
+UFR,UFR L,LP,"D, R U R'"
+UFR,UFR L,LQ,"U R' U': D, R U R'"
+UFR,UFR L,LR,"D R': D, R' U R"
+UFR,UFR L,LS,D' R: D'/R' U' R
+UFR,UFR L,LT,D/R U R'
+UFR,UFR L,LV,"R U' R': R' D R, U2"
+UFR,UFR L,LW,"D R: R D' R', U'"
+UFR,UFR L,LX,"D R D: U, R' D' R"
+UFR,UFR N,NA,"R' U D R: D', R U' R'"
+UFR,UFR N,ND,"U' R': R' D' R, U2"
+UFR,UFR N,NE,"R: U, R D' R' U R' D R"
+UFR,UFR N,NF,"R U' D' R': R' U R, D"
+UFR,UFR N,NG,U R: U'/R' D R
+UFR,UFR N,NH,"U R: U2, R D' R'"
+UFR,UFR N,NI,"R': R2 D' R2 D R2, U'"
+UFR,UFR N,NK,U' R': U'/R D R'
+UFR,UFR N,NL,U R D: U'/R' D' R
+UFR,UFR N,NO,U R: U'/R' D' R
+UFR,UFR N,NP,"R': D', R2 U R2 U' R2"
+UFR,UFR N,NR,"U R: U2, R D R'"
+UFR,UFR N,NS,U' R': U'/R D' R'
+UFR,UFR N,NT,"U D R: U2, R D' R'"
+UFR,UFR N,NU,"U' R': R' D R, U2"
+UFR,UFR N,NV,"U' D' R': R' D R, U2"
+UFR,UFR N,NW,"R': R2 D' R2 D R2, U"
+UFR,UFR N,NX,"U' D R': R' D R, U2"
+UFR,UFR O,OA,U/R D R'
+UFR,UFR O,OB,"R D R', U'"
+UFR,UFR O,OD,"U2: R D R', U"
+UFR,UFR O,OE,"U' R: D', R U' R'"
+UFR,UFR O,OF,R': U/R' D' R
+UFR,UFR O,OG,U: D'/R U' R'
+UFR,UFR O,OH,R: D/R' U' R
+UFR,UFR O,OI,R D': U'/R' D R
+UFR,UFR O,OK,"U: D', R U' R'"
+UFR,UFR O,OL,"R D: R' U' R, D"
+UFR,UFR O,ON,U R: U/R' D' R
+UFR,UFR O,OP,"R' U: D', R U R'"
+UFR,UFR O,OQ,"U' R U: R' U' R, D"
+UFR,UFR O,OR,"R' U: R' D' R, U"
+UFR,UFR O,OS,"U': R' U' R, D'"
+UFR,UFR O,OU,"U' R': R' D R, U"
+UFR,UFR O,OV,"D' R: R' U R U', F2"
+UFR,UFR O,OX,"U' R': R' D2 R, U"
+UFR,UFR P,PA,"U2, R' D' R"
+UFR,UFR P,PB,"U, R' D' R"
+UFR,UFR P,PD,"U', R' D' R"
+UFR,UFR P,PE,"U R' U': R D R', U'"
+UFR,UFR P,PF,"R' U': R U R', D'"
+UFR,UFR P,PG,U R': D'/R U' R'
+UFR,UFR P,PH,"R U R', D2"
+UFR,UFR P,PI,D R: U'/R' D' R
+UFR,UFR P,PL,"R U R', D"
+UFR,UFR P,PN,"R': R2 U R2 U' R2, D'"
+UFR,UFR P,PO,"R' U: R U R', D'"
+UFR,UFR P,PQ,"R' U: R U' R', D'"
+UFR,UFR P,PR,"R': D, R' U R"
+UFR,UFR P,PS,"U R' D': R U' R', D'"
+UFR,UFR P,PT,"R U R', D'"
+UFR,UFR P,PU,"R D: U, R' D' R"
+UFR,UFR P,PW,"R: U, R' D R U' R D' R'"
+UFR,UFR P,PX,"R: R D' R', U'"
+UFR,UFR Q,QA,R' D: U'/R D R'
+UFR,UFR Q,QD,"R' D': R' D R, U'"
+UFR,UFR Q,QE,"U R': R' D' R, U'"
+UFR,UFR Q,QF,"R' F: D, R U R'"
+UFR,UFR Q,QG,"R' U: D, R U' R'"
+UFR,UFR Q,QH,"U' R U: D', R' U' R"
+UFR,UFR Q,QI,R D': U'/R' D' R
+UFR,UFR Q,QK,"D' R' U: D, R U' R'"
+UFR,UFR Q,QL,"U R' U': R U R', D"
+UFR,UFR Q,QO,"U' R U: D, R' U' R"
+UFR,UFR Q,QP,"R' U: D', R U' R'"
+UFR,UFR Q,QR,"R, U' L' U"
+UFR,UFR Q,QS,"D R' U: D, R U' R'"
+UFR,UFR Q,QT,"R U': R' U R, D"
+UFR,UFR Q,QU,"U D R' U': R U R', D'"
+UFR,UFR Q,QV,"U R' U': R U R', D'"
+UFR,UFR Q,QW,"D R U': R' U R, D'"
+UFR,UFR Q,QX,"R U': R' U R, D'"
+UFR,UFR R,RB,"R': U2, R' D' R"
+UFR,UFR R,RD,"U' R': R' D' R, U'"
+UFR,UFR R,RF,"R' U2: R' D' R, U"
+UFR,UFR R,RG,"U' R' D: R' D' R, U'"
+UFR,UFR R,RH,"U2 R: U, R D' R'"
+UFR,UFR R,RI,R U R' D: U'/R D R'
+UFR,UFR R,RK,"D R' U2: R' D' R, U'"
+UFR,UFR R,RL,"D R': R' U R, D"
+UFR,UFR R,RN,"U R: R D R', U2"
+UFR,UFR R,RO,"R' U2: R' D' R, U'"
+UFR,UFR R,RP,"R': R' U R, D"
+UFR,UFR R,RQ,"U' L' U, R"
+UFR,UFR R,RS,"U' R' U': R D' R', U'"
+UFR,UFR R,RT,"D' R': R' U R, D"
+UFR,UFR R,RU,"U' R': R' D R, U'"
+UFR,UFR R,RV,"U' D' R': R' D R, U'"
+UFR,UFR R,RW,"U R: D', R U' R'"
+UFR,UFR R,RX,"R2 U: D', R' U' R"
+UFR,UFR S,SA,D': U/R D R'
+UFR,UFR S,SB,"U, R' D2 R"
+UFR,UFR S,SD,"D: U', R' D R"
+UFR,UFR S,SE,"U D R': R' D R, U'"
+UFR,UFR S,SF,"R' U': R U R', D2"
+UFR,UFR S,SG,"U D2: R U' R', D'"
+UFR,UFR S,SI,"D2 R': F2, R D' R' D"
+UFR,UFR S,SK,"U: D2, R U' R'"
+UFR,UFR S,SL,D' R: D/R' U' R
+UFR,UFR S,SN,U' R': U/R D' R'
+UFR,UFR S,SO,"U': D', R' U' R"
+UFR,UFR S,SP,"U R' D2: R U' R', D"
+UFR,UFR S,SQ,"D R' U: R U' R', D"
+UFR,UFR S,SR,"U' R' U2: R D' R', U"
+UFR,UFR S,ST,"U': R', U' L U"
+UFR,UFR S,SU,"U' D' R': R' D2 R, U"
+UFR,UFR S,SV,"U' D' R': R' D R, U"
+UFR,UFR S,SW,"U R: D2, R U' R' "
+UFR,UFR T,TA,D: U/R D' R'
+UFR,UFR T,TB,"D: R D' R', U'"
+UFR,UFR T,TD,"D': U', R' D' R"
+UFR,UFR T,TE,"R U2: R' D' R, U'"
+UFR,UFR T,TF,"F: R U R', D'"
+UFR,UFR T,TG,U R': U'/R' D R
+UFR,UFR T,TH,"D': R U R', D'"
+UFR,UFR T,TI,R: U'/R' D' R
+UFR,UFR T,TK,D R: D'/R' U' R
+UFR,UFR T,TL,D'/R U R'
+UFR,UFR T,TN,"U D R: R D' R', U2"
+UFR,UFR T,TP,"D', R U R'"
+UFR,UFR T,TQ,"R U': D, R' U R"
+UFR,UFR T,TR,"D' R': D, R' U R"
+UFR,UFR T,TS,"U2: L, U R' U'"
+UFR,UFR T,TU,"D' R: R D' R', U'"
+UFR,UFR T,TV,"D' R D: U, R' D' R"
+UFR,UFR T,TX,R U': D/R' U R
+UFR,UFR U,UA,R F' R': U/R D R'
+UFR,UFR U,UB,"U R' U' R, F2"
+UFR,UFR U,UD,"U': F2, U R' U' R"
+UFR,UFR U,UE,"D' R: U, R D' R'"
+UFR,UFR U,UF,"U' R' U: D, R U' R'"
+UFR,UFR U,UH,D' R U': D'/R' U R
+UFR,UFR U,UI,R D: U'/R' D' R
+UFR,UFR U,UK,"R: F2, R' U R U'"
+UFR,UFR U,UN,"U' R': U2, R' D R"
+UFR,UFR U,UO,"U' R': U, R' D R"
+UFR,UFR U,UP,"R D: R' D' R, U"
+UFR,UFR U,UQ,"U D R' U': D', R U R'"
+UFR,UFR U,UR,"U' R': U', R' D R"
+UFR,UFR U,US,"U' D' R': U, R' D2 R"
+UFR,UFR U,UT,"D' R: U', R D' R'"
+UFR,UFR U,UV,"D, R2 U R2 U' R2"
+UFR,UFR U,UW,"R U' R': D2, R' U R"
+UFR,UFR U,UX,"R U' D2: R' U R, D"
+UFR,UFR V,VA,"U R' D R: R D' R', U2"
+UFR,UFR V,VB,"U, R' D R U' R D' R' "
+UFR,UFR V,VD,"U', R' D R U' R D' R' "
+UFR,UFR V,VE,"U R' D': R' D' R, U'"
+UFR,UFR V,VF,"R U' R': U2, R' D' R"
+UFR,UFR V,VG,"U D R D': R' D R, U'"
+UFR,UFR V,VH,"D2 R: U', R D' R'"
+UFR,UFR V,VI,D' R D: U'/R' D' R
+UFR,UFR V,VL,"R U' R': U2, R' D R"
+UFR,UFR V,VN,"U' D' R': U2, R' D R"
+UFR,UFR V,VO,"D' R: F2, R' U R U'"
+UFR,UFR V,VQ,"U R' U': D', R U R'"
+UFR,UFR V,VR,"U' D' R': U', R' D R"
+UFR,UFR V,VS,"U' D' R': U, R' D R"
+UFR,UFR V,VT,"D' R D: R' D' R, U"
+UFR,UFR V,VU,"R2 U R2 U' R2, D"
+UFR,UFR V,VW,"R2 U R2 U' R2, D'"
+UFR,UFR V,VX,R U' R': U/R D' R'
+UFR,UFR W,WA,"R D' R': U2, R' D R"
+UFR,UFR W,WB,"R D' R' U R' D R, U'"
+UFR,UFR W,WD,"R D' R': U', R' D R"
+UFR,UFR W,WE,"D R: U, R D' R'"
+UFR,UFR W,WF,"R U' R': R' U R, D"
+UFR,UFR W,WG,"U R: R U' R', D"
+UFR,UFR W,WH,"R D' R': U, R' D R"
+UFR,UFR W,WI,"D R: U2, R D' R'"
+UFR,UFR W,WK,"U R D': R' D R, U'"
+UFR,UFR W,WL,"D R: U', R D' R'"
+UFR,UFR W,WN,"R': U, R2 D' R2 D R2"
+UFR,UFR W,WP,"R: R' D R U' R D' R', U"
+UFR,UFR W,WQ,"D R U': D', R' U R"
+UFR,UFR W,WR,"U R: R U' R', D'"
+UFR,UFR W,WS,"U R: R U' R', D2"
+UFR,UFR W,WU,"R U' R': R' U R, D2"
+UFR,UFR W,WV,"D', R2 U R2 U' R2"
+UFR,UFR W,WX,"R U' R': R' U R, D'"
+UFR,UFR X,XA,"R' U' D' R: D, R U' R'"
+UFR,UFR X,XB,"R' B: R U R', D'"
+UFR,UFR X,XD,"R' D' R: D, R U' R'"
+UFR,UFR X,XE,"R: U, R D' R'"
+UFR,UFR X,XF,"R2 D': R U' R', D'"
+UFR,UFR X,XG,"D R: F2, R' U R U'"
+UFR,UFR X,XI,"R: U2, R D' R'"
+UFR,UFR X,XK,"R' D' R: D, R U R'"
+UFR,UFR X,XL,"D R D: R' D' R, U"
+UFR,UFR X,XN,"U' D R': U2, R' D R"
+UFR,UFR X,XO,"U' R': U, R' D2 R"
+UFR,UFR X,XP,"R: U', R D' R'"
+UFR,UFR X,XQ,"R U': D', R' U R"
+UFR,UFR X,XR,"R2 U: R' U' R, D'"
+UFR,UFR X,XT,R U': D'/R' U R
+UFR,UFR X,XU,"R U' D': R' U R, D'"
+UFR,UFR X,XV,R U' R': U'/R D' R'
+UFR,UFR X,XW,"R U' R': D', R' U R"
+UFL,UFL A,AB,"R D R' U2: R D' R', U'"
+UFL,UFL A,AG,"U': R' D R, U'"
+UFL,UFL A,AH,"U2: R D' R', U'"
+UFL,UFL A,AK,"U' D': R' D R, U'"
+UFL,UFL A,AL,"U' D: R' D' R, U'"
+UFL,UFL A,AN,"B', R' F R"
+UFL,UFL A,AO,"U2: R D R', U'"
+UFL,UFL A,AP,"U': R' D' R, U'"
+UFL,UFL A,AQ,l: U'/R' D R
+UFL,UFL A,AS,"U2 D': R D R', U'"
+UFL,UFL A,AT,"U2 D: R D' R', U'"
+UFL,UFL A,AU,"U R D R': D', R' U R"
+UFL,UFL A,AV,"U R' D R: U, R D' R'"
+UFL,UFL A,AW,"U' R D' R': R' D R, U'"
+UFL,UFL A,AX,"U' R' D' R: R U' R', D"
+UFL,UFL B,BA,"R D R' U: R D' R', U"
+UFL,UFL B,BE,U R' D: U'/R D R'
+UFL,UFL B,BG,U'/R' D R
+UFL,UFL B,BH,"U2, R D' R'"
+UFL,UFL B,BK,D': U'/R' D R
+UFL,UFL B,BL,D: U'/R' D' R
+UFL,UFL B,BO,"U2, R D R'"
+UFL,UFL B,BP,U'/R' D' R
+UFL,UFL B,BR,l D: U/R' D' R
+UFL,UFL B,BS,D: U'/R' D R
+UFL,UFL B,BT,D': U'/R' D' R
+UFL,UFL B,BU,"R U D R': D', R' U R"
+UFL,UFL B,BV,"R' D R: U2, R D' R'"
+UFL,UFL B,BW,"U' R D' R': R' D R, U2"
+UFL,UFL B,BX,R' B R: U'/R' D' R
+UFL,UFL E,EB,U R' D: U/R D R'
+UFL,UFL E,EG,"U R': U2, R' D R"
+UFL,UFL E,EH,U R': U/R D' R'
+UFL,UFL E,EK,"U D' R': U2, R' D R"
+UFL,UFL E,EL,U' R: U/R' D R
+UFL,UFL E,EN,R2 U R': U/R D R'
+UFL,UFL E,EO,R U R': U/R D R'
+UFL,UFL E,EP,U R': U/R D R'
+UFL,UFL E,EQ,"U R': U2, R' D' R"
+UFL,UFL E,ES,"U D R': U2, R' D R"
+UFL,UFL E,ET,U' R: U/R' D' R
+UFL,UFL E,EU,"U' D' R: R D' R', U2"
+UFL,UFL E,EV,R' U' R: U/R' D' R
+UFL,UFL E,EW,"U' D R: R D' R', U2"
+UFL,UFL E,EX,"U' R: R D' R', U2"
+UFL,UFL G,GA,"U2: R' D R, U"
+UFL,UFL G,GB,U/R' D R
+UFL,UFL G,GE,"U R': R' D R, U2"
+UFL,UFL G,GH,"D R D: U', R' D' R"
+UFL,UFL G,GK,"D, R U' R'"
+UFL,UFL G,GN,R: D/R U' R'
+UFL,UFL G,GO,D/R U' R'
+UFL,UFL G,GP,R': D/R U' R'
+UFL,UFL G,GQ,"R': R' D R, U'"
+UFL,UFL G,GR,"U' R' U': R U R', D"
+UFL,UFL G,GS,"D: R U' R', D"
+UFL,UFL G,GT,R': U/R' D R
+UFL,UFL G,GV,"D R D': U', R' D R"
+UFL,UFL G,GW,"R: D, R U' R'"
+UFL,UFL G,GX,"D R U': F2, U R' U' R"
+UFL,UFL H,HA,"U: R D' R', U"
+UFL,UFL H,HB,"R D' R', U2"
+UFL,UFL H,HE,U R': U'/R D' R'
+UFL,UFL H,HG,"D R D: R' D' R, U'"
+UFL,UFL H,HK,"R U': R D' R', U'"
+UFL,UFL H,HL,"U' D2: R U R', D'"
+UFL,UFL H,HN,"U R: R D' R', U"
+UFL,UFL H,HO,R U: D'/R' U R
+UFL,UFL H,HP,"D2, U' R U R'"
+UFL,UFL H,HQ,"R' U': R D' R', U'"
+UFL,UFL H,HR,"U2 R U': R' U R, D'"
+UFL,UFL H,HT,"D', R' U2 R"
+UFL,UFL H,HU,D R' U': D/R U R'
+UFL,UFL H,HV,"U R': D', R' U R"
+UFL,UFL H,HW,"U' R D' R': R' D R, U"
+UFL,UFL K,KA,"U2 D': R' D R, U"
+UFL,UFL K,KB,D': U/R' D R
+UFL,UFL K,KE,"U D' R': R' D R, U2"
+UFL,UFL K,KG,"R U' R', D"
+UFL,UFL K,KH,"R U': U', R D' R'"
+UFL,UFL K,KL,"R D: U', R' D' R"
+UFL,UFL K,KN,"R U2: R D R', U"
+UFL,UFL K,KO,"R U' R', D'"
+UFL,UFL K,KQ,"D' R': R' D R, U'"
+UFL,UFL K,KR,"R U' R': R' D' R, U'"
+UFL,UFL K,KS,"R U' R', D2"
+UFL,UFL K,KT,D' R': D/R U' R'
+UFL,UFL K,KU,"R U': F2, U R' U' R"
+UFL,UFL K,KW,"R D': U', R' D R"
+UFL,UFL K,KX,"D' R: D, R U' R'"
+UFL,UFL L,LA,"U2 D: R' D' R, U"
+UFL,UFL L,LB,D: U/R' D' R
+UFL,UFL L,LE,U' R: U'/R' D R
+UFL,UFL L,LH,"U' D: R U R', D "
+UFL,UFL L,LK,"R D: R' D' R, U'"
+UFL,UFL L,LN,"R2 U': D, R U R'"
+UFL,UFL L,LO,"R U': D, R U R'"
+UFL,UFL L,LP,"U': D, R U R'"
+UFL,UFL L,LQ,"R' D: R' D' R, U'"
+UFL,UFL L,LR,"U' D R' U': R U R', D'"
+UFL,UFL L,LS,D R': D'/R U' R'
+UFL,UFL L,LT,U': D/R U R'
+UFL,UFL L,LV,R' U': D/R U R'
+UFL,UFL L,LW,"U' D R: R D' R', U'"
+UFL,UFL L,LX,"U' D R D: U, R' D' R"
+UFL,UFL N,NA,"R' F R, B'"
+UFL,UFL N,NE,R2 U R': U'/R D R'
+UFL,UFL N,NG,R: D'/R U' R'
+UFL,UFL N,NH,"U R: U, R D' R'"
+UFL,UFL N,NK,"R U': R D R', U'"
+UFL,UFL N,NL,"R2 U': R U R', D"
+UFL,UFL N,NO,"U' R' U2: R' D' R, U'"
+UFL,UFL N,NP,"U' R': R' U R, D"
+UFL,UFL N,NR,"L, F R' F'"
+UFL,UFL N,NS,"l' U2: R' D R, U'"
+UFL,UFL N,NT,"U D R: U, R D' R' "
+UFL,UFL N,NU,"U2 R': R' D R, U'"
+UFL,UFL N,NV,"D R: D', R U' R'"
+UFL,UFL N,NW,"R: D', R U' R'"
+UFL,UFL N,NX,"D' R: D', R U' R'"
+UFL,UFL O,OA,"U: R D R', U"
+UFL,UFL O,OB,"R D R', U2"
+UFL,UFL O,OE,R U R': U'/R D R'
+UFL,UFL O,OG,D'/R U' R'
+UFL,UFL O,OH,R U: D/R' U R
+UFL,UFL O,OK,"D', R U' R'"
+UFL,UFL O,OL,"R U': R U R', D"
+UFL,UFL O,ON,"U' R' U: R' D' R, U"
+UFL,UFL O,OP,"U' R' U: D', R U R'"
+UFL,UFL O,OQ,"D2 R': R' D R, U'"
+UFL,UFL O,OR,"U R' U', L'"
+UFL,UFL O,OS,"D': R U' R', D'"
+UFL,UFL O,OU,"U2 R': R' D R, U"
+UFL,UFL O,OV,"D' R U': F2, U R' U' R"
+UFL,UFL O,OX,"D' R D': U', R' D R"
+UFL,UFL P,PA,"U2: R' D' R, U"
+UFL,UFL P,PB,U/R' D' R
+UFL,UFL P,PE,U R': U'/R D R'
+UFL,UFL P,PG,"R' D': R U' R', D2"
+UFL,UFL P,PH,"U' R U R', D2"
+UFL,UFL P,PL,"U': R U R', D"
+UFL,UFL P,PN,"U' R': D, R' U R"
+UFL,UFL P,PO,"U' R' U: R U R', D'"
+UFL,UFL P,PQ,"R' U': R D R', U'"
+UFL,UFL P,PR,"U' R' U': R U R', D'"
+UFL,UFL P,PS,"R' D': R U' R', D'"
+UFL,UFL P,PT,"U': R U R', D'"
+UFL,UFL P,PU,"U' R D: U, R' D' R"
+UFL,UFL P,PW,F: D/R U R'
+UFL,UFL P,PX,"U' R: R D' R', U'"
+UFL,UFL Q,QA,l: U/R' D R
+UFL,UFL Q,QE,"U R': R' D' R, U2"
+UFL,UFL Q,QG,"R': U', R' D R"
+UFL,UFL Q,QH,"R' U2: R D' R', U"
+UFL,UFL Q,QK,"D' R': U', R' D R"
+UFL,UFL Q,QL,"R' D: U', R' D' R"
+UFL,UFL Q,QO,"D2 R': U', R' D R"
+UFL,UFL Q,QP,"R' U': U', R D R'"
+UFL,UFL Q,QR,"U R U', L'"
+UFL,UFL Q,QS,"D R': U', R' D R"
+UFL,UFL Q,QT,"D R' U2: R D' R', U"
+UFL,UFL Q,QU,"U' D' R: R D' R', U"
+UFL,UFL Q,QV,"R' D': U', R' D' R"
+UFL,UFL Q,QW,"R' U' R: U, R D R'"
+UFL,UFL Q,QX,"U' R: R D' R', U"
+UFL,UFL R,RB,l D: U'/R' D' R
+UFL,UFL R,RG,"U' R' U': D, R U R'"
+UFL,UFL R,RH,"U2 R U': D', R' U R"
+UFL,UFL R,RK,"R U' R': U', R' D' R"
+UFL,UFL R,RL,"U' D R' U': D', R U R'"
+UFL,UFL R,RN,"F R' F', L"
+UFL,UFL R,RO,"L', U R' U'"
+UFL,UFL R,RP,"U' R' U': D', R U R'"
+UFL,UFL R,RQ,"L', U R U'"
+UFL,UFL R,RS,"U R U: R' U' R, D'"
+UFL,UFL R,RT,"U' D' R' U': D', R U R'"
+UFL,UFL R,RU,"U2 R' U: R U' R', D"
+UFL,UFL R,RV,"U D R U: R' U' R, D"
+UFL,UFL R,RW,"U R U: R' U' R, D"
+UFL,UFL R,RX,"U D' R U: R' U' R, D"
+UFL,UFL S,SA,"U D': R D R', U"
+UFL,UFL S,SB,D: U/R' D R
+UFL,UFL S,SE,"U D R': R' D R, U2"
+UFL,UFL S,SG,"D2: R U' R', D'"
+UFL,UFL S,SK,"D2, R U' R'"
+UFL,UFL S,SL,D R': D/R U' R'
+UFL,UFL S,SN,"l' U: R' D R, U"
+UFL,UFL S,SO,"D2: R U' R', D"
+UFL,UFL S,SP,"R' D2: R U' R', D"
+UFL,UFL S,SQ,"D R': R' D R, U'"
+UFL,UFL S,SR,"U R U: D', R' U' R"
+UFL,UFL S,ST,R' D: U/R' D R
+UFL,UFL S,SU,"F R: U2, R D' R'"
+UFL,UFL S,SV,"D R: D, R U' R'"
+UFL,UFL S,SW,"R: D2, R U' R'"
+UFL,UFL T,TA,"U D: R D' R', U"
+UFL,UFL T,TB,D': U/R' D' R
+UFL,UFL T,TE,U' R: U'/R' D' R
+UFL,UFL T,TG,R': U'/R' D R
+UFL,UFL T,TH,"R' U2 R, D'"
+UFL,UFL T,TK,D' R': D'/R U' R'
+UFL,UFL T,TL,U': D'/R U R'
+UFL,UFL T,TN,"U D R: R D' R', U "
+UFL,UFL T,TP,"D', U' R U R'"
+UFL,UFL T,TQ,"D R' U': R D' R', U'"
+UFL,UFL T,TR,"U' D' R' U': R U R', D'"
+UFL,UFL T,TS,R' D: U'/R' D R
+UFL,UFL T,TU,"U' D' R: R D' R', U'"
+UFL,UFL T,TV,R' D': U'/R' D' R
+UFL,UFL T,TX,U' R U': D/R' U R
+UFL,UFL U,UA,"U R D R': R' U R, D'"
+UFL,UFL U,UB,"R U D R': R' U R, D'"
+UFL,UFL U,UE,"U' D' R: U2, R D' R'"
+UFL,UFL U,UH,D R' U': D'/R U R'
+UFL,UFL U,UK,"U' R: F2, R' U R U'"
+UFL,UFL U,UN,"U2 R': U', R' D R"
+UFL,UFL U,UO,"U2 R': U, R' D R"
+UFL,UFL U,UP,"U' R D: R' D' R, U"
+UFL,UFL U,UQ,"U' D' R: U, R D' R'"
+UFL,UFL U,UR,"U2 R' U: D, R U' R'"
+UFL,UFL U,US,"F R: R D' R', U2"
+UFL,UFL U,UT,"U' D' R: U', R D' R'"
+UFL,UFL U,UV,"D: F2, D' R D R'"
+UFL,UFL U,UW,"R' U' D' R: U, R D' R'"
+UFL,UFL U,UX,"D' R' U' R: U, R D' R'"
+UFL,UFL V,VA,"U R' D R: R D' R', U"
+UFL,UFL V,VB,"R' D R: R D' R', U2"
+UFL,UFL V,VE,R' U' R: U'/R' D' R
+UFL,UFL V,VG,"D R D': R' D R, U'"
+UFL,UFL V,VH,"U R': R' U R, D'"
+UFL,UFL V,VL,R' U': D'/R U R'
+UFL,UFL V,VN,"D R: R U' R', D'"
+UFL,UFL V,VO,"U' D' R: F2, R' U R U'"
+UFL,UFL V,VQ,"R' D': R' D' R, U'"
+UFL,UFL V,VR,"U D R U: D, R' U' R"
+UFL,UFL V,VS,"D R: R U' R', D"
+UFL,UFL V,VT,"U R' D: R D' R', U"
+UFL,UFL V,VU,"R D R': F2, R D' R' D"
+UFL,UFL V,VW,"D R' U' R: R D' R', U"
+UFL,UFL V,VX,"U' R2: D', R2 U' R2 U R2"
+UFL,UFL W,WA,"U' R D' R': U', R' D R"
+UFL,UFL W,WB,"U R D' R': R' D R, U2"
+UFL,UFL W,WE,"U' D R: U2, R D' R'"
+UFL,UFL W,WG,"R: R U' R', D"
+UFL,UFL W,WH,"U' R D' R': U, R' D R"
+UFL,UFL W,WK,"R D': R' D R, U'"
+UFL,UFL W,WL,"U' D R: U', R D' R'"
+UFL,UFL W,WN,"R: R U' R', D'"
+UFL,UFL W,WP,F: D'/R U R'
+UFL,UFL W,WQ,"R' U' R: R D R', U"
+UFL,UFL W,WR,"U R U: D, R' U' R"
+UFL,UFL W,WS,"R: R U' R', D2"
+UFL,UFL W,WU,"R' U' D' R: R D' R', U"
+UFL,UFL W,WV,"D R' U' R: U, R D' R'"
+UFL,UFL W,WX,"R' U' R: R D' R', U"
+UFL,UFL X,XA,"U' R' D' R: D, R U' R'"
+UFL,UFL X,XB,R' B R: U/R' D' R
+UFL,UFL X,XE,"U' R: U2, R D' R'"
+UFL,UFL X,XG,"U' D R: F2, R' U R U'"
+UFL,UFL X,XK,"D' R: R U' R', D"
+UFL,UFL X,XL,"U' D R D: R' D' R, U"
+UFL,UFL X,XN,"D' R: R U' R', D'"
+UFL,UFL X,XO,"D' R D': R' D R, U'"
+UFL,UFL X,XP,"U' R: U', R D' R'"
+UFL,UFL X,XQ,"U' R: U, R D' R'"
+UFL,UFL X,XR,"U D' R U: D, R' U' R"
+UFL,UFL X,XT,U' R U': D'/R' U R
+UFL,UFL X,XU,"D' R' U' R: R D' R', U"
+UFL,UFL X,XV,"U2 R2 U R2: D', R2 U' R2 U R2"
+UFL,UFL X,XW,"R' U' R: U, R D' R'"
+UBL,UBL B,BG,"U: U, R' D R"
+UBL,UBL B,BH,"U, R D' R'"
+UBL,UBL B,BK,"D: U, R D R'"
+UBL,UBL B,BL,"D': U, R D' R'"
+UBL,UBL B,BO,"U, R D R'"
+UBL,UBL B,BP,"U2: R' D' R, U'"
+UBL,UBL B,BS,"D': U, R D R'"
+UBL,UBL B,BT,"D: U, R D' R'"
+UBL,UBL B,BU,"R D R': D', R' U R"
+UBL,UBL B,BV,"R' D R: U, R D' R'"
+UBL,UBL B,BW,"U, R D' R' U R' D R"
+UBL,UBL B,BX,"U: B2, U' R U R'"
+UBL,UBL G,GB,"U: R' D R, U"
+UBL,UBL G,GH,"D' R' D': R D R', U"
+UBL,UBL G,GK,"D, R U2 R'"
+UBL,UBL G,GN,"D' R U: D', R' U' R"
+UBL,UBL G,GO,U': D/R U' R'
+UBL,UBL G,GP,U R': D/R U R'
+UBL,UBL G,GQ,"R': R' D R, U2"
+UBL,UBL G,GS,"U' D: R U' R', D"
+UBL,UBL G,GT,"R' U: R' D R, U"
+UBL,UBL G,GV,R' D R: U/R D' R'
+UBL,UBL G,GW,"U' R: D, R U' R'"
+UBL,UBL G,GX,D' R U: D'/R' U' R
+UBL,UBL H,HB,"R D' R', U"
+UBL,UBL H,HG,"D' R' D': U, R D R'"
+UBL,UBL H,HK,R: U'/R D' R'
+UBL,UBL H,HL,"D': R' U R, D'"
+UBL,UBL H,HN,"U R U': R' U R, D'"
+UBL,UBL H,HO,R: D'/R' U R
+UBL,UBL H,HP,D'/R' U R
+UBL,UBL H,HQ,R': U'/R D' R'
+UBL,UBL H,HT,"D', R' U R"
+UBL,UBL H,HU,"D' R' U: B2, U' R U R'"
+UBL,UBL H,HV,"R': D', R' U R"
+UBL,UBL H,HW,"R D' R' U2: R' D R, U'"
+UBL,UBL K,KB,"D: R D R', U"
+UBL,UBL K,KG,"R U2 R', D"
+UBL,UBL K,KH,R: U/R D' R'
+UBL,UBL K,KL,"U' R D: U', R' D' R"
+UBL,UBL K,KN,R: U/R D R'
+UBL,UBL K,KO,"R U2 R', D'"
+UBL,UBL K,KQ,"D' R': R' D R, U2"
+UBL,UBL K,KS,U: D/R' U' R
+UBL,UBL K,KT,D R: D/R' U R
+UBL,UBL K,KU,U R' U: D'/R U' R'
+UBL,UBL K,KW,"U' R D': U', R' D R"
+UBL,UBL K,KX,"U D R': R' D R, U"
+UBL,UBL L,LB,"D': R D' R', U"
+UBL,UBL L,LH,"D2: R' U R, D"
+UBL,UBL L,LK,"U' R D: R' D' R, U'"
+UBL,UBL L,LN,"U D' R U': R' U R, D'"
+UBL,UBL L,LO,"R D2: R' U R, D'"
+UBL,UBL L,LP,"D2: R' U R, D'"
+UBL,UBL L,LQ,R' D': U'/R D' R'
+UBL,UBL L,LS,D' R: D'/R' U R
+UBL,UBL L,LT,"D2, R' U R"
+UBL,UBL L,LV,"R': D2, R' U R"
+UBL,UBL L,LW,"D' R': D', R' U R"
+UBL,UBL L,LX,D' R2: U'/R D' R'
+UBL,UBL N,NG,"D' R U: R' U' R, D'"
+UBL,UBL N,NH,"U R U': D', R' U R"
+UBL,UBL N,NK,R: U'/R D R'
+UBL,UBL N,NL,"U D' R U': D', R' U R"
+UBL,UBL N,NO,"U R U': D, R' U R"
+UBL,UBL N,NP,"R' U R: R U' R', D'"
+UBL,UBL N,NS,"R U: R' U' R, D'"
+UBL,UBL N,NT,"U D R U': D', R' U R"
+UBL,UBL N,NU,"U R' U: R U' R', D"
+UBL,UBL N,NV,"D R U: R' U' R, D"
+UBL,UBL N,NW,"R U: R' U' R, D"
+UBL,UBL N,NX,"D' R U: R' U' R, D"
+UBL,UBL O,OB,"R D R', U"
+UBL,UBL O,OG,U': D'/R U' R'
+UBL,UBL O,OH,R: D/R' U R
+UBL,UBL O,OK,"D', R U2 R'"
+UBL,UBL O,OL,"R D: R' U R, D"
+UBL,UBL O,ON,"U R U': R' U R, D"
+UBL,UBL O,OP,"U R U': R' U' R, D"
+UBL,UBL O,OQ,D R' D': U'/R D R'
+UBL,UBL O,OS,"U: R' U' R, D'"
+UBL,UBL O,OU,"U R': R' D R, U"
+UBL,UBL O,OV,"R U R' D': U', R' D' R"
+UBL,UBL O,OX,"U R': R' D2 R, U"
+UBL,UBL P,PB,"U: R' D' R, U"
+UBL,UBL P,PG,U R': D'/R U R'
+UBL,UBL P,PH,D/R' U R
+UBL,UBL P,PL,"D: R' U R, D"
+UBL,UBL P,PN,"R' U R: D', R U' R'"
+UBL,UBL P,PO,"U R U': D, R' U' R"
+UBL,UBL P,PQ,R': U'/R D R'
+UBL,UBL P,PS,"U R' D': R U R', D'"
+UBL,UBL P,PT,"D, R' U R"
+UBL,UBL P,PU,"F': U2, R' D' R"
+UBL,UBL P,PW,"R U' D' R': U', R' D R"
+UBL,UBL P,PX,"D2 R': D', R' U R"
+UBL,UBL Q,QG,"R': U2, R' D R"
+UBL,UBL Q,QH,R': U/R D' R'
+UBL,UBL Q,QK,"D' R': U2, R' D R"
+UBL,UBL Q,QL,R' D': U/R D' R'
+UBL,UBL Q,QO,D R' D': U/R D R'
+UBL,UBL Q,QP,R': U/R D R'
+UBL,UBL Q,QS,R' D': U/R D R'
+UBL,UBL Q,QT,D R': U/R D' R'
+UBL,UBL Q,QU,D R' D: U/R D' R'
+UBL,UBL Q,QV,R' D: U/R D' R'
+UBL,UBL Q,QW,"R: B2, R' D R D'"
+UBL,UBL Q,QX,"D' R: B2, R' D R D'"
+UBL,UBL S,SB,"D': R D R', U"
+UBL,UBL S,SG,"U' D2: R U' R', D'"
+UBL,UBL S,SK,U: D'/R' U' R
+UBL,UBL S,SL,D' R: D/R' U R
+UBL,UBL S,SN,"R U: D', R' U' R"
+UBL,UBL S,SO,"U: D', R' U' R"
+UBL,UBL S,SP,"U R' D2: R U R', D"
+UBL,UBL S,SQ,R' D': U'/R D R'
+UBL,UBL S,ST,"U R' U', L"
+UBL,UBL S,SU,"U D R' D R: R D' R', U'"
+UBL,UBL S,SV,"U D' R': R' D R, U"
+UBL,UBL S,SW,R U: D'/R' U' R
+UBL,UBL T,TB,"D R D' R', U"
+UBL,UBL T,TG,"R' U2: R' D R, U'"
+UBL,UBL T,TH,"R' U R, D'"
+UBL,UBL T,TK,D R: D'/R' U R
+UBL,UBL T,TL,"R' U R, D2"
+UBL,UBL T,TN,"U D R U': R' U R, D'"
+UBL,UBL T,TP,"R' U R, D"
+UBL,UBL T,TQ,D R': U'/R D' R'
+UBL,UBL T,TS,"L, U R' U'"
+UBL,UBL T,TU,"D R': D', R' U R"
+UBL,UBL T,TV,"R' D: U, R D' R'"
+UBL,UBL T,TX,"R' U: B2, U' R U R'"
+UBL,UBL U,UB,"R D R': R' U R, D'"
+UBL,UBL U,UH,"U D' R': B2, R U' R' U"
+UBL,UBL U,UK,U R' U: D/R U' R'
+UBL,UBL U,UN,"U R' U: D, R U' R'"
+UBL,UBL U,UO,"U R': U, R' D R"
+UBL,UBL U,UP,"F': R' D' R, U2"
+UBL,UBL U,UQ,D R' D: U'/R D' R'
+UBL,UBL U,US,"U D R' D R: U', R D' R'"
+UBL,UBL U,UT,"D R': R' U R, D'"
+UBL,UBL U,UV,"R U R': U', R' D R"
+UBL,UBL U,UW,"D' R U D R': U', R' D R"
+UBL,UBL U,UX,"D R U R': R' D R, U'"
+UBL,UBL V,VB,"R' D R: R D' R', U"
+UBL,UBL V,VG,R' D R: U'/R D' R'
+UBL,UBL V,VH,"R': R' U R, D'"
+UBL,UBL V,VL,"R': R' U R, D2"
+UBL,UBL V,VN,"D R U: D, R' U' R"
+UBL,UBL V,VO,"R U R' D': R' D' R, U'"
+UBL,UBL V,VQ,R' D: U'/R D' R'
+UBL,UBL V,VS,"U D' R': U, R' D R"
+UBL,UBL V,VT,"R' D: R D' R', U"
+UBL,UBL V,VU,"R U R': R' D R, U'"
+UBL,UBL V,VW,"D' R U R': U', R' D R"
+UBL,UBL V,VX,"R U D R': R' D R, U'"
+UBL,UBL W,WB,"R D' R' U R' D R, U"
+UBL,UBL W,WG,"U' R: R U' R', D"
+UBL,UBL W,WH,"R D' R' U: R' D R, U"
+UBL,UBL W,WK,"U' R D': R' D R, U'"
+UBL,UBL W,WL,"D' R': R' U R, D'"
+UBL,UBL W,WN,"R U: D, R' U' R"
+UBL,UBL W,WP,"R U' D' R': R' D R, U'"
+UBL,UBL W,WQ,"D R D': B2, D R' D' R"
+UBL,UBL W,WS,R U: D/R' U' R
+UBL,UBL W,WU,"D' R U D R': R' D R, U'"
+UBL,UBL W,WV,"D' R U R': R' D R, U'"
+UBL,UBL W,WX,"R U D R': R' D R, U"
+UBL,UBL X,XB,"U: U' R U R', B2"
+UBL,UBL X,XG,D' R U: D/R' U' R
+UBL,UBL X,XK,"U D R': U, R' D R"
+UBL,UBL X,XL,D' R2: U/R D' R'
+UBL,UBL X,XN,"D' R U: D, R' U' R"
+UBL,UBL X,XO,"U R': U, R' D2 R"
+UBL,UBL X,XP,"D2 R': R' U R, D'"
+UBL,UBL X,XQ,"R D': B2, D R' D' R"
+UBL,UBL X,XT,"U R': B2, R U' R' U"
+UBL,UBL X,XU,"D R U R': U', R' D R"
+UBL,UBL X,XV,"R U D R': U', R' D R"
+UBL,UBL X,XW,"R U D R': U, R' D R"
+UBR,UBR G,GH,"R' D R D: U, R' D' R"
+UBR,UBR G,GK,"D2: R' U' R, D'"
+UBR,UBR G,GO,"D2, R' U' R"
+UBR,UBR G,GP,R': D/R U R'
+UBR,UBR G,GS,"D2: R' U' R, D"
+UBR,UBR G,GT,"U' R' U: R' D R, U"
+UBR,UBR G,GV,"R' D R: R D' R', U'"
+UBR,UBR G,GW,"D2 R': R' D R, U"
+UBR,UBR G,GX,D R' U: D'/R U' R'
+UBR,UBR H,HG,"R' D R D: R' D' R, U"
+UBR,UBR H,HK,"R U: R' U2 R, D'"
+UBR,UBR H,HL,"U D2: R U R', D'"
+UBR,UBR H,HO,U R: D'/R' U' R
+UBR,UBR H,HP,U': D'/R' U R
+UBR,UBR H,HT,"D', U' R' U R"
+UBR,UBR H,HU,"U' D' R' U: B2, U' R U R'"
+UBR,UBR H,HV,"U' R': D', R' U R"
+UBR,UBR H,HW,"U R D' R': R' D R, U"
+UBR,UBR K,KG,"D: R' U' R, D"
+UBR,UBR K,KH,"R U: D', R' U2 R"
+UBR,UBR K,KL,"U R': F', R D' R' D"
+UBR,UBR K,KO,"D, R' U' R"
+UBR,UBR K,KS,D/R' U' R
+UBR,UBR K,KT,D' R': D/R U R'
+UBR,UBR K,KU,R' U: D'/R U' R'
+UBR,UBR K,KW,R' U R: U/R' D' R
+UBR,UBR K,KX,"D R': R' D R, U"
+UBR,UBR L,LH,"U D: R U R', D"
+UBR,UBR L,LK,"U R': R D' R' D, F'"
+UBR,UBR L,LO,"U R D2: R' U' R, D'"
+UBR,UBR L,LP,"D, U R U R'"
+UBR,UBR L,LS,D R': D'/R U R'
+UBR,UBR L,LT,U: D/R U R'
+UBR,UBR L,LV,"U' R': D2, R' U R"
+UBR,UBR L,LW,"U D R: R D' R', U'"
+UBR,UBR L,LX,"U D R D: U, R' D' R"
+UBR,UBR O,OG,"R' U' R, D2"
+UBR,UBR O,OH,U R: D/R' U' R
+UBR,UBR O,OK,"R' U' R, D"
+UBR,UBR O,OL,"U R D: R' U' R, D"
+UBR,UBR O,OP,"R U': R' U' R, D"
+UBR,UBR O,OS,"R' U' R, D'"
+UBR,UBR O,OU,"R': R' D R, U"
+UBR,UBR O,OV,"R': U', R D' R' U R' D R"
+UBR,UBR O,OX,"R': R' D2 R, U"
+UBR,UBR P,PG,"R' D': R U R', D2"
+UBR,UBR P,PH,U': D/R' U R
+UBR,UBR P,PL,"U R U R', D"
+UBR,UBR P,PO,"R U': D, R' U' R"
+UBR,UBR P,PS,"R' D': R U R', D'"
+UBR,UBR P,PT,"D, U' R' U R"
+UBR,UBR P,PU,"U R D: U, R' D' R"
+UBR,UBR P,PW,"U' D R' U: B2, U' R U R'"
+UBR,UBR P,PX,"U R: R D' R', U'"
+UBR,UBR S,SG,"D': R' U' R, D'"
+UBR,UBR S,SK,D'/R' U' R
+UBR,UBR S,SL,D R': D/R U R'
+UBR,UBR S,SO,"D', R' U' R"
+UBR,UBR S,SP,"R' D2: R U R', D"
+UBR,UBR S,ST,"R', U' L U"
+UBR,UBR S,SU,"D' R': R' D2 R, U"
+UBR,UBR S,SV,"D' R': R' D R, U"
+UBR,UBR S,SW,"R' U R: R D' R', U2"
+UBR,UBR T,TG,"U' R' U2: R' D R, U'"
+UBR,UBR T,TH,"U' R' U R, D'"
+UBR,UBR T,TK,D' R': D'/R U R'
+UBR,UBR T,TL,U: D'/R U R'
+UBR,UBR T,TP,"U' R' U R, D"
+UBR,UBR T,TS,"U' L U, R'"
+UBR,UBR T,TU,"R2 U: D, R U' R'"
+UBR,UBR T,TV,"U' R' D: U, R D' R'"
+UBR,UBR T,TX,"U' R' U: B2, U' R U R'"
+UBR,UBR U,UH,"D' R': B2, R U' R' U"
+UBR,UBR U,UK,R' U: D/R U' R'
+UBR,UBR U,UO,"R': U, R' D R"
+UBR,UBR U,UP,"U R D: R' D' R, U"
+UBR,UBR U,US,"D' R': U, R' D2 R"
+UBR,UBR U,UT,"R2 U: R U' R', D"
+UBR,UBR U,UV,"R' U R: D, R U' R'"
+UBR,UBR U,UW,R' U R: U/R' D R
+UBR,UBR U,UX,"R' U D: R U' R', D"
+UBR,UBR V,VG,"R' D R: U', R D' R'"
+UBR,UBR V,VH,"U' R': R' U R, D'"
+UBR,UBR V,VL,"U' R': R' U R, D2"
+UBR,UBR V,VO,"R': R D' R' U R' D R, U'"
+UBR,UBR V,VS,"D' R': U, R' D R"
+UBR,UBR V,VT,"U' R' D: R D' R', U"
+UBR,UBR V,VU,"R' U R: R U' R', D"
+UBR,UBR V,VW,"D, R2 U' R2 U R2"
+UBR,UBR V,VX,"R' U R: R U' R', D2"
+UBR,UBR W,WG,"D2 R': U, R' D R"
+UBR,UBR W,WH,"U R D' R': U, R' D R"
+UBR,UBR W,WK,R' U R: U'/R' D' R
+UBR,UBR W,WL,"U D R: U', R D' R'"
+UBR,UBR W,WP,"D R': B2, R U' R' U"
+UBR,UBR W,WS,"R' U R: U2, R D' R'"
+UBR,UBR W,WU,R' U R: U'/R' D R
+UBR,UBR W,WV,"R2 U' R2 U R2, D"
+UBR,UBR W,WX,"R2 U' R2 U R2, D'"
+UBR,UBR X,XG,D R' U: D/R U' R'
+UBR,UBR X,XK,"D R': U, R' D R"
+UBR,UBR X,XL,"U D R D: R' D' R, U"
+UBR,UBR X,XO,"R': U, R' D2 R"
+UBR,UBR X,XP,"U R: U', R D' R'"
+UBR,UBR X,XT,"R': B2, R U' R' U"
+UBR,UBR X,XU,"R' U D2: R U' R', D'"
+UBR,UBR X,XV,"R' U R: D2, R U' R'"
+UBR,UBR X,XW,"D', R2 U' R2 U R2"
+DFR,DFR G,GH,"B: l' D' l, F'"
+DFR,DFR G,GO,"R' U D R: U', R D' R'"
+DFR,DFR G,GS,"l' D l, F'"
+DFR,DFR G,GT,"R D' R' D, F'"
+DFR,DFR G,GW,"R: D, R U R'"
+DFR,DFR G,GX,"F': R U R', D2"
+DFR,DFR H,HG,"B: F', l' D' l"
+DFR,DFR H,HL,"R' F D': R U' R', D'"
+DFR,DFR H,HO,"R': R2 U' R2 U R2, D'"
+DFR,DFR H,HT,"D' R: D, R U R'"
+DFR,DFR H,HU,"D R': D2, R' U' R"
+DFR,DFR H,HW,"R': R' U' R, D'"
+DFR,DFR L,LH,"R' F D2: R U' R', D"
+DFR,DFR L,LO,"R: D, R2 U R2 U' R2"
+DFR,DFR L,LS,"r U D L': F2, L U' L' U "
+DFR,DFR L,LT,R' U: D'/R U R'
+DFR,DFR L,LW,"R': R' U' R, D2"
+DFR,DFR L,LX,"L' U' L' U: F2, U' L U L'"
+DFR,DFR O,OG,"R' U D R: R D' R', U'"
+DFR,DFR O,OH,"R': D', R2 U' R2 U R2"
+DFR,DFR O,OL,"R: R2 U R2 U' R2, D"
+DFR,DFR O,OS,"D' R': D2, R' U' R"
+DFR,DFR O,OU,"D R: R U R', D2"
+DFR,DFR O,OX,"R U' D' R': U, R' D R"
+DFR,DFR S,SG,"F', l' D l"
+DFR,DFR S,SL,"r D L' U: F2, U' L U L'"
+DFR,DFR S,SO,"D' R': R' U' R, D2"
+DFR,DFR S,ST,"R' D' R U: R U' R', D'"
+DFR,DFR S,SU,"D R: R U R', D"
+DFR,DFR S,SW,"R: D2, R U R'"
+DFR,DFR T,TG,"F', R D' R' D"
+DFR,DFR T,TH,"D' R: R U R', D"
+DFR,DFR T,TL,R' U: D/R U R'
+DFR,DFR T,TS,"R' D' R U: D', R U' R'"
+DFR,DFR T,TU,"R U: R U' R', D"
+DFR,DFR T,TX,"R U: R U' R', D2"
+DFR,DFR U,UH,"R' D' R: D2, R U R'"
+DFR,DFR U,UO,"D R: D2, R U R'"
+DFR,DFR U,US,"D R: D, R U R'"
+DFR,DFR U,UT,"R U: D, R U' R'"
+DFR,DFR U,UW,R U R': D/R U' R'
+DFR,DFR U,UX,"R U R' D: R U' R', D"
+DFR,DFR W,WG,"R: R U R', D"
+DFR,DFR W,WH,"R': D', R' U' R"
+DFR,DFR W,WL,"R': D2, R' U' R"
+DFR,DFR W,WS,"R: R U R', D2"
+DFR,DFR W,WU,R U R': D'/R U' R'
+DFR,DFR W,WX,"R U R' D': R U' R', D'"
+DFR,DFR X,XG,"F': D2, R U R'"
+DFR,DFR X,XL,"L2: F2, L U' L' U "
+DFR,DFR X,XO,"R U' D' R': R' D R, U"
+DFR,DFR X,XT,"R U: D2, R U' R'"
+DFR,DFR X,XU,"R U R' D2: R U' R', D'"
+DFR,DFR X,XW,"R U R' D2: R U' R', D"
+DFL,DFL H,HO,R D R' U: D'/R U R'
+DFL,DFL H,HT,"D' R: D2, R U R'"
+DFL,DFL H,HW,"B: D2, B' R B R'"
+DFL,DFL O,OH,R D R' U: D/R U R'
+DFL,DFL O,OS,"D' R': D', R' U' R"
+DFL,DFL O,OX,"l D' l', B"
+DFL,DFL S,SO,"D' R': R' U' R, D'"
+DFL,DFL S,ST,"L, D' R' D"
+DFL,DFL S,SW,l' U': D/R U R'
+DFL,DFL T,TH,"D' R: R U R', D2"
+DFL,DFL T,TS,"D' R' D, L"
+DFL,DFL T,TX,l': D'/R U' R'
+DFL,DFL W,WH,"B: B' R B R', D2"
+DFL,DFL W,WS,l' U': D'/R U R'
+DFL,DFL W,WX,"R' U D2: R U R', D'"
+DFL,DFL X,XO,"B, l D' l'"
+DFL,DFL X,XT,l': D/R U' R'
+DFL,DFL X,XW,"R' U D: R U R', D"

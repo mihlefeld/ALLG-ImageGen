@@ -1,6 +1,7 @@
 name: 3x3 CFSO Trainer
 vis: config/3x3/CFSO/vis.yaml
 puzzle: config/3x3/puzzle.yaml
+destination: alggen/3X3/CFSO
 metadata:
   trainerTitle: 3x3 CFSO Trainer
   preRotations:
@@ -33,7 +34,7 @@ parser:
   document_format: allg-csv
   notation: cleanup
   source_link: null
-  source_path: data/3x3/CFSO/3x3cfso.csv
+  source_path: algdocs/3x3/cfso.csv
   algsets:
   - CFSO
   refrot:

@@ -1,6 +1,7 @@
 name: Skewb TCLL Trainer
 vis: config/Skewb/L2L/vis.yaml
 puzzle: config/Skewb/puzzle.yaml
+destination: alggen/SKEWB/TCLL
 metadata:
   trainerTitle: Skewb TCLL Trainer
   preRotations:
@@ -46,7 +47,7 @@ parser:
   document_format: allg-csv-skewb
   notation: cleanup
   source_link: null
-  source_path: data/Skewb/TCLL/skewbtcll.csv
+  source_path: algdocs/Skewb/tcll.csv
   algsets:
   - Twoface
   - Pinwheel L

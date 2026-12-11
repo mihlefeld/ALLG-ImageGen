@@ -1,0 +1,706 @@
+Algset,Group,Name,Algs
+TCLL+,Hammer,H1,"R' F R F' R' F R F'
+(U) R U2 R' U2 R2 U R2 U' R2
+y' (U) R2 U' R2 U R2 U2 R' U2 R"
+TCLL+,Hammer,H2,"y' R' U2 R U' y R U' R'
+(U) F R' F' R U R U2 R' U R U' R'
+(U) F R' F' U' R U' R U2 R
+(U) R' F R U' R2 U R2 U' R2 F"
+TCLL+,Hammer,H3,"y' (U) R' U' R U' R2 F R F' R
+F R' F' R2 U' R' U2 R U R'
+R U2 F R F' U R' U R U' R'"
+TCLL+,Hammer,H4,"(U2) R' F' R U2 R U R' F2
+y (U2) F R U R' U R' F R F2
+R U R' F R' F' R U F R' F' R "
+TCLL+,Hammer,H5,"(U) R' U R U' R U' R2 F R2 F'
+y F' L' U' L U L F L2' U' L
+(U) R' F' R U2 R U' R2 F2 R F2
+(U2) R' U R' U2 F R F' R U’ R
+(U) R2 U' R2 U2 R U R' F R2 F'
+(U) F' U R' F2 R2 U R' U' R' F R
+F R' F' R2 U2 R' U' F R' F' R "
+TCLL+,Hammer,H6,"y' (U') R' U' R' F R F' R U R' U' R
+(U) R U R' F R F' R U R' U R'
+(U) R U R' F R U R' y' R U' R'
+y' (U2) R' U' F R' F' R2 U R' U' R"
+TCLL+,Spaceship,SS1,"y' (U2) R' U' R U R' U' R
+(U2) R2 U R' U R' U2 R' U R'
+y' R U2 R' U2 R2 U' R"
+TCLL+,Spaceship,SS2,"(U) R' F R F' R' F R U R U' R' F'
+y' (U') R' U' R U R' U' F R2 F' U' R' U' R2 U R'
+y  (U') F R U' R' U' R U' R' U F' "
+TCLL+,Spaceship,SS3,"(U) R U' R' U R2 U' R' F R' F'
+y' (U') R U2 R' F R F' R' U2 R'"
+TCLL+,Spaceship,SS4,"(U) R U' R2 F R U R U' R' F'
+(U') R U' R' U2 R U' R' U' R' F R F'
+y R U R' U' R' F R2 U2 R' U F'
+y (U') R U' R' F U' R' F2 R2 U' R' F "
+TCLL+,Spaceship,SS5,"(U) R U2' R' U R' F R F' R U' R'
+y (U) F2 L' U L U2 L F' L'"
+TCLL+,Spaceship,SS6,"(U2) R U' R' F R F' R U R2 U' R U' R'
+(U2) R' U' R U' R' F R F' R' F R' F'
+(U2) R' F2 R U' R' F2 R2 U R' F2
+(U) R' F' R U2 R' F' R2 U R' F2
+y (U2) R' F' R U F' R U2 R' U R U2 R' "
+TCLL+,Stollery,S1,"R U R' U F' R U' R' F2
+y' (U') R2 U' R2 U R' U2 R U2 R'
+(U2) R' U2 R U2 R' U R2 U' R2
+(U') R U R' U R2 U2 R' U' R U' R2"
+TCLL+,Stollery,S2,"(U2) R' F R U' F' R U2 R' F2
+y' (U2) R' F R2 F' R2 U' R U R'
+y' (U2) R U' R' U F R F' R2
+R U F R' F' U' R' U R U' R'"
+TCLL+,Stollery,S3,"(U) R U' R' U' R U' R' U R' F R F'
+R U R' U F R F' R U R2
+y' (U2) R' U' R U R2 F R F' R U2 R' U R
+F R' F' R2 U2 R' U' R U R'"
+TCLL+,Stollery,S4,"R U R' F R' F' R U R U R'
+R U R' F R' F' U' R U R
+R U R' F R U R' U' R' F' R
+y (U2) F' R U R2 F' R2 U R' U R U2 R' "
+TCLL+,Stollery,S5,"(U') R2 F R F' U R U' R U' R2
+R U' R2 F2 R F2 R' F2 R
+y' (U') R' U2 R U R' U' R' F R F' R
+y (U) R' U' R U2 R' F2 R' F R2"
+TCLL+,Stollery,S6,"R' U' F R F' U R2 U' R'
+(U') R2 U' R' U2 R U R' U' F R F'
+y' F' U F U' R2 U' R2 U R'
+(U') R' U R2 U' R2' U' F R F'"
+TCLL+,Pinwheel,P1,"y' F' R U R U2 R2 F' U R F'
+y R U2 R' U2 R U2 R' F' R U R' F'
+R' U2 R U2 R' U2 R U' R U' R2
+F' U R U' R2 F2 R y' R U R'
+F' U R U' R' U R' U' F2 U R"
+TCLL+,Pinwheel,P2,"R' F' U' F R2 U' R U2 R
+y' R' U' R U R' U2 F R' F' R U R
+R U F R' F' R2 U' R2 U' R U2 R
+R F R F' R2' U2 R U2 R
+R' F R2 U' R' U R U' R' F R U R' F'"
+TCLL+,Pinwheel,P3,"F R F' U2 R U' R2 F R2 F'
+(U2) R U' R2' y R U' R' U' R U' R'
+y' (U) R' F2 R U' R' U2 R' F R2"
+TCLL+,Two-Face,TF1,"y' (U) R2 U' R2 U R' U R U' R'
+(U) R U R' U' R2 U R2 U' R2"
+TCLL+,Two-Face,TF2,"y' (U) R' U2 R' F R F' R
+R' F2 R U' R U R' F2"
+TCLL+,Two-Face,TF3,"R U' R' U F' R' F' R F
+y' R' F' U' F R U R' U' R"
+TCLL+,Two-Face,TF4,"(U) R U R' U2 R' F R F' U R U2 R'
+(U') R' U R F R' F' R U' R2
+(U') R' U R U' R U' F R F' R"
+TCLL+,Turtle,T1,"R U' R' U R U' R'
+y' R' U R' U2 R' U R' U R2
+(U) R U' R' U R U R' U' R U' R'"
+TCLL+,Turtle,T2,"y R U' R' F2 R U R' F' R' F R
+(U) F' R' F R2 U' R' F2 R U R'
+(U') R U R' F' R2 F' R2 F R2
+y' (U2) R' U2 R U R' F R' F' R2 U R' U' R
+y (U2) F U2 R U' R2 F R F2
+y R' F' R U F' R U R2 F R F' R U R'
+(U') R' U2 F2 R U R U' R2 F U' F'"
+TCLL+,Turtle,T3,"(U) F R' F' R U' R' F R F' R U' R'
+R' F R2 U R' F' R U' R' F'
+R' F R F' R' U2 R' U2 R
+y (U') R U R' F' R U R2 F' R2 U R' "
+TCLL+,Turtle,T4,"(U2) y' R' U' R U' y R U2 R'
+(U2) R' U R' F' U F U' R U2 R U2 R'"
+TCLL+,Turtle,T5,"(U2) R' F R F' U2 R U2 R'
+R U F R F' U R'
+y' (U') R' U' R U2 F R' F'
+F R U R U' R F'"
+TCLL+,Turtle,T6,"(U2) R U R2 F R F' U2 R U' R'
+y' (U') R' U R U2 R' F R' F' R2
+(U2) R' U F R F' R2 U2 R
+(U2) F' R U2 R' F2 U2 R' F R
+R U' R2' F R2 U' R' U' R U R' F'"
+TCLL+,Pinwheel-Poser,PP1,"(U') R2 F R2 F' R' U' F R F'
+y R U R' U' R U2 R' F' R U R' F'
+y' (U2) R2 U R' U R U2 R' U R U' R
+(U2) R U R' F R U R' F U' R U R' U' F'"
+TCLL+,Pinwheel-Poser,PP2,"(U') R' F R2 F' R U R' U2 R'
+(U') R' F R F' R' F R2 U R' U' F'
+y (U') R' F' R U R F' U' R' U' R2 U R'"
+TCLL+,Pinwheel-Poser,PP3,"R U R' U2 R' F R F' R U' R'
+(U') R' U2 R2 U' F R F' U2 R
+(U') R U' R2 F R2 F' U' R' U' R
+y F' R U R' U2 R2 F R U' R"
+TCLL+,Pinwheel-Poser,PP4,"y (U2) F' R U R2 F' R
+(U') F2 R U R' U2 F
+y' (U') R2 F R F' U2 R"
+TCLL+,Pinwheel-Poser,PP5,"R U' R2 F R F'
+y F U2 R' F R F2"
+TCLL+,Pinwheel-Poser,PP6,"(U2) F' U R' F2 R F
+(U') R F R2 F' U R'
+(U2) y' R' U2 R F R2 F'"
+TCLL+,Gun,G1,"R U' R' U2 R U2 R'
+(U) R U2 R' F' R U' R' F2
+R U' R' U' R U' R' U2 R U' R'
+y' R' U R' U' R2 U R2
+R2 U R2 U' R' U R'
+R2 U' R2 U2 R2 U R' U R'"
+TCLL+,Gun,G2,"y (U') F' R' F2 R F' R' F R2 U' R'
+(U2) R' F' R2 U R' F' R U2 R' F'
+(U) F R' F' R2 U R' F R' F' R2 U R'
+(U') F' U R U2 R' F U2 R' F R"
+TCLL+,Gun,G3,"R' F R F' U R U' R'
+(U) R U' R' F' U' F
+y R' F' R U F' R U R' "
+TCLL+,Gun,G4,"R U' R' U R U2 R' F R' F' R
+y (U) F' R U R2 F' R2 U R' U' R' F R F' "
+TCLL+,Gun,G5,"(U2) R U R' U R U R2 F R F'
+(U2) R' F' R2 U' R2 F R U' F'
+y' R2' F R F' R U R' U R"
+TCLL+,Gun,G6,"(U) R U2 R' F R F' R U R2
+(U2) R F' U F R' U2 R'
+y (U) F2 R' F R U' R U2 R' "
+TCLL-,Hammer,H1,(U') x U R' U' R U R' U' R x'
+TCLL-,Hammer,H2,"y' (U') F R2 F' U R' U R
+(U') R U2 R' y' U R' U R"
+TCLL-,Hammer,H3,"(U2) R U R' U2 F R' F' R2 U' R'
+R2 U' R' U2 R' U2 F R' F'
+y' R2' F R F' R U2 R' U' R
+(U') R' F R y' R U' R2 U R2"
+TCLL-,Hammer,H4,"(U') R U R' F R' F' R U' R U2 R'
+(U) F R F' U2 F' U' F R2"
+TCLL-,Hammer,H5,"R' U2 R' U2 R U' R' F R F'
+(U') R' F R F' R2 U R2 U' R2
+(U') F R U R' U' R' F' R2 U R'
+y (U2) F U' R U2 R2 F' R U R U' R' "
+TCLL-,Hammer,H6," R U' R U' R' F R' F' R U' R'
+y' (U') R' U R U' R2 F R F' U R
+y' (U2) R2 F R F' R U R' U' R' F R F' R
+(U) R U2 R2 F R F' U2 R U R'"
+TCLL-,Spaceship,SS1,R U R' U' R U R'
+TCLL-,Spaceship,SS2,"(U2) R U R' U R' F R F' U2 R U R'
+(U2) F R U R' U' R' F' R F R' F' R
+y F U' R U R' U' F' R' F R
+(U) R U2 R2 F R F' R U' R' U' R U R'
+(U) R2 U' R' U2 R' F R U R' U' R F'
+R U' R' U F R F' R U R' U R'"
+TCLL-,Spaceship,SS3,"(U') R U R' F R' F' R U R' F R F'
+(U') R' U2 R U2 R F R' F' R
+(U') F R U R' F R U' R2 F' R
+(U2) R U R' U' F R' F R U R' F R
+R U R' U R U' R' U' F R' F' R"
+TCLL-,Spaceship,SS4,"(U') R' F R F' U R U2 R2 F R F'
+y (U) R' F R2 U' R' U' R' F R F
+y' (U) R2 U' R2 U R2 U2 F R2 F'"
+TCLL-,Spaceship,SS5,"y' (U) R' U R U R' F R' F' R U' R
+(U) F2 R U' R' U2 R' F R
+y' (U) R2 U' R U R2 U' F R F'
+(U') R' F R F' U' R' F R F' R U' R'
+y (U') F2 R' F' R U' R U' R' F'"
+TCLL-,Spaceship,SS6," y (U') R' F U' R' F R2 U' R' U2 R
+R U R' U' F R' F2 R U' R' F2 R
+y' (U') R' F R' F' R U F R' F' R U R"
+TCLL-,Stollery,S1,"(U) R2 U R2 U' R U2 R' U2 R
+y' (U2) R U2 R' U2 R U' R2 U R2
+(U2) F2 R U R' F U' R U' R'
+(U) R2 U R' U R U2 R2 U' R U' R'"
+TCLL-,Stollery,S2,"y' R2 F R' F' U' R U R'
+F2 R U2 R' F U R' F' R
+y' R' U F' R U R' U' R' F R2"
+TCLL-,Stollery,S3,F R' F' U R2 U R2' U' R
+TCLL-,Stollery,S4,"(U2) R U' R' U' R' F R F' R U' R'
+R' F R U R U' R' F' R U' R'"
+TCLL-,Stollery,S5,"y' R2 F' R U2 R U2 R' F R
+R2 U R' U R' U' F R' F' R2
+(U2) R' F2 R F2 R' F2 R2 U R'
+y' R' F R' F' R U R U' R' U2 R "
+TCLL-,Stollery,S6,"(U2) R U' R' U R U2 R2 F R F'
+y F' R' F2 R2 U' R' U R' F' R
+(U) R2 U' R' F R' F' U' R U' R'
+(U') F R' F' R U' R U' R' U R U R' "
+TCLL-,Pinwheel,P1,"R2 U R' U R' U2 R U2 R' U2 R
+F U' F' R U' R2 F2 R U' F
+F R' U2 R2 U F R2 U R2 U2 R'
+F' R U2 R2 F2 R U R' F' R F'
+y F R U' R' F R U2 R' U2 R U2 R' "
+TCLL-,Pinwheel,P2,"R' U2 R' U2 R2 F R' F' R'
+y' R' U' R' F R F' U2 R U' R' U R
+R U R' U2 R' U' R F' U F R
+R' U2 R' U R2 F' U F R"
+TCLL-,Pinwheel,P3,"y' R2 F' R U2 R U R' F2 R
+R U' F R2 U' F R F2 R'
+(U2) F R' F' R2 U R2 U2 R U R' U R"
+TCLL-,Two-Face,TF1,R2 U R' U R U2 R' U2 R'
+TCLL-,Two-Face,TF2,"(U2) R2 U' R' F R' F' R U2 R'
+y (U') R U2 R' U R' F' R F2
+y2 L U2 L F´ L´ F L´
+R2 U R2 U F' U' F U' R"
+TCLL-,Two-Face,TF3,"(U) F' R' F R F U' R U R'
+y (U) R' F R U' F R U R' F'"
+TCLL-,Two-Face,TF4,"(U) R' F R F' R U2 R' U' R U R'
+(U2) F' U' F R2 U' R2 U' R2 U R2"
+TCLL-,Turtle,T1,"y (U') L' U L U' L' U L
+y' (U') R' U R U' R' U R"
+TCLL-,Turtle,T2,"R U2 R' U R' U' F R F' U R
+y' (U) R' U R U' R2' F R F' R U' R' U2 R"
+TCLL-,Turtle,T3,"y' (U2) R' U' R U R' U R' F R F' R
+(U) F R F' R U R2 U' R U R'"
+TCLL-,Turtle,T4,"(U) R U R' U y L' U2 L
+y' (U) F R F' U R' U2 R
+(U) R U R' U' R U2 R' U' R' F R F' "
+TCLL-,Turtle,T5,(U') R U2 R' U2 F R' F' R
+TCLL-,Turtle,T6,"R U' R' U2 R U R2 F R F'
+y' (U) R' F R' F' R2 U R' U R"
+TCLL-,Pinwheel-Poser,PP1,"y (U') R U' R' U F R U2 R' F2
+(U) R2 F U' R U F2 U R'
+(U') F R' F' U R F R2 F' R2
+(U) R2 U' R U' R' U2 R U' R' U R'
+(U') F' U2 F2 R F' R U R2"
+TCLL-,Pinwheel-Poser,PP2,"R U2 R U' R' F R2 F' R
+(U) F U R U' R2 F' R F R' F' R"
+TCLL-,Pinwheel-Poser,PP3,"y' (U') R' U2' F R' F' R2
+y' (U') x' R' F R2 U' R' U
+y (U') R' F R2 U' R' F
+(U') F' U2 R U' R' F2"
+TCLL-,Pinwheel-Poser,PP4,(U) F R' F' R2 U R'
+TCLL-,Pinwheel-Poser,PP5,(U) R U R' F R' F' R U2 R U' R'
+TCLL-,Pinwheel-Poser,PP6,F' R' F2 R U' F
+TCLL-,Gun,G1,"(U) R U2 R' U2 R U R'
+(U) R U' R U R2 U' R2
+y (U) R' U R U2 R' U2 R
+y (U) R2 U' R2 U R U' R' "
+TCLL-,Gun,G2,"(U2) F R U2 R' F R U' R2 F R
+y' (U) R' U2 F R F' R U R2 U' R
+R F2 R F2 R' F2 R U' R'"
+TCLL-,Gun,G3,"(U) R U R' U' F R' F' R
+(U) R2' F R F' U' R' U R'"
+TCLL-,Gun,G4,"(U2) F R' F' R2 U' R' U' R U' R'
+y' (U') R' U' R U' R' F R' F' R2"
+TCLL-,Gun,G5,"y' (U') R' F R' F' R U2 R
+F2 R U' R' U R' F2 R"
+TCLL-,Gun,G6,"R2 U R' F R F' R' U' R
+R U' R' U2 F R F' R U R2"
+TEG-1 A+,Hammer,H1,F2 R U' R' U2 F
+TEG-1 A+,Hammer,H2,y' (U) F R2 F' U R2 U R2
+TEG-1 A+,Hammer,H3,(U') R U R' U' R U R2 F' R F
+TEG-1 A+,Hammer,H4,(U) F R U' R2 F R F U F'
+TEG-1 A+,Hammer,H5,(U2) R' F R2 U' R' U F' R U R'
+TEG-1 A+,Hammer,H6,(U) R U' R' U2 R U' R2 F' R2 U R'
+TEG-1 A+,Spaceship,SS1,(U2) F U R' F' R2 U R' F
+TEG-1 A+,Spaceship,SS2,F R U' R2 F R2 U' R' F
+TEG-1 A+,Spaceship,SS3,(U2) F R U2 R' F R U' R' F
+TEG-1 A+,Spaceship,SS4,(U') R' F R F' U R' F' R2 U R'
+TEG-1 A+,Spaceship,SS5,F' U F R U R2 F' R F
+TEG-1 A+,Spaceship,SS6,(U') F2 R U' R' F U2 F R' F' R
+TEG-1 A+,Stollery,S1,(U2) F R U2 R' F U' R' F R
+TEG-1 A+,Stollery,S2,(U') R U' R2 U' R U F' R2 U R'
+TEG-1 A+,Stollery,S3,(U') R U' R' U R' F' R F R' F' R
+TEG-1 A+,Stollery,S4,F' U F R U R' F R U' R'
+TEG-1 A+,Stollery,S5,(U') R U' R' U2 F R U' R' F' R U R'
+TEG-1 A+,Stollery,S6,(U') R2 U R2 U' R2 U2 F R U2 R' F
+TEG-1 A+,Pinwheel,P1,F U' R' F R U' R U2 R' F'
+TEG-1 A+,Pinwheel,P2,y' R' U2 R' U R' U2 R'
+TEG-1 A+,Pinwheel,P3,(U') F R U' R' U' R' F R2 U' R' F
+TEG-1 A+,Two-Face,TF1,(U) F R U' R2 F R2 U' R' U' R' F R F
+TEG-1 A+,Two-Face,TF2,F U R U R' F R U' R' F
+TEG-1 A+,Two-Face,TF3,(U) R U' R' U R' F' R2 U R'
+TEG-1 A+,Two-Face,TF4,y' (U') F R F' U2 R2 U R2
+TEG-1 A+,Turtle,T1,F R' F R2 U' R' U F
+TEG-1 A+,Turtle,T2,y' (U2) R2 U R' U R' U2 R U R'
+TEG-1 A+,Turtle,T3,F R' F' R F R' F2 R F
+TEG-1 A+,Turtle,T4,y' (U2) R2 U R2 U' F R' F' R
+TEG-1 A+,Turtle,T5,(U') F R U' R' U R' F R2 U' R' F
+TEG-1 A+,Turtle,T6,(U) F R U' R2 F R U' R' F R
+TEG-1 A+,Pinwheel-Poser,PP1,(U') R U' R' U R U R' F R U' R2 F' R
+TEG-1 A+,Pinwheel-Poser,PP2,y' (U) R' U2 R' U2 R U' R' U R' 
+TEG-1 A+,Pinwheel-Poser,PP3,(U2) y' R F R' F' R U R' U' R U R'
+TEG-1 A+,Pinwheel-Poser,PP4,(U) R' F' R F U' R' F R U' R' F R
+TEG-1 A+,Pinwheel-Poser,PP5,R U R' U' R U R' U' F R U' R'
+TEG-1 A+,Pinwheel-Poser,PP6,y' (U2) R' U R' U2 R' F R' F' R2
+TEG-1 A+,Gun,G1,F R U2 R' F U2 R' F2 R
+TEG-1 A+,Gun,G2,(y') R2 U R2 U' R U R'
+TEG-1 A+,Gun,G3,(U') R U' R' U F' R U R' U' R U R'
+TEG-1 A+,Gun,G4,F' U F' R2 U R2 U' R2
+TEG-1 A+,Gun,G5,(U2) R' F' R F R' F R U' R' F R
+TEG-1 A+,Gun,G6,y' (U') R' F R' F' R U R' U R2
+TEG-1 A-,Hammer,H1,F' U2 R U R' F2
+TEG-1 A-,Hammer,H2,y' R' F R F' U R2 U' R2
+TEG-1 A-,Hammer,H3,(U) R' F' R U R' F' R2 U R' F'
+TEG-1 A-,Hammer,H4,(U') F' R' F R2 U' R' F' U' F
+TEG-1 A-,Hammer,H5,(U2) R U' R2 F R U' F R' F' R
+TEG-1 A-,Hammer,H6,(U2) R U' R2 F R2 U R' U2 R U R'
+TEG-1 A-,Spaceship,SS1,(U) F' U' R U R2 F' R F'
+TEG-1 A-,Spaceship,SS2,(U') F' R U R2 F' R2 U R' F'
+TEG-1 A-,Spaceship,SS3,(U) F' R' F2 R F' R' F R F'
+TEG-1 A-,Spaceship,SS4,R U' R' U R U' R2 F R U' F
+TEG-1 A-,Spaceship,SS5,(U') F U' F' R' F' R2 U R' F'
+TEG-1 A-,Spaceship,SS6,R' F R F' U2 F' R U R' F2
+TEG-1 A-,Stollery,S1,(U') F' R' F2 R F' U R U' R'
+TEG-1 A-,Stollery,S2,y' (U2) R U2 R U' R2 U R' U R
+TEG-1 A-,Stollery,S3,(U2) F' R U2 R' F' U2 R2 U R2 U' R2
+TEG-1 A-,Stollery,S4,y' (U) R2 U' R2 U' R2 F R F' R
+TEG-1 A-,Stollery,S5,R U' R' F U2 F' R' F R2 U R'
+TEG-1 A-,Stollery,S6,(U2) R' F R U' R U R' F' R U R'
+TEG-1 A-,Pinwheel,P1,F R U2 R' U R' F' R U F'
+TEG-1 A-,Pinwheel,P2,y' R U2 R U' R U2 R
+TEG-1 A-,Pinwheel,P3,(U) F' R' F R U R U' R2 F R F'
+TEG-1 A-,Two-Face,TF1,(U) F' R' F R2 U' R2 F R U R U' R' F'
+TEG-1 A-,Two-Face,TF2,y' (U2) R2 U' R U' R' F R F' R
+TEG-1 A-,Two-Face,TF3,(U) R' F R U' R U R2 F' R
+TEG-1 A-,Two-Face,TF4,y' (U) F' U' F U2 R2 U' R2
+TEG-1 A-,Turtle,T1,F' R U2 F' R U R2
+TEG-1 A-,Turtle,T2,y' (U2) R2 U' R U' R U2 R' U' R
+TEG-1 A-,Turtle,T3,F' R U R' F' R U2 R' F'
+TEG-1 A-,Turtle,T4,y' (U) R2 U' R2 U' F R2 F'
+TEG-1 A-,Turtle,T5,y' (U') R' F R F' U2 R U' R U' R2
+TEG-1 A-,Turtle,T6,(U') F' R' F R2 U' R' U R U' R'
+TEG-1 A-,Pinwheel-Poser,PP1,(U') R' F R2 U R' F' R U' R' U' R U R'
+TEG-1 A-,Pinwheel-Poser,PP2,y' (U') R U2 R U2 R' U R U' R
+TEG-1 A-,Pinwheel-Poser,PP3,R' F' R U R' F' R U' R U R' F'
+TEG-1 A-,Pinwheel-Poser,PP4,(U') R U R' F' U R U' R' U R U' R'
+TEG-1 A-,Pinwheel-Poser,PP5,y' (U2) R U' R2 F R' F' U' R'
+TEG-1 A-,Pinwheel-Poser,PP6,(U) F R U R2 F' R U R' F' R2 U' R'
+TEG-1 A-,Gun,G1,(U2) F' R' F2 R F' U2 R U2 R'
+TEG-1 A-,Gun,G2,y' (U2) R2 U' R2 U R' U' R
+TEG-1 A-,Gun,G3,(U') R U' R' U R U' R' F U' R U R'
+TEG-1 A-,Gun,G4,R U R' F' R U' R' U R U' R'
+TEG-1 A-,Gun,G5,(U) F' R U R' F' R U' R' U' F'
+TEG-1 A-,Gun,G6,y' (U') R2 U' R2 U2 F R' F'
+TEG-1 B+,Hammer,H1,R' U F' U' F2 R U' R'
+TEG-1 B+,Hammer,H2,(U2) R' U' R' F R2 U2 R' F
+TEG-1 B+,Hammer,H3,(U2) R' F' R' F2 R2 U R' U' R U R'
+TEG-1 B+,Hammer,H4,(U) R' U F U' R' F R2 U R' F'
+TEG-1 B+,Hammer,H5,(U2) F R U2 F' U R2 F' R
+TEG-1 B+,Hammer,H6,(U') R' U R' F' R F U R' F R
+TEG-1 B+,Spaceship,SS1,R' U R U R' U' R U R2 F' R2 U R'
+TEG-1 B+,Spaceship,SS2,y (U) R2 U R2 F' R U R' F'
+TEG-1 B+,Spaceship,SS3,R' U F2 U F2 R' F R
+TEG-1 B+,Spaceship,SS4,R' U R' F R F' U' R' F' R F
+TEG-1 B+,Spaceship,SS5,R' F' R' F2 R F R' F' R2 U R'
+TEG-1 B+,Spaceship,SS6,(U) R' U' F R U2 R' F
+TEG-1 B+,Stollery,S1,(U2) R2 F2 R U2 R U R' U2 R U R'
+TEG-1 B+,Stollery,S2,(U') R' U R' F' R F R' F2 R
+TEG-1 B+,Stollery,S3,(U2) R' F' U R' F R2 U R' U' R U R'
+TEG-1 B+,Stollery,S4,(U) R2 F2 R F' U F
+TEG-1 B+,Stollery,S5,F R F' U2 R' U' R' F' R F R' F' R
+TEG-1 B+,Stollery,S6,(U2) R' U' F U2 R' F2 R F'
+TEG-1 B+,Pinwheel,P1,R' F' U R' F R2 U R' U' F R' F' R
+TEG-1 B+,Pinwheel,P2,y R2 B2 R' U R' F' R U' R' F R' F' R
+TEG-1 B+,Pinwheel,P3,(U) R' U F R U' R' U R U' R' F
+TEG-1 B+,Two-Face,TF1,R2 F2 U' R U R
+TEG-1 B+,Two-Face,TF2,"F R F' U R2 F' R F R' F' R
+R' U F U2 F' R' F2 R F'"
+TEG-1 B+,Two-Face,TF3,(U) R' U R' F R F' R' F' R F
+TEG-1 B+,Two-Face,TF4,(U') R' U F2 U F' R U R' F'
+TEG-1 B+,Turtle,T1,(U') R' U R' F R2 U' R'
+TEG-1 B+,Turtle,T2,R' F' R' F2 R2 U R' U' F R' F' R
+TEG-1 B+,Turtle,T3,R' U F R U' R2 F R
+TEG-1 B+,Turtle,T4,R' U2 R U R' U' R U' R' F R U' R'
+TEG-1 B+,Turtle,T5,(U') R' U2 R U' R' F R U' R'
+TEG-1 B+,Turtle,T6,y' z F' U2 R2 U R' U R'
+TEG-1 B+,Pinwheel-Poser,PP1,(U') R2 F2 U R' U2 R U' R
+TEG-1 B+,Pinwheel-Poser,PP2,(U2) R' U R U' R' F R U' R2 F' R
+TEG-1 B+,Pinwheel-Poser,PP3,(U') F R F' U R2 F' R2 U R'
+TEG-1 B+,Pinwheel-Poser,PP4,(U) R' U R U' R' y' R2 U R' U2 R'
+TEG-1 B+,Pinwheel-Poser,PP5,(U') R' U R' F R U' R' F R F'
+TEG-1 B+,Pinwheel-Poser,PP6,(U2) R' U2 R U' R2 F' R F
+TEG-1 B+,Gun,G1,(U') R' U R' F R U R U2 R'
+TEG-1 B+,Gun,G2,(U) R2 F2 U' F R F' U R
+TEG-1 B+,Gun,G3,R' U2 R U' R' U R' F' R F
+TEG-1 B+,Gun,G4,R' U R' F2 R F' U R U R'
+TEG-1 B+,Gun,G5,(U) R' U R' F R2 U R' U2 R' F R F'
+TEG-1 B+,Gun,G6,y' z F' U' R U' R U R2 U' R
+TEG-1 B-,Hammer,H1,R2 F2 U R U' R2 U R
+TEG-1 B-,Hammer,H2,(U2) L U R U' R2 F2 R F'
+TEG-1 B-,Hammer,H3,y' (U') F U R2 U2 R U R2
+TEG-1 B-,Hammer,H4,(U') L U' F' U R U' R2 F' R F
+TEG-1 B-,Hammer,H5,y' F R U R' U2 R U2 R U' R2
+TEG-1 B-,Hammer,H6,(U) L U' R U R' F' U' R U' R'
+TEG-1 B-,Spaceship,SS1,y' (U) F R U R U' F R F' R
+TEG-1 B-,Spaceship,SS2,y' (U2) F U' R U R' F R F' R'
+TEG-1 B-,Spaceship,SS3,y' (U') F U' R2 U' R2 F R' F'
+TEG-1 B-,Spaceship,SS4,(U') L U' R U' R' F U R U R' F'
+TEG-1 B-,Spaceship,SS5,(U') L F R U2 R' F' R U R2 F' R
+TEG-1 B-,Spaceship,SS6,(U2) R B U' R' U2 R U'
+TEG-1 B-,Stollery,S1,(U) y R2 B2 R2 F R2 U' R' F R' F'
+TEG-1 B-,Stollery,S2,(U2) L U' R U R' F' R U2 R'
+TEG-1 B-,Stollery,S3,(U') L U F' U2 R U2 R' F
+TEG-1 B-,Stollery,S4,y' (U2) F R U' R U R2 U' R2 U R2 U' R2
+TEG-1 B-,Stollery,S5,y' F2 R2 F' R U' R'
+TEG-1 B-,Stollery,S6,(U') L F U' R U' R2 F' R U R' F' R
+TEG-1 B-,Pinwheel,P1,y' R U2 R U' R U2 R' F2 R2
+TEG-1 B-,Pinwheel,P2,L F R U2 R' U F' R U R2 F' R
+TEG-1 B-,Pinwheel,P3,(U') L U' F' R' F R U' R' F R F'
+TEG-1 B-,Two-Face,TF1,L2 F2 U L' U' L'
+TEG-1 B-,Two-Face,TF2,(U') L U' F' U2 F R U2 R' F
+TEG-1 B-,Two-Face,TF3,(U) L U' R U' R' F R U R' F'
+TEG-1 B-,Two-Face,TF4,(U) L U' R' F2 R F R' F' R U R' F' R
+TEG-1 B-,Turtle,T1,(U) L U' R U' R2 F R
+TEG-1 B-,Turtle,T2,y' (U2) R' U2 R F R' F R2 F'
+TEG-1 B-,Turtle,T3,L U' F' R' F R2 U' R'
+TEG-1 B-,Turtle,T4,L U2 R' F' R U R' F R F' R' F R
+TEG-1 B-,Turtle,T5,(U) L U2 R' F R F' R' F R
+TEG-1 B-,Turtle,T6,y' F U2 R2 U' R U' R
+TEG-1 B-,Pinwheel-Poser,PP1,(U2) L U2 R U' R' F' U' F2
+TEG-1 B-,Pinwheel-Poser,PP2,(U2) L U' R' F R F' R' F R2 U R'
+TEG-1 B-,Pinwheel-Poser,PP3,(U) L U' R U' R' U R U' R' F
+TEG-1 B-,Pinwheel-Poser,PP4,(U2) F U' R U2 R U' R2
+TEG-1 B-,Pinwheel-Poser,PP5,y' F U2 F R F' R2 U' R
+TEG-1 B-,Pinwheel-Poser,PP6,(U2) L U2 R' F R2 U R' F'
+TEG-1 B-,Gun,G1,(U') L U' R U' R' U' R' F2 R
+TEG-1 B-,Gun,G2,(U) L2 F2 U F' L' F U' L'
+TEG-1 B-,Gun,G3,(U2) L U2 R' F R U' R U R' F'
+TEG-1 B-,Gun,G4,(U) L U' R U' R2 F' R U2 R U' R' F
+TEG-1 B-,Gun,G5,y' (U2) F U R' U R' U' R2 U R'
+TEG-1 B-,Gun,G6,L F' R' F R2 U2 R'
+TEG-1 C+,Hammer,H1,(U) F' U2 R' F' R U' R U' R' F
+TEG-1 C+,Hammer,H2,(U') F R' F' R U R' F' R U2 R U2 R'
+TEG-1 C+,Hammer,H3,F' R' F' R U R' F R
+TEG-1 C+,Hammer,H4,R U R' U R U' R' U R U' R' F'
+TEG-1 C+,Hammer,H5,y' (U) R' U2 F R' F' R U R' F R F'
+TEG-1 C+,Hammer,H6,y' (U) R' U' R2 U R' U' R2
+TEG-1 C+,Spaceship,SS1,(U2) F R U R' F U' F2
+TEG-1 C+,Spaceship,SS2,F' R' F R F' R U R' U' R' F R
+TEG-1 C+,Spaceship,SS3,(U2) F' R' F2 R2 F' U' R' U' R2 U R'
+TEG-1 C+,Spaceship,SS4,(U) F U' F' R U' R2 F R
+TEG-1 C+,Spaceship,SS5,y' F R F' U' R' F R' F' R
+TEG-1 C+,Spaceship,SS6,y' (U2) R' F R' F' R2 U' R'
+TEG-1 C+,Stollery,S1,y' (U2) R' U R U' R' F R' F' R2 U2 R'
+TEG-1 C+,Stollery,S2,R' F' R U R U' R2 F R
+TEG-1 C+,Stollery,S3,F' R' F R
+TEG-1 C+,Stollery,S4,R U2 R' U2 F' R U' R' F
+TEG-1 C+,Stollery,S5,y' (U) R' U2 F' R U' R' F U' F
+TEG-1 C+,Stollery,S6,(U') F' U' R' F R U2 R' F R U2 R' F R
+TEG-1 C+,Pinwheel,P1,R U R' F' R U' R' F R' F' R
+TEG-1 C+,Pinwheel,P2,R U R2 F' R U2 R U2 R'
+TEG-1 C+,Pinwheel,P3,(U2) R U R' F' R U R' U R U2 R'
+TEG-1 C+,Two-Face,TF1,F R' F' R U R F' U' R' U' R
+TEG-1 C+,Two-Face,TF2,(U2) R' F2 R F' R' F2 R F'
+TEG-1 C+,Two-Face,TF3,y' R U R U' R2
+TEG-1 C+,Two-Face,TF4,(U) F2 R U R' U R' F' R2 U' R' F
+TEG-1 C+,Turtle,T1,(U) F2 U' F R' F R F
+TEG-1 C+,Turtle,T2,(U') F' R' F R2 U' R' F R' F' R
+TEG-1 C+,Turtle,T3,(U2) R' F R2 F' U' R' U' R2 U2 R' F'
+TEG-1 C+,Turtle,T4,(U') R' F2 R U2 R U' R' U R U' R' F
+TEG-1 C+,Turtle,T5,(U') F' R' F' R U2 R U' R' F
+TEG-1 C+,Turtle,T6,(U') R U R' U R U' R' F'
+TEG-1 C+,Pinwheel-Poser,PP1,y' (U2) R' F R' F' R U' R' F R F'
+TEG-1 C+,Pinwheel-Poser,PP2,y' (U2) R2 U R' U2 R U' R
+TEG-1 C+,Pinwheel-Poser,PP3,F' R' F R2 U2 R' U' R U' R'
+TEG-1 C+,Pinwheel-Poser,PP4,(U) F' U' R' F R U' R' F2 R
+TEG-1 C+,Pinwheel-Poser,PP5,R U2 R' U' R U R' U' F'
+TEG-1 C+,Pinwheel-Poser,PP6,y' R' U R U R2 F R F' R U R'
+TEG-1 C+,Gun,G1,(U2) F' R' F2 R F' R U R'
+TEG-1 C+,Gun,G2,(U2) R' F' R U2 R' F' R U' R U' R2 F R
+TEG-1 C+,Gun,G3,(U') F' R' F R U' R' F R F' R U R'
+TEG-1 C+,Gun,G4,y' R2 F2 R F R U' R2 F2 R
+TEG-1 C+,Gun,G5,(U2) F' U' R' F2 R
+TEG-1 C+,Gun,G6,(U) F' R U2 R' F' R U2 R'
+TEG-1 C-,Hammer,H1,(U') F U2 R U R' U R' F R F'
+TEG-1 C-,Hammer,H2,(U) F' R U R' U' R U R' U2 R' F2 R
+TEG-1 C-,Hammer,H3,F R U R' U' R U' R'
+TEG-1 C-,Hammer,H4,(U') F R U' R2 F' R U R U' R' F
+TEG-1 C-,Hammer,H5,y' (U2) F' U' F2 R F' R U R'
+TEG-1 C-,Hammer,H6,y' (U') R U R2 U' R U R2
+TEG-1 C-,Spaceship,SS1,(U) x U' R' U' R U' B U2
+TEG-1 C-,Spaceship,SS2,y' (U2) R U' R U' R2 U' R2 U R'
+TEG-1 C-,Spaceship,SS3,(U) F R U2 R2 U R U F R2 F' R
+TEG-1 C-,Spaceship,SS4,(U2) F' U F R' F R2 U' R'
+TEG-1 C-,Spaceship,SS5,F R U R' U' R U R' U' R U' R'
+TEG-1 C-,Spaceship,SS6,y' (U') R U R2 F R F' R
+TEG-1 C-,Stollery,S1,(y') R U2 R2 F R F' R U R' U' R
+TEG-1 C-,Stollery,S2,F R2 U' R' F R' F'
+TEG-1 C-,Stollery,S3,F R U R' F R' F' R2 U2 R'
+TEG-1 C-,Stollery,S4,R' F' R F R' F' R U R U' R' F
+TEG-1 C-,Stollery,S5,(U) F R' F' R U R U' R' F R U' R'
+TEG-1 C-,Stollery,S6,(U) F R U' R'
+TEG-1 C-,Pinwheel,P1,F' R U R' F R' F R F'
+TEG-1 C-,Pinwheel,P2,R U2 R' U2 R' F R2 U' R'
+TEG-1 C-,Pinwheel,P3,F R U' R2 U' R U' R' U2 R
+TEG-1 C-,Two-Face,TF1,(U) R' U F' U' R F2 R F'
+TEG-1 C-,Two-Face,TF2,(U2) R U2 R' F R U2 R' F
+TEG-1 C-,Two-Face,TF3,y' (U) R U' R' U' R
+TEG-1 C-,Two-Face,TF4,y' (U') R U' R2 F2 R F' R' F2 R2
+TEG-1 C-,Turtle,T1,(U') F2 U F' R U' R' F'
+TEG-1 C-,Turtle,T2,(U) F R U' R2 F R F' R U R'
+TEG-1 C-,Turtle,T3,(U) F U' R' F' R U' R' F2 R2 U2 R'
+TEG-1 C-,Turtle,T4,(U) R U2 R' U2 R' F R U' R' F R F'
+TEG-1 C-,Turtle,T5,(U) F R U R' U2 R' F R F'
+TEG-1 C-,Turtle,T6,(U) R' F' R U' R' F R F
+TEG-1 C-,Pinwheel-Poser,PP1,y (U2) L F' R U R' U R U' R' F
+TEG-1 C-,Pinwheel-Poser,PP2,y' (U2) R2 U' R U2 R' U R'
+TEG-1 C-,Pinwheel-Poser,PP3,(U2) F R U R' U R U' R' U2 R U' R'
+TEG-1 C-,Pinwheel-Poser,PP4,(U') F U R U' R' U R U2 R'
+TEG-1 C-,Pinwheel-Poser,PP5,F U' R U R' U R U' R' U R U' R'
+TEG-1 C-,Pinwheel-Poser,PP6,(U2) F R U R' U' R U R' U2 R' F R F'
+TEG-1 C-,Gun,G1,F R U2 R' F R' F' R
+TEG-1 C-,Gun,G2,F R U' R' F R' F' R U2 R U2 R'
+TEG-1 C-,Gun,G3,y' (U2) R2 U' F R' F' U2 R2
+TEG-1 C-,Gun,G4,F U R U2 R'
+TEG-1 C-,Gun,G5,(U) F R' F2 R F R' F2 R
+TEG-1 C-,Gun,G6,F U' R U R2 F R F' U R U' R'
+TEG-1 D+,Hammer,H1,y' (U) R' U' R2 U R' U' F2 R2
+TEG-1 D+,Hammer,H2,(U2) R U R2 F' R' U F R' F R2
+TEG-1 D+,Hammer,H3,(U2) R' U R' U R2 U2 F'
+TEG-1 D+,Hammer,H4,y2 z F' R' U' R U R' U R' F2 R2
+TEG-1 D+,Hammer,H5,(U) R F R' F2 U R' F' R
+TEG-1 D+,Hammer,H6,(U) y2 x U' F' R U R' U R U' R'
+TEG-1 D+,Spaceship,SS1,y (U2) R' F' R2 U R' U R'
+TEG-1 D+,Spaceship,SS2,(U) R F R' F' R U' R' U F'
+TEG-1 D+,Spaceship,SS3,y (U2) R' F' R2 U' R' F R U2 R2
+TEG-1 D+,Spaceship,SS4,y' R2 U' R2 U R' U F R' F R2
+TEG-1 D+,Spaceship,SS5,(U) y2 z F' R' U2 R U2 R2 F' R U' R
+TEG-1 D+,Spaceship,SS6,x2 (U') F U' R U' R' U R
+TEG-1 D+,Stollery,S1,(U2) F R F' R U R2 F R2 B2
+TEG-1 D+,Stollery,S2,y R U2 R' F R U' R' U R'
+TEG-1 D+,Stollery,S3,(U) R2 U' R' U2 R' U' R' F'
+TEG-1 D+,Stollery,S4,F' R' F U R' F2 R F' R
+TEG-1 D+,Stollery,S5,(U2) R U R' F R2 B2
+TEG-1 D+,Stollery,S6,F' R' F2 R' F2 R U' R
+TEG-1 D+,Pinwheel,P1,R2 F2 R U2 R' U R' U2 R'
+TEG-1 D+,Pinwheel,P2,y R' F R2 U' R' F U' R U2 R' F' L'
+TEG-1 D+,Pinwheel,P3,y F R' F' R U R' F' R F U R'
+TEG-1 D+,Two-Face,TF1,y (U) R' F R U R U2 R2
+TEG-1 D+,Two-Face,TF2,y' (U) R2 U' R U2 R' F2 R F' R
+TEG-1 D+,Two-Face,TF3,y F R U' R' F' R U R' U R'
+TEG-1 D+,Two-Face,TF4,y (U')  R' F R2 U2 R' F R'
+TEG-1 D+,Turtle,T1,R' F R' F' U R' U' R' F'
+TEG-1 D+,Turtle,T2,y (U') R U2 R' F R' U' R2 U
+TEG-1 D+,Turtle,T3,(U2) F R F' R2 U R2 U F'
+TEG-1 D+,Turtle,T4,y F R' F2 R2 U R' U' R'
+TEG-1 D+,Turtle,T5,y (U') R' F' R F R' F' R U2 R'
+TEG-1 D+,Turtle,T6,(U2) R2 U' R' U2 R2 U' F'
+TEG-1 D+,Pinwheel-Poser,PP1,y (U2) R U' R U2 R' U F2 R2
+TEG-1 D+,Pinwheel-Poser,PP2,(U) F' U2 R2 F' R F' U R
+TEG-1 D+,Pinwheel-Poser,PP3,(U2) R' U R2 F R' F' U2 F'
+TEG-1 D+,Pinwheel-Poser,PP4,y (U2) F' R U R' U' R U R' U R'
+TEG-1 D+,Pinwheel-Poser,PP5,R2 U R' U2 R' U F'
+TEG-1 D+,Pinwheel-Poser,PP6,y (U2) F R U' R2 F' R U2 R'
+TEG-1 D+,Gun,G1,y R' F2 R U R U R' U R'
+TEG-1 D+,Gun,G2,y (U) R F R' U R F' U2 R2 x'
+TEG-1 D+,Gun,G3,y (U') F R U' R' U R' F' R U2 R'
+TEG-1 D+,Gun,G4,(U) F' R U2 R' F' R U2 R B2 R2
+TEG-1 D+,Gun,G5,y (U') R2 U2 R' U R U2 R2 U F'
+TEG-1 D+,Gun,G6,(U2) F' U' R' F' R' F2 R U' R
+TEG-1 D-,Hammer,H1,y' (U') R U R2 U' R U F2 R2
+TEG-1 D-,Hammer,H2,(U2) y2 x' R' F' R2 U R F' U' R U' R2
+TEG-1 D-,Hammer,H3,y2 (U2) R U' R U' R2 U2 F
+TEG-1 D-,Hammer,H4,F R U R' U' R U' R B2 R2
+TEG-1 D-,Hammer,H5,(U') y2 x' R' U' R U2 F' R U R'
+TEG-1 D-,Hammer,H6,(U') y2 z' U F' R U R' U2 R U
+TEG-1 D-,Spaceship,SS1,y' (U) R U R2 F' R U' R
+TEG-1 D-,Spaceship,SS2,y (U) F R U' R' F R2 U' R2
+TEG-1 D-,Spaceship,SS3,y' (U) R U R2 F R F' R' F2 R2
+TEG-1 D-,Spaceship,SS4,F R U' R U2 R' U2 F2 R2
+TEG-1 D-,Spaceship,SS5,y x' U' F' U2 R' F U' R U R2
+TEG-1 D-,Spaceship,SS6,y z' F' R U' R U R' U'
+TEG-1 D-,Stollery,S1,(U') x U' R' F R' F' R2 U' R2 U2
+TEG-1 D-,Stollery,S2,(U) y x R' F2 R U' R' F R F' R
+TEG-1 D-,Stollery,S3,(U) y2 x' U R U2 R U2 R' F R'
+TEG-1 D-,Stollery,S4,(U) F R U' R B2 R2
+TEG-1 D-,Stollery,S5,x U' R U' R U' R' U R U2
+TEG-1 D-,Stollery,S6,z2 R U R' F' R U R' U' R' F R F'
+TEG-1 D-,Pinwheel,P1,y' R' F R F' U R U' R2 F' R U' F R
+TEG-1 D-,Pinwheel,P2,y' R U' R2 F R F' U R' F2 R F R
+TEG-1 D-,Pinwheel,P3,x R2 F R U2 R' F R U' R' F U
+TEG-1 D-,Two-Face,TF1,y' (U) R U' R' U' R' F2 R2
+TEG-1 D-,Two-Face,TF2,(U) y' z' F' R U2 R' F' R U' R U
+TEG-1 D-,Two-Face,TF3,y' F' R' F R F R' F' R U' R
+TEG-1 D-,Two-Face,TF4,y' (U) R U' R2 F2 R F' R
+TEG-1 D-,Turtle,T1,y' z' U R U' R' F' R U R2 F' R U
+TEG-1 D-,Turtle,T2,y x' R' F2 R U' R F R2 F'
+TEG-1 D-,Turtle,T3,(U2) y x' U' F' R' F R F' U R' F2 R2
+TEG-1 D-,Turtle,T4,y' F' R' F R2 U2 R' U R
+TEG-1 D-,Turtle,T5,y' (U) R U R' F' R U R' U2 R
+TEG-1 D-,Turtle,T6,(U2) y2 R2 U R' U2 R2 U' F
+TEG-1 D-,Pinwheel-Poser,PP1,y' (U2) R' U R' U2 R U' F2 R2
+TEG-1 D-,Pinwheel-Poser,PP2,(U') y2 x' U F2 R2 U R' U F' R'
+TEG-1 D-,Pinwheel-Poser,PP3,y2 R2 U' R U2 R U' F
+TEG-1 D-,Pinwheel-Poser,PP4,(U2) y' F R' F' R U R' F' R U' R
+TEG-1 D-,Pinwheel-Poser,PP5,(U2) y' R U' R2 F R2 U' F R' F'
+TEG-1 D-,Pinwheel-Poser,PP6,(U2) y' F' R' F R2 U R' U2 R
+TEG-1 D-,Gun,G1,(U2) y' R U' R2 F U' R U R2
+TEG-1 D-,Gun,G2,y' R' U' R' F R F' R' U F2 R2
+TEG-1 D-,Gun,G3,F U R U2 R B2 R2
+TEG-1 D-,Gun,G4,y2 x U F2 R F' R U R2 F' R
+TEG-1 D-,Gun,G5,(U2) y' R U' R' U R' F2 R F2 R
+TEG-1 D-,Gun,G6,(U) y' R U R' U R U2 F R' F' R2 B2 R2
+TEG-2+,Hammer,H1,(U') y' R' U' R' F R F' R U R' U' R' F2 R2
+TEG-2+,Hammer,H2,(U) y2 x' R2 U R' U R' F2 R F R'
+TEG-2+,Hammer,H3,(U2) R' F' R U2 R U R B2
+TEG-2+,Hammer,H4,(U) y2 x' R U' R U2 R2 F R F' R'
+TEG-2+,Hammer,H5,(U2) y R' F' U R' F R2 U' R' U' R
+TEG-2+,Hammer,H6,(U) y' R' U' R U' R2 F' R U' R
+TEG-2+,Spaceship,SS1,(U') y2 x U' R2 F' R F U' R B R'
+TEG-2+,Spaceship,SS2,(U2) R' U' R U R' U' R' F2 R2
+TEG-2+,Spaceship,SS3,y' z F' U R U R' F' R F R' F' R
+TEG-2+,Spaceship,SS4,(U2) y2 x' R U' R' F' R2 U R' U F' R'
+TEG-2+,Spaceship,SS5,y' z F' R U F' R2 U R'
+TEG-2+,Spaceship,SS6,R2 F U2 F R' U R' U2 R
+TEG-2+,Stollery,S1,(U') R' U' R F' R2 U2 R' F R2
+TEG-2+,Stollery,S2,(U) F' U' R2 F2 U' R' U R' U' R
+TEG-2+,Stollery,S3,(U') F' U' R F' U' R2 F
+TEG-2+,Stollery,S4,(U2) F' R F' U' R' U' R' F2
+TEG-2+,Stollery,S5,R U R' U2 R2 F2 R U2 R U2 R
+TEG-2+,Stollery,S6,(U2) F' R' F R U R2 F' R2 F' R2
+TEG-2+,Pinwheel,P1,F R' F2 R' F2 R U2 R U' R
+TEG-2+,Pinwheel,P2,F' U R' U R' F R' U' R2 U' R'
+TEG-2+,Pinwheel,P3,y' (U) R' F2 R U' R' U2 R' F' R2
+TEG-2+,Two-Face,TF1,(U/U') R' U R' U2 F R' F R2 F'
+TEG-2+,Two-Face,TF2,(U) R F2 R2 U' R' F R2 U' R'
+TEG-2+,Two-Face,TF3,(U/U') F' U' F' R2 F2 R U' R'
+TEG-2+,Two-Face,TF4,(U) F U' F' R2' F' R2 F' R'
+TEG-2+,Turtle,T1,(U) F' R' F R' F U2 F R2
+TEG-2+,Turtle,T2,(U) F2 R F' U F' R U' R2
+TEG-2+,Turtle,T3,(U') F' R' U' R' U2 R' F R2
+TEG-2+,Turtle,T4,(U') R U2 F' U' R2 F2 R2 F' R2
+TEG-2+,Turtle,T5,(U') R F2 R' F U' R2 F U2 R
+TEG-2+,Turtle,T6,R2 U2 R' U2 F' R F' R2' U' R2
+TEG-2+,Pinwheel-Poser,PP1,(U2) F2 U' R U R2 U R' F R2
+TEG-2+,Pinwheel-Poser,PP2,(U) R' U R' U F2 R2 F'
+TEG-2+,Pinwheel-Poser,PP3,(U) F2 R' U R' U2 F
+TEG-2+,Pinwheel-Poser,PP4,(U) R U' F2 R2 U2 R' F2 R
+TEG-2+,Pinwheel-Poser,PP5,(U') F U' F R' U' F U2 R' F R
+TEG-2+,Pinwheel-Poser,PP6,(U) R2 F2 R2 U R U' R2 F R F'
+TEG-2+,Gun,G1,(U) R F2 U R U2 R' F U' R'
+TEG-2+,Gun,G2,(U) R2 F2 U R2 U' R' U R'
+TEG-2+,Gun,G3,R U R2 F2 U R' F U' R
+TEG-2+,Gun,G4,F' R' U2 F2 R F2 U2 R' U' R
+TEG-2+,Gun,G5,R F' U' F' R2 U' F
+TEG-2+,Gun,G6,(U') R2 F' U R U' F' R2 U2 R'
+TEG-2-,Hammer,H1,F2 R U' R F2 R U R
+TEG-2-,Hammer,H2,(U') R' F R F' R2 U R2 U' F2 R2
+TEG-2-,Hammer,H3,(U2) F R' U R' F U' R' F R2 F'
+TEG-2-,Hammer,H4,R U2 F U' F U' R' F
+TEG-2-,Hammer,H5,F' U' R2 F2 U2 F R F' R
+TEG-2-,Hammer,H6,(U2) R2 U' R' U R U2 R2 F2 R2 F'
+TEG-2-,Spaceship,SS1,(U) R2 F U' F2 R F' U2 R'
+TEG-2-,Spaceship,SS2,(U) F' R F' U' R2 U2 F
+TEG-2-,Spaceship,SS3,R2 F' R2 U R U R2 U' F
+TEG-2-,Spaceship,SS4,(U2) F R' F R U2 R2 F2 U' R'
+TEG-2-,Spaceship,SS5,R2 F2 R2 F' U2 R' F2 R2 U' R' F2
+TEG-2-,Spaceship,SS6,(U2) F U' F U' R' U2 R U' R' F
+TEG-2-,Stollery,S1,F2 R' U2 R' F U R' F' R
+TEG-2-,Stollery,S2,R' U2 R' F U' F U2 R2 F' R
+TEG-2-,Stollery,S3,F R2 F2 R2 U' R2 U' F R F' R
+TEG-2-,Stollery,S4,F R' U R U2 R' F' R2 U R2 U' R
+TEG-2-,Stollery,S5,x U R U R' U R2 B' R U' R2 U R
+TEG-2-,Stollery,S6,F' U R2 F R2 F' R2 F
+TEG-2-,Pinwheel,P1,R2 F2 R U2 R' U R' F U R U' F'
+TEG-2-,Pinwheel,P2,(U/U') R' U' F U' R U' R' F2 U2 R2 F
+TEG-2-,Pinwheel,P3,y F' U' R' F' R U' R2 F2 R
+TEG-2-,Two-Face,TF1,F2 R U' R' U R2 F2 R U2 R
+TEG-2-,Two-Face,TF2,(U2) x R2 B R' U2 R' U R U' R' U
+TEG-2-,Two-Face,TF3,R' U R' F U R' U R' U' R
+TEG-2-,Two-Face,TF4,F U2 R' U' F R2 U2 R' F
+TEG-2-,Turtle,T1,R' U2 F U' F R' U2 R U2 R' F
+TEG-2-,Turtle,T2,F' R F' U F' R U2 R2
+TEG-2-,Turtle,T3,R' F U2 R U2 R F' R2 F2
+TEG-2-,Turtle,T4,R U' R' U2 R B' R B' R2
+TEG-2-,Turtle,T5,(U') F' R2 F' R F' R2 U' R
+TEG-2-,Turtle,T6,(U') F2 R' U' R' U2 R' F R
+TEG-2-,Pinwheel-Poser,PP1,(U2) R2 U' R' F2 R F' R2 U R' F
+TEG-2-,Pinwheel-Poser,PP2,(U2) F U' F U' R2 F2 R
+TEG-2-,Pinwheel-Poser,PP3,(U2) F2 R2 F R' F2 R U' F
+TEG-2-,Pinwheel-Poser,PP4,x U' R' U2 R B' U' R2 U2
+TEG-2-,Pinwheel-Poser,PP5,(U2) R2 F U' F U2 R'
+TEG-2-,Pinwheel-Poser,PP6,R2 F' U' F U2 R B2 R2
+TEG-2-,Gun,G1,F' R' F R2 F' U' R2 U F
+TEG-2-,Gun,G2,(U) R U' R U R2 U' F2 R2
+TEG-2-,Gun,G3,(U') R2 F2 U' R' F U2 R2 F R
+TEG-2-,Gun,G4,R2 U R2 F R' F R2
+TEG-2-,Gun,G5,(U) F2 R' U' R' U R' F2 R
+TEG-2-,Gun,G6,F R' F2 U' F R U R' F2 R2

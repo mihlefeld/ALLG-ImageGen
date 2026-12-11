@@ -1,0 +1,12 @@
+Algset,Group,Name,Algs
+L3C,L3C,L1,(U) Rw' U' R' F' U Rw' F Rw U' F U' R U Rw
+L3C,L3C,L2,"BRw' R U' R' BRw U BRw' R U' R' BRw
+Rw U R' U' R F R' U R F' U' Rw'
+R U R' U' F' U Rw U R U' Rw' U' F R'"
+L3C,L3C,L3,"(U') R' BRw U BRw' R U' R' BRw U BRw' R
+(U) Rw U F R' U' R F' R' U R U' Rw'
+(U) R F' U Rw U R' U' Rw' U' F U R U' R'"
+L3C,L3C,L4,"{F, BR} R' U R' D' R U' R' D R2
+BRw' R BRw' U' BRw R' BRw' U BRw'"
+L3C,L3C,L5,"{F, BR} R2' D' R U R' D R U' R
+BRw U' BRw R BRw' U BRw R' BRw"

@@ -1,0 +1,115 @@
+Algset,Group,Name,Algs
+OLL,OCLL,21,"R U R' U R U' R' U R U2' R'
+R' U' R U' R' U R  U' R' U2' R
+U' R U2' R' U' R U R' U' R U' R' 
+U' R' U2' R U R' U' R U R' U R"
+OLL,OCLL,22,"R U2' R2 U' R2 U' R2 U2' R
+R U2' R' U' R U' R' U' R U2' R' U' R U' R'"
+OLL,OCLL,23,"R' U2' R F U' R' U' R U F'
+R U R' U R U2' R2‘ U' R U' R' U2' R
+y2 R' U' R U' R' U2' R2 U R' U R U2' R'
+y' R U R' U' R U' R' U2' R U' R' U2' R U R'  
+y2 R' U2' R U2 F U' R' U R U F'"
+OLL,OCLL,24,"R' U' R F R' U R U' F' 
+R' U' R U' R' U2' U R' U2 R U R' U R
+r  U R' U' r' F R F'"
+OLL,OCLL,25,"y F U R' U' R F' R' U R 
+y2 R U R' U' R' F R U R U' R' F'
+F R' F' r U R U' r'"
+OLL,OCLL,26,"y' R' U' R U' R' U2' R
+R U2' R' U' R U' R'"
+OLL,OCLL,27,"R U R' U R U2' R'
+U' R' U2' R U R' U R"
+OLL,T-shape,33,"R U R' U' R' F R F'
+F R U' R' U R U R' F'"
+OLL,T-shape,45,F R U R' U' F'
+OLL,Square,5,r U2' R' U' R U' r'
+OLL,Square,6,r' U2 R U R' U r
+OLL,P-Shape,31,"R' U' F U R U' R' F' R
+y' F R' F' R U R U R' U' R U' R'"
+OLL,P-Shape,32,"R U2' R' U' F' U F R U' R'
+S R U R' U' R' F R f'
+y2 z U R F' R' U' R U F U' z'"
+OLL,P-Shape,43,R' U' F' U F R
+OLL,P-Shape,44,F U R U' R' F'
+OLL,Lightning,7,"r U R' U R U2 r'
+y2 l U L' U L U2 l' "
+OLL,Lightning,8,"y2 r' U' R U' R' U2 r
+l' U' L U' L' U2 l "
+OLL,Lightning,11,r' R2 U R' U R U2' R' U M'
+OLL,Lightning,12,r R2 U' R U' R' U2' R U' r' R
+OLL,Lightning,39,R U R' F' U' F U R U2' R'
+OLL,Lightning,40,"R' F R U R' U' F' U R
+y2 f R' F' R U R U' R' S'"
+OLL,Fish,37,"F R U' R' U' R U R' F' 
+F R' F' R U R U' R'"
+OLL,Fish,35,R U2 R2' F R F' R U2 R'
+OLL,Fish,9,"y R' U' R U' R' U R' F R F' U R
+y' r' R2 U2 R' U' R U' R' U' M'
+R U R' U' R' F R2 U R' U' F'
+R' U' R y r U' r' U r U r'"
+OLL,Fish,10,"R U R' U R' F R F' R U2' R'
+U r R2 U2' R U R' U R U r' R
+R U R' y' r' U r U' r' U' r"
+OLL,EO,28,"r U R' U' r' R U R U' R'
+y' r' U' R U M' U' R' U R"
+OLL,EO,57,"R U R' U' M' U R U' r'
+y' R U' R' S' R U R' S"
+OLL,C-Shape,46,R' U' R' F R F' U R
+OLL,C-Shape,34,"R U R2 U' R' F R U R U' F'
+R U R' U' y' r' U' R U M'"
+OLL,W-Shape,36,"y2 R' U' R U' R' U R U R f' U' f
+z U' R' U R' U' R U R U F' U' F z'"
+OLL,W-Shape,38,R U R' U R U' R' U' R' F R F'
+OLL,L-Shape,47,"z F' U' R' U R U' R' U R F z'
+y' F U R U' R' F' R U R' U R U2' R'
+y' F R' F' R U2‘ R U' R' U R U2' R'"
+OLL,L-Shape,48,"F R U R' U' R U R' U' F' 
+R U2 R' U' R U R' U2 R' F R F'"
+OLL,L-Shape,49,r U' r2 U r2 U r2 U' r
+OLL,L-Shape,50,r' U r2 U' r2 U' r2 U r'
+OLL,L-Shape,53,"r' U' R U' R' U R U' R' U2' r
+y r' U2' R U R' U' R U R' U r"
+OLL,L-Shape,54,"r U R' U R U' R' U R U2 r'
+y' r U2‘ R' U' R U R' U' R U' r'"
+OLL,Knight,13,"F U R U2' R' U' R U R' F'
+F U R U' R2‘ F' R U R U' R'
+f R U R2 U' R' U R U' f'
+ r U' r' U' r U r' y' R' U R"
+OLL,Knight,14,"R' F R U R' F' R y' R U' R'
+y2 r' U r U r' U' r y R U' R'"
+OLL,Knight,15,r' U' r R' U' R U r' U r
+OLL,Knight,16,r U r' R U R' U' r U' r'
+OLL,Line,51,F U R U' R' U R U' R' F'
+OLL,Line,52,"y2 R' F' U' F U' R U R' U R
+R' U' R U' R' U F' U F R
+R' U' R U' R' U y' R' U R B"
+OLL,Line,55,r U2' R' U' r' R2 U R' U' r U' r'
+OLL,Line,56,"r U r' U R U' R' U R U' R' r U' r'
+r' U' r U' R' U R U' R' U R r' U r"
+OLL,Awkward,29,"R U R' U' R U' R' F' U' F R U R'
+F R' U' R2 U' R2 U2 R U' F'
+S' R U R' U'R' F R F' U S
+y' R' U' R U' R' U2' F R U R' U' F' U R"
+OLL,Awkward,30,F U R U2' R' U' R U2‘ R' U' F'
+OLL,Awkward,41,"R U' R' U2' R U y R U' R' U' F'
+y2 R U R' U R U2' R' F R U R' U' F'
+y2 F U R U' R' F' R' U2' R U R' U R"
+OLL,Awkward,42,"y2 R' U R U2' R' U' y z U' R U R F z'
+R' U' R U' R' U2' R F R U R' U' F'
+y2 F' U' r2' U' r F r' U r2 F"
+OLL,Dot,1,"r' U' R U' R' U2' r U r U2' R' U' R U' r'
+R U2' R2 F R F' U2‘ R' F R F'"
+OLL,Dot,2,r U r' U2' R U2 R' U2' r U' r'
+OLL,Dot,3,r' R2 U R' U r U2' r' U M'
+OLL,Dot,4,r R2 U' R U' r' U2' r U' M
+OLL,Dot,17,"r U' r' F U2 F U' R U' R' F'
+y' F R' F' R U2 R U' y R U' R' F'
+r U' z U' R x' U2 R U' y R U' R' F'"
+OLL,Dot,18,r U R' U R U2' r2 U' R U' R' U2' r
+OLL,Dot,19,"M U R U R' U' M' R' F R F'
+y' S' R U R' S U' R' F R F'
+y2 r U2' R' U' R U' r2 U2' R U R' U r"
+OLL,Dot,20,"S R' U' R U R U R U' R' S'
+r U R' U' M2' U R U' R' U' M'
+S' R U R' S U' M' U R U' r'"

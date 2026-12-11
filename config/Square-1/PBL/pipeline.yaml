@@ -1,5 +1,6 @@
 name: Square-1 PBL Trainer
 puzzle: config/Square-1/puzzle.yaml
+destination: alggen/SQUARE-1/PBL
 metadata:
   trainerTitle: Square-1 PBL Trainer
   preRotations:
@@ -56,7 +57,7 @@ parser:
   document_format: allg-csv
   notation: sq1-slash
   source_link: null
-  source_path: data/Sq1/PBL/sq1pbl.csv
+  source_path: algdocs/Square-1/pbl.csv
   algsets:
   - PBL
   refrot: null

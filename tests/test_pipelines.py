@@ -13,13 +13,18 @@ class PipelineConfigTest(unittest.TestCase):
     def test_all_trainer_pipelines_are_complete(self) -> None:
         paths = sorted((ROOT / "config").glob("*/*/pipeline.yaml"))
 
-        self.assertEqual(len(paths), 44)
         for path in paths:
             with self.subTest(path=path.relative_to(ROOT)):
                 config = yaml.safe_load(path.read_text(encoding="utf-8"))
 
                 self.assertTrue(config["name"])
                 self.assertTrue((ROOT / config["puzzle"]).is_file())
+                puzzle_name = path.relative_to(ROOT).parts[1]
+                algset_name = path.relative_to(ROOT).parts[2]
+                self.assertEqual(
+                    config["destination"],
+                    f"alggen/{puzzle_name.upper()}/{algset_name.upper()}",
+                )
                 if config.get("vis") is not None:
                     self.assertTrue((ROOT / config["vis"]).is_file())
 

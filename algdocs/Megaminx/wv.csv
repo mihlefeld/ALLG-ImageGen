@@ -1,0 +1,107 @@
+Algset,Group,Name,Algs
+WV,ACO,WV-1,"L' U2' R U R' U2 L
+(U') L' U2' R U2 R' U2 L
+(U2) L' U2' R U' R' U2 L"
+WV,3CO,WV-2,R U' R'
+WV,3CO,WV-3,(U') R' F R U R U' R' F'
+WV,3CO,WV-4,R2 Dbr R' U' R Dbr' R2'
+WV,3CO,WV-5,"(U) R U' R' U2 R U2 R'
+R U' R' U R' U' R U' R' U2 R "
+WV,3CO,WV-6,(U2) R' U2' R2 U' R2' U2' R
+WV,3CO,WV-7,R U R' U' R U' R'
+WV,3CO,WV-8,(U2) R' F' R U2' R U' R' U2' R' F R
+WV,3CO,WV-9,"(U') R' U' R U R U' R' U' R' U R
+(U') R U2' R' U2' R U2' R' U2' R U R'
+y' (U2') R2' F' U F U2' F' U' F R2"
+WV,2CO,WV-10,(U) R U' R' U' R' F R U R U' R' F'
+WV,2CO,WV-11,"(U') Bl U2' R U2 R' Bl'
+(U2') L U' R U L' U R'"
+WV,2CO,WV-12,R U R' F' R U2' R' U2 R' F R
+WV,2CO,WV-13,(U) R U2' R'
+WV,2CO,WV-14,(U) R U' R' U R U2' R'
+WV,2CO,WV-15,(U) R' U' R2 U' R2' U2 R
+WV,2CO,WV-16,(U) F' R U2' R' U2 R' F R
+WV,2CO,WV-17,R U R2' U' R2 U' R2' U2 R
+WV,2CO,WV-18,R U2 R' U' R' U' R2 U' R' U' R' U2' R
+WV,2CO,WV-19,(U') R' F U2' R F R' F' U2 R F'
+WV,2CO,WV-20,(U2) R U' R' F' R U2' R' U2 R' F R
+WV,2CO,WV-21,(U') R' U2' R U R' U R2 U2' R'
+WV,2CO,WV-22,"(U') L R' F R2 U' R' U F' L'
+(U2) Bl' R U R' U' Bl R U2 R'"
+WV,2CO,WV-23,Br' R U' R' U Br
+WV,2CO,WV-24,(U') R' F' R U2' R U2 R' F
+WV,2CO,WV-25,(U2) R U2 R'
+WV,2CO,WV-26,"F' U' F R' F R F2' U F
+(U') R' F2 R F2' U L' U L"
+WV,2CO,WV-27,R U2 R' U' R U2' R'
+WV,2CO,WV-28,"(U) R U R' U2' R U' R'
+(U') R' F R F' R' U' F' U F R"
+WV,2CO,WV-29,(U) L' U2 R U2' L U2' R'
+WV,2CO,WV-30,(U') L' U R U R' U' R U' R' L
+WV,2CO,WV-31,R U2 R' U2 L' U2 R U2' R' L
+WV,2CO,WV-32,"(U) R U' R' U R U R' U2' R U' R'
+(U) R' F' R U R U2 R' U2 R' F R"
+WV,2CO,WV-33,"(U) R U R' U2' R U R' U' R U' R'
+(U') R' F R2 U R' U' R U R' U' F'"
+WV,1CO,WV-34,"(U2) R U2' R' U' R' F R U R U' R' F'
+L' U2' L R U R' U L' U L"
+WV,1CO,WV-35,R U R' U' R U R' U' R U' R'
+WV,1CO,WV-36,(U') R2 U R' U R' U' R U R U2' R2'
+WV,1CO,WV-37,R U' R2' U2 R U2 R' U R
+WV,1CO,WV-38,(U2) R U' R' U' R U' R'
+WV,1CO,WV-39,(U) R U2' R2' U2 R U2 R' U R
+WV,1CO,WV-40,R U R' U R U2 R'
+WV,1CO,WV-41,(U) R' U' R2 U' R' U' R' U2' R
+WV,1CO,WV-42,(U2) R U2' R' U R U2' R'
+WV,1CO,WV-43,(U) R U2' R2' U2' R U R' U' R U R' U R
+WV,1CO,WV-44,"(U2) R U2' R' U F' R U2' R' U2 R' F R
+(U) R U' R' U2 R L' U2 R' U2' L
+(U) R U' R' U2 R U2' R' U R U2' R' "
+WV,1CO,WV-45,(U2) R U' R2' U' R2 U' R2' U2 R
+WV,1CO,WV-46,"(U2) R U2' R' U2 R L' U2 R' U2' L
+(U2) R U2' R' U2 R U2' R' U R U2' R'"
+WV,1CO,WV-47,R U R' U R U' R' U R U2 R'
+WV,1CO,WV-48,(U2) R U' R' U' R U R' U' R U' R'
+WV,1CO,WV-49,"(U) R' U' R2 U' R' U' R'  U2 R U' R' U2 R
+(U2) L' R U2 R' L U2 L' U L"
+WV,1CO,WV-50,"(U) R U2 R' U2 L R U' R' U L'
+R' U2 R2 U2 R2' U R"
+WV,1CO,WV-51,(U) F' R U R' U' R' F R U' R U' R'
+WV,1CO,WV-52,(U) R U2' R' U2 R U R' U R U2' R'
+WV,1CO,WV-53,(U') L' U2 R U2' R' L
+WV,1CO,WV-54,"R U' R' U' R U R' U2 R U2 R'
+(U) R U' R' U2' R' Dfr' R U2 R' Dfr R2 U' R'"
+WV,1CO,WV-55,(U) R U R' U' R U2' R'
+WV,1CO,WV-56,R U' R' U R' U2' R U' R' U2' R
+WV,1CO,WV-57,R U' R2' U' R U' R' U2 R
+WV,1CO,WV-58,R U2 R' U2' R U R' U' R U' R'
+WV,1CO,WV-59,(U2) R U' R' U R U2 R'
+WV,1CO,WV-60,R U2 R' U2' R U' R'
+WV,1CO,WV-61,"(U2) R' U' R2 U2' R2' U2' R
+(U') R U2' R' L U' R U L' R'"
+WV,1CO,WV-62,R U2 R' U2 Bl' U R U' R' Bl
+WV,1CO,WV-63,(U2) R U2 R2' U2' R U R' U R
+WV,1CO,WV-64,R U2 R' U2 R' F R U R U' R' F'
+WV,1CO,WV-65,(U2) R U2' R' U2 R U' R' U' R U' R'
+WV,0CO,WV-66,R U' R2' U2' R U R' U R
+WV,0CO,WV-67,(U) R U R' U' R U R' U' R U2' R'
+WV,0CO,WV-68,(U) R U' R' U R U R' U' R U2' R'
+WV,0CO,WV-69,"(U2) R' U' R U' R U' R2' U2' R
+R U' R2' U' R U2' R' U2' R"
+WV,0CO,WV-70,(U) R U2' R2' U' R U' R' U2 R
+WV,0CO,WV-71,(U2) R U2 R2' U2 R U2 R' U R
+WV,0CO,WV-72,(U2) R' U' R2 U2' R' U R' U2 R
+WV,0CO,WV-73,"(U2) R U2 R2 Dfr' R U2 R' Dfr R U2' R
+(U2) R U2 R' U2 R U R' U R U2' R'"
+WV,0CO,WV-74,"(U) R' F' R U R U' R' F U R U2 R'
+(U) R U R2' U' R2 U2' R2' U2' R"
+WV,0CO,WV-75,R U' R2' U' R U' R' U R U' R' U2 R
+WV,0CO,WV-76,(U2) R U' R' U R U' R' U R U2 R'
+WV,0CO,WV-77,R U' R2' U2' R2 U R2' U R2 U2' R'
+WV,0CO,WV-78,"(U2) R U' R' U R U' R' U' R U' R'
+R U2 R' U2' R U2 R' U2' R U' R'"
+WV,0CO,WV-79,"(U2) R U' R' U2' Bl' U R U' R' Bl
+(U2) R U2' R' U R' U' R2 U' R2' U2 R"
+WV,0CO,WV-80,(U2) R U2' R' U R U' R' U2 R U2 R'
+WV,0CO,WV-81,"(U2) R U2' R Dbr R' U' R Dbr' R2'
+(U) R U2' R2' U2' R U R' U R"

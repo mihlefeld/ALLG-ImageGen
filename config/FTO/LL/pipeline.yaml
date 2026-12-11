@@ -1,6 +1,7 @@
 name: FTO LL
 vis: config/FTO/LL/vis.yaml
 puzzle: config/FTO/puzzle.yaml
+destination: alggen/FTO/LL
 metadata:
   trainerTitle: FTO LL Trainer
   preRotations:
@@ -38,7 +39,7 @@ parser:
   document_format: allg-csv
   notation: fto-bracket
   source_link: null
-  source_path: data/FTO/LL/ftoll.csv
+  source_path: algdocs/FTO/ll.csv
   algsets:
   - LL Trapezoids
   - LL Headlights

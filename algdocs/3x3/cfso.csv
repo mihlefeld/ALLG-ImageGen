@@ -1,0 +1,76 @@
+Algset,Group,Name,Algs
+CFSO,Heart,1,R U' R'
+CFSO,Heart,2,"(U2) R U R' U' R U' R'
+R U' R' U2 R U R'"
+CFSO,Tree,3,"(U') R U' R' U R U2 R'
+R U2 R' U2 R U R'
+(U') R U L' U R' U' L"
+CFSO,Tree,4,"R U' R' U2 R U' R'
+(U2) L U' R U R' L'
+(U') R' U' R2 U' R2 U2 R
+R U2 R' U' R U2 R'
+(U') R U' R' U2 R U2 R'"
+CFSO,Tree,5,R U2 R'
+CFSO,Tree,6,"(U2) R U R' U R U' R'
+(U2) R2 D R' U R D' R2
+R U' L U' R' U L'
+R U L U' R' U L'"
+CFSO,Hourglass,7,"L R U' R' U L'
+R U2 L U' R' U L'"
+CFSO,Hourglass,8,"L' U R U' R' L
+D R' U' R U2 R' U' R D'
+(U) R2 U R D R' U' R D' R"
+CFSO,Hourglass,9,R U R'
+CFSO,Fish,10,"(U') R U R' U R U2 R'
+(U2) R' U2 R U R' U R
+(U) R U R' U2 R U R'
+L' R U R' U' L
+R U2 R' U R U2 R'"
+CFSO,Fish,11,"(U') R U2 R' U' R U R'
+R U2 R' U' R U' R'
+(U') R' U' R U' R' U2 R"
+CFSO,Fish,12,"R U' R' U R U R'
+R U R' U R U R'"
+CFSO,Fish,13,"(U) R U R' U' R U R'
+(U') R2 U R' U R U2 R2"
+CFSO,Fish,14,"R U' R' U R U' R'
+(U) R2 U2 R' U' R U' R2"
+CFSO,Fish,15,"R U R' U' R U2 R'
+R U2 R' U2 R U' R'"
+CFSO,Fish,16,"(U2) R U' R' U' R U R'
+R U' R' U' R U' R'"
+CFSO,Fish,17,"R U2 R' U2 R U2 R'
+(U) R U' R U R' U R U2 R2"
+CFSO,Cross,18,"R U R' U R U2 R' U R U' R'
+(U2) L' U2 L U L' U L R U' R'"
+CFSO,Cross,19,"R U R' U' R U R' U' R U2 R'
+R U2 R' U2 R U' R' U R U' R'
+L U2 L' U R U2 L U' L' R'"
+CFSO,Cross,20,"(U) R U' R' L' U R U' R' L
+(U') R' U' R U' R' U2 R2 U' R'
+(U') R U' R' U2 R U' R' U R U' R'
+(U) R' U L U' R2 U R' L'
+(U) R U2 R' L U' R U R' L'
+(U) R U R' L' U' L U' L' U2 L
+(U) R F' U R' U R U2 F U2 R'"
+CFSO,Cross,21,"R U R2 U2 R U R' U R
+(U') L R U' R' U L' R U2 R'
+L' R U R' U' L R U R'
+R U R' U2 L' R U R' U' L"
+CFSO,Cross,22,"R U2 R' U R U' R'
+(U) R U R' U2 R U2 R'
+R2 D R' U R D' R' U R'
+R U R D R' U R D' R2
+(U) R U2 R2 U' R2 U' R2 U2 R
+(U') R' U' R U' R' U2 R2 U2 R'
+(U) R' U2 R2 U R2 U R2 U2 R'
+R U2 R D R' U' R D' R2
+R2 D R' U2 R D' R' U' R'
+R U2 R2 D' R U R' D R"
+CFSO,Cross,23,"(U) R U R' U R U' R' U R U2 R'
+R' U' R U' R' U2 R2 U R'
+(U') R' U2 R U R' U R2 U R'
+R' U2 R U R' U' R U R' U R
+R U' R' U' R U' R' U R U R'
+(U) R U2 F R' U R U' F' U' R'
+(U2) R U2 R2 F R U R U' R' F'"

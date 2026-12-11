@@ -1,6 +1,7 @@
 name: 3×3 ZBLS Trainer
 vis: config/3x3/ZBLS/vis.yaml
 puzzle: config/3x3/puzzle.yaml
+destination: alggen/3X3/ZBLS
 metadata:
   trainerTitle: 3×3 ZBLS Trainer
   preRotations:
@@ -41,7 +42,7 @@ parser:
   document_format: allg-csv
   notation: cleanup
   source_link: null
-  source_path: data/3x3/ZBLS/3x3zbls.csv
+  source_path: algdocs/3x3/zbls.csv
   algsets:
   - ZBLS
   refrot:

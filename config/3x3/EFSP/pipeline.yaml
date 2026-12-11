@@ -1,6 +1,7 @@
 name: 3x3 EFSP Trainer
 vis: config/3x3/EFSP/vis.yaml
 puzzle: config/3x3/puzzle.yaml
+destination: alggen/3X3/EFSP
 metadata:
   trainerTitle: 3x3 EFSP Trainer
   preRotations:
@@ -31,7 +32,7 @@ parser:
   document_format: allg-csv
   notation: cleanup
   source_link: null
-  source_path: data/3x3/EFSP/3x3efsp.csv
+  source_path: algdocs/3x3/efsp.csv
   algsets:
   - EFSP
   refrot:

@@ -1,0 +1,90 @@
+Algset,Group,Name,Algs
+CMLL,Sune,S1,"(U) R U R' U R U2' R'
+R' U2' R U R' U R"
+CMLL,Sune,S2,(U) F R' F' R U2 R U2' R'
+CMLL,Sune,S3,"(U2) R' F2 R2 U2' R' F R U2' R2' F2 R
+R U R' U R U' R D R' U' R D' R2
+(U) R U R' U' R' F R F' R U R' U R U2 R'"
+CMLL,Sune,S4,(U) r U' r' F R' F' R
+CMLL,Sune,S5,"(U) L' U2 L U2' r U' r' F
+(U) F U R U2 R' U' R U R' F'"
+CMLL,Sune,S6,(U') R U R' U R' F R F' R U2' R'
+CMLL,Anti-Sune,AS1,"(U) R' U' R U' R' U2' R
+(U2) R U2' R' U' R U' R'"
+CMLL,Anti-Sune,AS2,"(U') F' r U r' U2' L' U2 L
+(U2) F R U' R' U R U2 R' U' F'"
+CMLL,Anti-Sune,AS3,(U') R U2' R' U2 R' F R F'
+CMLL,Anti-Sune,AS4,(U') R' F R F' r U r'
+CMLL,Anti-Sune,AS5,"(U2) R' F2 R2 U2' R' F' R U2' R2' F2 R
+(U') R2 D R' U R D' R' U R' U' R U' R'"
+CMLL,Anti-Sune,AS6,"R U2' R' U' R U R2' F R F' R U2' R'
+R' U' R U' R' U R' F R F' U R
+(U) R U2' R' F R' F' R U' R U' R'"
+CMLL,Pi,Pi1,"R U2 R2 U' R2 U' R2 U2 R
+F R U R' U' R U R' U' F'
+(U2) F U R U' R' U R U' R' F'
+r' U r2 U' r2 U' r2 U r'"
+CMLL,Pi,Pi2,"(U) F R' F' R U2 R U' R' U R U2' R'
+(U) F U R U' R2' F' R U2 R U2' R'
+R' F2 R U2 R U2 R' F2 U' R U' R'"
+CMLL,Pi,Pi3,"(U') R' F R U F U' R U R' U' F'
+R' F2 D R2 U' R2 D' F2 R
+(U) D' F R2 U' R2' U R2 U R2' F' D"
+CMLL,Pi,Pi4,"R U2' R' U2(') R' F R2 U R' U' F'
+R U2' R' U' R U R' U2' R' F R F'"
+CMLL,Pi,Pi5,"(U') r U' r2' D' r U r' D r2 U r'
+(U2) R' U R U' R2' F R2 U R' U' F' R"
+CMLL,Pi,Pi6,"(U') R' U' R' F R F' R U' R' U2 R
+(U2) R U R' U R U' B U' B' R'
+R' F' U' F U' R U R' U R"
+CMLL,U,U1,"R' U' R U' R' U2' R2 U R' U R U2' R'
+(U2) R U R' U R U2' R2' U' R U' R' U2' R
+R2' F U' F U F2 R2 U' R' F R
+(U') R U R' U' R U' R' U2 R U' R' U2 R U R'"
+CMLL,U,U2,"(U') F R2 D R' U R D' R2' U' F'
+(U') R2' F R F' R U2' R' F' U2' F R"
+CMLL,U,U3,(U2) R2 D R' U2 R D' R' U2 R'
+CMLL,U,U4,"(U2) r U' r' U r' D' r U' r' D r
+(U') R' D R U' R U' R' U R' D' R"
+CMLL,U,U5,R2' D' R U2 R' D R U2 R
+CMLL,U,U6,"(U') F R U R' U' F'
+(U) F U R U' R' F'
+(U') f R U R' U' f'"
+CMLL,L,L1,(U2) R U R' U R U' R' U R U' R' U R U2' R'
+CMLL,L,L2,"R U2 R D R' U2 R D' R2'
+(U') R' F' R U R' U' R' F R2 U' R' U2 R"
+CMLL,L,L3,"F R' F' R U R U' R'
+F R' F' r U R U' r'"
+CMLL,L,L4,"F R U' R' U' R U R' F'
+(U) F' r U R' U' r' F R"
+CMLL,L,L5,(U') R' U2 R' D' R U2 R' D R2
+CMLL,L,L6,R U2' R2' F R F' R U2' R'
+CMLL,T,T1,"R U2' R' U' R U' R2' U2' R U R' U R
+(U2) R' U2' R U R' U R2 U2' R' U' R U' R'
+F R' F R2 U' R' U' R U R' F2"
+CMLL,T,T2,"(U2) r U' r' U' F R' F' R2 U' R'
+r' U r U2' R2' F R F' R"
+CMLL,T,T3,"(U) L' U' L U r U' r' F
+(U') F R U' R' U R U R' F'
+(U) l' U' L U R U' r' F
+(U2) R' U' R' D' R U R' D R2"
+CMLL,T,T4,"r' D' r U r' D r U' r U r'
+R' U' R' F R2 U' R' U2' R U R' F' R
+(U) R' D R U' R U R' U R' D' R"
+CMLL,T,T5,(U') R U R' U' R' F R F'
+CMLL,T,T6,"(U2) r U' r2' D' r U2 r' D r2 U r'
+(U2) r2 D' r U r' D r2 U' r' U' r"
+CMLL,H,H1,"(U) R U R' U R U' R' U R U2' R'
+R U2' R' U' R U R' U' R U' R'
+R' U2' R U R' U' R U R' U R"
+CMLL,H,H2,"(U2) r U' r2' D' r U' r' D r2 U r'
+r U' r' F U2' r2' F r U' r"
+CMLL,H,H3,"(U2) R' F' R U2' R' F2 R U' F U F'
+(U) R U2' R2' F R F' U2 R' F R F'"
+CMLL,H,H4,"F U R U' R' U R U' R' U R U' R' F'
+F R U R' U' R U R' U' R U R' U' F'"
+CMLL,O,O1,"R U R' F' R U R' U' R' F R2 U' R'
+R U R' U' R' F R2 U' R' U' R U R' F'"
+CMLL,O,O2,"r2 D r' U r D' r2 B r U' r' B'
+F R U' R' U' R U R' F' R U R' U' R' F R F'
+F R' F R2 U' R' U' R U R' F' R U R' U' F'"

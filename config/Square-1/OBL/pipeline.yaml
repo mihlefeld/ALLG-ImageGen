@@ -1,6 +1,7 @@
 name: Square-1 OBL Trainer
 vis: config/Square-1/OBL/vis.yaml
 puzzle: config/Square-1/puzzle.yaml
+destination: alggen/SQUARE-1/OBL
 metadata:
   trainerTitle: Square-1 OBL Trainer
   preRotations:
@@ -63,7 +64,7 @@ parser:
   document_format: allg-csv
   notation: sq1-slash
   source_link: null
-  source_path: data/Sq1/OBL/sq1obl.csv
+  source_path: algdocs/Square-1/obl.csv
   algsets:
   - OBL
   refrot: null

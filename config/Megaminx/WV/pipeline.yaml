@@ -1,6 +1,7 @@
 name: Megaminx WV Trainer
 vis: config/Megaminx/WV/vis.yaml
 puzzle: config/Megaminx/puzzle.yaml
+destination: alggen/MEGAMINX/WV
 metadata:
   trainerTitle: Megaminx WV Trainer
   preRotations:
@@ -37,7 +38,7 @@ parser:
   document_format: allg-csv
   notation: cleanup
   source_link: null
-  source_path: data/Megaminx/WV/megawv.csv
+  source_path: algdocs/Megaminx/wv.csv
   algsets:
   - WV
   refrot:

@@ -1,0 +1,16 @@
+Algset,Group,Name,Algs
+L2E,NP,NP 1,u' R' F R F' R U' R' u
+L2E,NP,NP 2,3d R' F R F' R U' R' 3d'
+L2E,NP,NP 3,F r2 D2 r' U2 r D2 r' U2 r' F'
+L2E,NP,NP 4,F' r2' U2' r D2 r' U2 r D2 r F
+L2E,NP,NP 5,3u' u R' F R F' R U' R' u' 3u
+L2E,NP,NP 6,u2 r2' F2 u2' U2 F2 r2 U2
+L2E,NP,NP 7,R U' F r2' F2 U2' r2 U2' F2 r2' F' R' F2
+L2E,P,P 1,r U2 x r U2 r U2' r' U2 l U2 3r' U2' r U2 r' U2' r'
+L2E,P,P 2,x U r U2 r U2' x U2 r U2' 3r' U2 3r B2 r2' x2 F
+L2E,P,P 3,x U' F2 r U2 r U2' r' F2 r' U2 r' U2' r U2 r' U2' r2 U' x'
+L2E,P,P 4,x U' B2 r' U2 r' U2' r B2 r U2 r U2' r' U2 r U2' r2' U' x'
+L2E,P,P 5,x U' r U2' r2' U2' r' U2 r U2' r' U2 r2' U2' r U' x'
+L2E,P,P 6,x U' r' U2' r2 U2 r U2' r' U2 r U2' r2 U2' r' U' x'
+L2E,P,P 7,x U' r' U2' r U2 3l' U2 r U2 r U2' r' U2 r U2' r2' U2 x2 F'
+L2E,P,P 8,x U r2 B2 r' U2 r' U2' x' U2 r' U2' r U2 r' U2' r2 U2 F

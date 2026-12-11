@@ -1,0 +1,823 @@
+Algset,Group,Name,Algs
+NS2,Pi + Swirl,1a,"H y S y' H y H
+H y H y' S y H
+x r' R r' R' B' r' B' r B 
+y' x r' R r R' z' R r' R r z R r' R' r'
+y x R b' r' R' r z B' r B
+y x r' R r' R' r' R r R z R r R' b' 
+R r' z' r' z r' R r' R r"
+NS2,Pi + Swirl,1b,"y' S y' H y S y' S 
+y' S y' S y S y' H 
+y2 x r' B R r R' B r' B'
+x r' R r R r' R' r z' r' R r R' B' 
+y x r' R r R z2 r' R r R' z' R r' R' r'
+y2 x R r R' r' R r R z' r' R' r B
+b' r l r l' r b' l'
+y2 x R r' R r R r' R' r' z' r' R' r B"
+NS2,Pi + Swirl,2a,"y2 S y' S y H y' S 
+y2 H y' S y S y' S 
+y2 x r B R' B' r R r R' r' R r 
+y' x b' r' R r R' z' R r' R' r R r R'
+y2 x b' r' R r R r' R' r z r B r' B'
+y' x r' B' r z r' R r b R'
+z' r' R' r R' r b r R'
+z' r' R' r R' r z' r R f'"
+NS2,Pi + Swirl,2b,"y H y' H y S y' H
+y S y' H y H y' H
+x R b R' z' R r' R' B' r
+x z R' r' R' r z R r R' r z' r' R r R'
+y2 x B' r' R r R z R r R' r' R' r R'
+y x B R r' R' r' R r R' r' B' r B"
+NS2,Pi + Swirl,1c,"S y S y' S y H
+S y H y' S y H
+y' x R r' R' z' r' R' r B R/R2' B' R
+x y2 r' R r R b' r R' b'
+y x R r' R r R' B R' B' r' R' r R
+y' x r B' b' r' B' r B b"
+NS2,Pi + Swirl,1d,"y' H y' H y H y' S 
+y' H y' S y H y' H 
+x r' R r z R r R' z' r' R' r R'
+y x R' r' R' r z R r' R' r' R r R'
+y x' R r' R' r' B R' r B"
+NS2,Pi + Swirl,2c,"y2 S y' H y H y' H
+y2 H y' H y S y' H
+x r' R r' R' z' r' R r B R B'
+y2 x R' r' B' r B R r B'
+y2 b R r' b R' r' R' r"
+NS2,Pi + Swirl,2d,"y H y S y' S y S
+y S y S y' H y S
+y' x R r' R r B R' B' r' R' r
+x b r B r' B' z' r' R' b
+y2 z B' b' R r' b r B r'
+x2 y B' r' R B' r R r R'"
+NS2,Pi + Wat,3a,"y' S y2 H y' S y' S
+x r2' R r B R r' R B
+y' x R B R' B' R' r' R r R r' R' r
+y x r' R r R' r' R' r R B R B' R'
+B' r' l r' l' B' r' b'"
+NS2,Pi + Wat,3b,"y2 S y2 H y H y S
+x B' R' B' r' R' B R' r'
+y x R' r' R r R B R' B' R' B R B'
+y2 x R r R' r' R' z' r' R r z R r'
+y x B R' B' R B R B' R' r' R' r R
+y2 x R r' R r' R r R B R' B' r
+r' R' B' r' R' r z2 R' r'"
+NS2,Pi + Wat,4a,"y S z S y2 S
+x r' R' r B R' B' R' r' R r R'
+y2 x r2'/r R' r B r' z r R' r' R' r"
+NS2,Pi + Wat,4b,"y2 H z' S y2 S
+y x r' R r R B' r' R' r B R'
+y' x R2'/R B' r' R r B R' r' R' r
+x B R B' r' R r R B R' B' R
+y' x R r' R' r R r' R r B R' B' R'"
+NS2,Pi + Wat,3c,"y S y2 H y' H y' S
+y S y S y H y2 S
+x r' R' r R' z' r2'/r R' r B r' R
+y' x R r' R' r R' r' R r z r R r' R'
+y x B R B' R' r' R' r R r' R r R'
+y' x R' r R r' R' r R' r' z R r' R'"
+NS2,Pi + Wat,3d,"y2 S y2 H y S y S
+H y' H y' S y2 H
+x r' R r R' r R r' R' z' R' r' R r
+x r R' r' R r R' z' R B r' R r
+y' x r' R' r R z R r R' r' R r' R' r"
+NS2,Pi + Wat,4c,"y H z S y2 S
+y' x R r' R r z R r' R' r R r R'
+y2 x r' R r R B R' B' R' r' R' r R
+x R r' R' r' R r R' z' r' R' r R'"
+NS2,Pi + Wat,4d,"y2 S z' S y2 S
+y x R r' R' r' z' r' R r R z R r R' r'
+y' x r' R r R r' R' r B R B' R
+y x R' B R' B' r' R r R' r' R' r"
+NS2,Pi + X,5a,"y2 S y S S S
+x' S y2 S z2 x' H
+x z' r' R z' r' R r z r R r' R
+x R' r' R r R z B R' B' R r'
+x z' r' R' r B r' R r z R r' R r"
+NS2,Pi + X,5b,"y H y' S S S
+z y' S y2 S x z2 S
+y x b' r' R r R' z2 r' R' r R' 
+y2 x R r' B R' B' R' r' R r'
+r R' r B x r' l r l' r"
+NS2,Pi + X,6a,"y H y2 x' S y2 S
+y x R r' R r z2 R r' R' r b 
+y x R r' R r z B R' B' R r/r2'
+x r2' R' r z r R r R' b r'"
+NS2,Pi + X,6b,"y2 S z2 x' S y2 S
+y' x R' r R' r' z' r' R' r z R' r 
+y2 x r' R r' R' z2 r' R r R' B'"
+NS2,Pi + X,5c,"y2 H y S S S
+x' S y2 S z2 x' S
+y' x r' R r' R' r' R r R' z' R r' R r
+x r' R' r R' z2 r' R r R' b'
+y' x R r R' r R r' R' r z' r' R r
+x b' R r' R r R' b' R' r' R' r"
+NS2,Pi + X,5d,"y S y' S S S
+z y' S y2 S y2 x' H
+x r' R' r R' r' R r R' B R' B' 
+x z R r R' z' R r z' r' R' r B
+x R r' R r R r' R' r z r' R r' R'
+y' x B r' R r' R' r B r R r R'"
+NS2,Pi + X,6c,"y S y2 z' S y2 S
+y' x B' r' R r R' z2 r' R r' R'
+x r' R r R' z' R' r' R r R B R' B' 
+y2 x B R B' R r' R' r R r' R r"
+NS2,Pi + X,6d,"y2 H z2 x' S y2 S
+y x r B R' B' R r z' r' R r
+x z R r' R' r R B R' B' R' r' R r
+x z r R' B r z' r2' R r B' R'
+y2 r' R' r z r' R r R' r2/r' R r' R'"
+NS2,Pi + HU,7a,"y S S z2 x' S y2 S
+y' x B r' R r' R' r B r'"
+NS2,Pi + HU,7b,"y S S z' S y2 S
+y2 x r' z R r' R r z r' B' r
+y x b' R r' R r R' b' R"
+NS2,Pi + HU,7c,"y' S S y2 z' S y2 S
+y' x r B' r' R r R' r B'"
+NS2,Pi + HU,7d,"S S z S y2 S
+y2 x B' r z R r' R' r z' B' r
+y z' r' R r B' r' b B' l"
+NS2,Pi + HU,8a,"S y' S y' S
+x R' r R' B b r' R r' 
+y2 x r' R r B R' B' R' r' R' r R'"
+NS2,Pi + HU,8b,"S y' H y' S
+x R' r B R' B' r2' R' r
+y x r' B R B' z' r' R r B'
+y' x B R' B r' R' r B R'
+y' x r' R r R z' r' R' r B r' R r ."
+NS2,Pi + HU,8c,"S y H y S
+H y H y H
+x r/r2' R' r b' B' R r' R
+y2 x R r' R' z' r' R r R z R r R' r"
+NS2,Pi + HU,8d,"S y S y S
+H y S y H
+y x R B' r' R r z R' r R'
+x B r' R' r z B R' B' r
+y2 x r' R r'/r2 B R B' r' R"
+NS2,Pi + VU,9a,"y2 S S y' S y2 S
+y' S y2 S y S S
+y' x B' r' R r R B' R' r' R' r B' y' 
+x R r R' r B r' z' r' R r R' b
+y' r' R r B' R B r' R' r R'
+r' l r l' r' R' F r' R r
+y x R r' R r z r' R r R' z' R r' R' r R"
+NS2,Pi + VU,9b,"y S S y' S y2 S
+S y2 S y' S S
+y' x B r' R r z R r' R' r R' r'
+x z r B R' B' z' r' R' r B
+y2 x r' B R' B' r' R r R' r R
+y2 x B' r' R r z B R B' r'
+x z' r' R r z R' r B r' R B
+x R' r' R r' R' r x' r B r' R"
+NS2,Pi + VU,10a,"S y2 H
+x z r B r B' r' B' 
+y' z' B R r R' B' R'"
+NS2,Pi + VU,10b,"y2 H y2 S
+x B' r' B' r B r
+x B' r' y' r' R r b"
+NS2,Pi + O,11a,"y2 H y' S y2 S
+y' x R r' R' r' R r R' z' r' R r"
+NS2,Pi + O,11b,"y S y S y2 S
+x r' R r R r' R' r z R r' R'"
+NS2,Pi + O,12a,"y2 S y2 S y S
+y S y' x' S y2 S
+y' x r' R' r z R r' R' r R r R'
+y' x r' R' r B' R z R r R' r' R
+y2 x R r' R' r b r' R r R' z' R r' R'"
+NS2,Pi + O,12b,"y S y2 S y' H
+y2 H y x S y2 S
+y x B R B' r' R r R' r' R' r
+y2 x R r' z r R r R' z2 r' R r"
+NS2,Pi + O,11c,"y2 S y' S y2 S 
+y x r/r2' R' r B r' R B"
+NS2,Pi + O,11d,"y H y S y2 S
+y H y H y2 H 
+y2 x R' r R' z' r' B R' r'"
+NS2,Pi + O,12c,"y2 S y2 S y H 
+y H z' y' S y2 S
+x B' R' r B' r' R r'"
+NS2,Pi + O,12d,"y S y2 S y S
+y2 S x z' S y2 S
+x r R B' r B R' B"
+NS2,Pi + ZC,13a,"H x' z S y2 S
+y x r' R' r' R' z' r' R r R B' y 
+x r' R' r B' r' R r B"
+NS2,Pi + ZC,13b,"y' S x' z S y2 S
+y' x B R B' r B R' B' r' 
+y' r B r' R r B' r' R'"
+NS2,Pi + ZC,13c,"H x' z S y2 S
+x r B R B' r' B R' B'"
+NS2,Pi + ZC,13d,"y' S x' z S y2 S
+x B' r' R' r B r' R r"
+NS2,Pi + ZC,14a,"y' S y' S y H 
+y' H y' S y S
+x R' r' R' r R r' R' r R r' R r 
+x z R' r' R r B' r' R' r B R
+y x r R r R' r' R r' R' r R r' R'
+y x r' R' z' r' R r z R r R r R' r
+y' z R r R' r' R r R r' R' r R' r'"
+NS2,Pi + ZC,14b,"y S y' H y H 
+y H y' H y S
+y x R' B' r' R r B r' R' r R
+y2 x B R' B' r' R r R' z' R r' R' r B"
+NS2,Pi + ZC,14c,"y' H y H y' S 
+y' S y H y' H
+y2 x r R r R' r' R' r R r R' r' R r
+y2 x R' r' R r' R' r R r' R r R' r
+y z r' R' r R r' R' r' R r R' r R"
+NS2,Pi + ZC,14d,"y H y S y' S 
+y S y S y' H
+y' x R r R' B R B' R r2' R r 
+x R r R' r R r' R' r R r' R' r'
+y2 x r z r R' B r' R' r' z' r
+y x R r' R r R r B R B' r' R'
+y' z R' r' R r' R' r R r R' r' R r"
+NS2,Pi + 3S,15a,"S S z S S S x r' R r R r' z' r' R r z r R r'
+x R r' R' r' R B R' B' R' r' R
+y2 x R r R' B' R r' R' r R r R' B'"
+NS2,Pi + 3S,15b,"z' S S z' S S S
+x r R' r' z' r' R' r z r R' r' R' r
+x R' r' R r z r b r' R r R' z' R r' R
+y2 x b' r' R r R r' R' r b' r' R r
+y2 x r B r' B' r' R r R' r B r' B'"
+NS2,Pi + HZ,16,"y' S y2 S y2 S
+y S y2 S y2 H
+x r B R B' r2' R r R
+y2 x R' r' R' r'/r2 B R' B' r'
+y x B' r' R' r B'/B2 R' B' R' 
+y' x R/R2' B R B/ B2' r' R r B"
+NS2,Pi + HZ,17a,"y S y' H y H y' S y H
+y2 x r' R' r R B R' B' r' R r
+x r' R' r B R B' R' r' R r"
+NS2,Pi + HZ,17b,"y S y H y' H y S y' H
+y2 x R r R' r' z' r' R r z R r' R'
+y x R r2' R' r B r' R r' R' r B
+x R r R' z' r' R' r R z R r' R'
+x r' R r R' z' r' R r' R' z' r' R r R
+y' x r R r R' z R r' R' r b r' R r R'
+y x R r' R' r b' r' R r R' z' R r' R' r'"
+NS2,Pn + Swirl,18a,"H y H y' H y H 
+S y' H x z S y2 S
+y2 H y H x S y2 S 
+y x b' r' R r R' z' R r' R' r'
+y' x R' r' R' r z' r' R r R' B'"
+NS2,Pn + Swirl,18b,"y' S y' S y S y' S 
+y' H y S x' z S y2 S
+y S y' S z' S y2 S 
+x r/r2' R r R' z R r' R' r b
+y2 x B R r' R' r z r' R r R"
+NS2,Pn + Swirl,18c,"y2 S y' H y S y' H 
+S y' H x z S y2 S
+y2 H y H x S y2 S 
+x R r' R r z R r' R' r'
+y2 x B' R r' R' r' z' r' R' r b
+y x B' r' R' r B r' R' r R'"
+NS2,Pn + Swirl,18d,"y H y S y' H y S
+y' H y S z S y2 S
+y S y' S x' z S y2 S 
+x z r' R r' R' z' r' R r R
+y x b r' R r z r R r R' B'"
+NS2,Pn + Swirl,18e,"S y S y' S y S 
+y2 S y S z S y2 S
+H y' S x z S y2 S
+y' x B r' R r R' z R r' R r
+y' x R r' R r R' z' R r' R' r B'"
+NS2,Pn + Swirl,18f,"y' H y' H y H y' H 
+y H y' H z' S y2 S
+y' S y H x' z S y2 S
+y2 x B r' R r R' z R r' R' r R'
+x r' R' r R' z' R r' R' r B'"
+NS2,Pn + Swirl,18g,"y2 H y' S y H y' S
+H y' S z' S y2 S
+y2 S y' S x' z S y2 S
+x R' r' R' r z R r R' r
+y x r' R' r' R' z' r' R r B' R
+x B R r' R' r' z' r' R' r b'"
+NS2,Pn + Swirl,18h,"y S y H y' S y H 
+y H y' H x' z S y2 S
+y' S y H z S y2 S
+x z r R r R' z' r' R' r R'
+y2 x R r' R r' R' z' r' R r R B'
+y' x b' r' R r z r R r R' B"
+NS2,Pn + Wat,19a,"y' H y S z' S y2 S
+y2 S y2 S y' H y' H
+S y S y S y2 S
+y' x r/r2' R r R' B R' B' R' r R' 
+x z' R r' z r2' R r R' z' R r' R' r'"
+NS2,Pn + Wat,19b,"S y' H z S y2 S
+y S y2 S y S y S
+y' H y' H y' S y2 S
+y2 x r' R r z R r R' z R r' R' r b
+y2 x b' r' R r R' z' R r' R' z' r' R' r
+x R' r' R' r z' r' R r z r R' r"
+NS2,Pn + Wat,19c,"y S y' S z S y2 S
+y2 S y2 S y S y H
+S y' H y' S y2 S
+x r2' R r R' z' r' R r
+y' x r' R' r B R' B' R' 
+x r R r R' z y R' r R
+x R' r B R' B' r' R'"
+NS2,Pn + Wat,19d,"y2 H y' H z' S y2 S
+y S y2 S y' H y' S
+y' H y S y S y2 S
+x R r R' z' r' R r R
+y' x R' r' R' r B R' B'
+y x r' R' z' r' R' r B R' y' r R' z' r' R r B R"
+NS2,Pn + Wat,19e,"y' S y H z' S y2 S
+y2 S y2 S y' S y' S 
+H y H y S y2 S
+y x B' R r R' r' R r R' B' r 
+y2 x b r' R' r z2 r' R r b'
+y2 B l' B' l r' y r R r'
+y r R' r' y' r l' B R r'
+y r R' r' y' r l' B l B'"
+NS2,Pn + Wat,19f,"H y' S z S y2 S
+y S y2 S y H y H 
+S y' S y' S y2 S
+y r' R r b' B z' R' r' R
+x z' B' R r R' z2 R r' R' B
+y2 B' r B r' l y r' R' r"
+NS2,Pn + Wat,19g,"y H y' H z S y2 S
+y2 S y2 S y H y S
+H y S y' S y2 S
+x z R' r' R r z r R r R' r
+x r' R r' R' r' z' r' R' r R"
+NS2,Pn + Wat,19h,"y2 S y S z' S y2 S
+y S y2 S y' S y' H S y H y S y2 S
+x r R r' R' z' R' r' R' r R'
+y' x R r' R r R z R r R' r'"
+NS2,Pn + X,20a,"y S y' S 
+y x r' R r R' z r' R r R'"
+NS2,Pn + X,20b,"S y S
+x r' R r R' z' r' R r R'"
+NS2,Pn + X,20c,"y2 H y H 
+y2 x R r' R' r z' R r' R' r"
+NS2,Pn + X,20d,"y' H y' H
+y x r' B r' R r R' r2 B"
+NS2,Pn + X,20e,"y S y' H
+y2 x B' R r' R' r z r' R r"
+NS2,Pn + X,20f,"y S y H
+y' x r' R' r z' r' R r R' B"
+NS2,Pn + X,20g,"y' H y S
+y x b r' R r R' z' R r' R' 
+y x R' r' R r R' z' R r' R' r B"
+NS2,Pn + X,20h,"y2 H y' S
+x R r R' z R r' R' r b'
+x B' r' R r R' z R r' R' r R"
+NS2,Pn + HU,21a,"y H y H y S 
+y x b' r' R r R z' r' B' r B r'
+y' x R r' R' z' r' R r z r R r' R' r' R r R'"
+NS2,Pn + HU,21b,"y H y' S y' S 
+y' x R r R' z R r' R' r z' r2' R r R'
+x z R r R r' R' r' z' r' R r B' 
+y2 x B r' R r R z R r R' B R' B'"
+NS2,Pn + HU,21c,"y2 S y' S y' H 
+x B' r R' r' B r R r'
+x B' r' B r B' z r' R' r z' r'
+x r' R z R r' z' r' R' r' R' r R' B"
+NS2,Pn + HU,21d,"y2 S y H y H 
+x r' R' r' R r R B R' B' r
+x r' R' r z' r' R r R' z R' r' R' r
+y x b' R r' R' r' z' r' R' r z' r' R r
+y2 x r R' r' B' r R r' B"
+NS2,Pn + HU,21e,"y' S y' H y' H
+y x R' r R' r' z' r' R' r z r R'
+y2 x R r R' B R B' r' R r R r'
+y2 x R r R' r' R' z' r' R' r B R"
+NS2,Pn + HU,21f,"y' S y S y H
+y' x R r' z' r' R r z r R r' R
+x r' R' z' r' R r z R r R r' R'"
+NS2,Pn + HU,21g,"H y S y S
+x R' B' R r' y' r' R' z' R r R'
+x R' r' R' r B R' B' R r' R' r
+y2 x r/r2' R' r z r R r R' r' z' r"
+NS2,Pn + HU,21h,"H y' H y' S
+x r' R B R' B' R' r' R r'
+y2 x r' R r R' r' R' z' r' R' r B R'"
+NS2,Pn + VU,22a,"x2 r R r' R' z R r' R' r
+x r R' r' R r R B R' B' r'
+x z2 r B R B' R' r' R' r R r'"
+NS2,Pn + VU,22b,"y' R' r' R r z' r' R r R'
+x B' R B R' B' R' r' R r B 
+x z2 B' r' R' r R B R B' R' B"
+NS2,Pn + VU,22c,"y' x R' r' z' r' R r z r R r'
+y r' R' r R z' R r' R' r
+y x r R' r' z r' R' r z r R"
+NS2,Pn + VU,22d,"x r R z R r' R' z' R' r' R
+y r R r' R' x r' R r R'
+z2 R r R' r' z r' R r R'"
+NS2,Pn + O,23a,"y2 H y' H y2 S 
+x z r R r' R' z' R' r' R r"
+NS2,Pn + O,23b,"y S y S y2 H
+x R' r' R r z r R r' R'
+y2 x B r R' r' B' r R r'"
+NS2,Pn + O,23c,"y H y H y2 S 
+x r' R' r R z R r R' r'"
+NS2,Pn + O,23d,"y2 S y' S y2 H 
+x z R r R' r' z' r' R' r R"
+NS2,Pn + O,23e,"S y H y2 S
+y' R r R B R' B' R' r'
+x z2 r R r R' r' R' z' r' R' r B"
+NS2,Pn + O,23f,"y' H y' S y2 H
+y x B' r' R r R' z/z3' R' r' R r R
+y x R B' r' B' r B r B R' B'
+y r R B R B' R' r' R'
+x2 r' R' z' R' r' R r z r R"
+NS2,Pn + O,23g,"H y S y2 H
+y2 x b r' R r R' z' R r2'/r R' r 
+y' z' r' R' r l' r' R r R
+y x r B' r' R r R' r z r' R' r"
+NS2,Pn + O,23h,"y' S y' H y2 S
+y r' R' r' R r z' r' R r
+y x r' R r' R' z R r' R' r b'"
+NS2,Pn + ZC,24a,"y' S y' H y S
+x z R r R' r' R r R' r z' r' R r"
+NS2,Pn + ZC,24b,"H y S y' H
+x r' R' r R r' R' r R' z R r' R'
+x R B R' B' r' R' r R r' R' r R 
+y x B r' R r' R' r B z' r' R' r
+y' x R' r' R' r' z' r' R' r R r' R' r B'
+x z2 R r R' r' R r R' z' R r' R' r R'"
+NS2,Pn + ZC,24c,"y' H y' S y H
+x r' R' r R' z R r' R' r R r' R'
+x r' B R' B' R B R' B' R' r' R' r'
+x z2 r/r2' R r z B r' B' z' r' R' r' z' r"
+NS2,Pn + ZC,24d,"S y H y' S
+y' x R r' R r R' z R r' R' r R r' R'
+y x R r R' r z' r' R r R' r' R r
+x B r' R r R' r' R r z r R r.R"
+NS2,Pn + ZC,25a,"y2 S y' S y S
+y' x r' R' r' z' r' R' r R r' R' r B
+y2 x r R r R' r' R r R' z' R r' R' r R 
+x z' r B r' R' r B r' R r' B'"
+NS2,Pn + ZC,25b,"y' S y S y' S
+y2 x r B R' B' R B R' B' R' r' R'"
+NS2,Pn + ZC,25c,"y H y H y' H
+y' x b' R r R' r' R r R' r z' r' R r'"
+NS2,Pn + ZC,25d,"H y' H y H
+y2 x B' r' R r R' r' R r z r R r
+x z r' R r R' z' b' r' R r R' z' R r' R' r'"
+NS2,Pn + 3S,26a,"S y' S S
+y' S S y S
+x z b R r R' r' R r R' r z' r' R
+x z2 r R' r' R r B R B' R r' R
+x z2 r R r R' r' R r z r R r R' b
+x z' r' R' r' z' r' R' r B R' B' R B"
+NS2,Pn + 3S,26b,"H H y S
+y2 S S y' S
+x r R r' R' r B R' B' R' r' R'
+x B r' R r R z R r R' r' R r R"
+NS2,Pn + 3S,26c,"H H y' H
+y2 S S y H
+x z' R' r' R' r R r' R' r' z' r' R' r B'
+x z' B' b' r' R' r B r' R r b
+x B' r' R' r R r' R' r z r' R r'"
+NS2,Pn + 3S,26d,"H H y H
+y' S S y' H
+x r' B R' B' R' r' R' r R r' R' r'
+x z r2' B' r R r R' B' r B
+x R' r' R r R' z' R r' R' r b B b'
+x z R' r' R r R' z' r' R r R B R
+x z2 R' r R' B R' B' R z R r' R' b'"
+NS2,Pn + HZ Pure,27,"y' S S y' S S 
+y2 S S y S S
+y2 B r' R r R' B' z' R r' R' r
+y2 x r' R' z' r B r' R r y' r' R' r
+x z' B' r' R r R' B' z2 R r' R' r b'
+y' x r' R F' r' R r y2 z' r' R r R'
+y x B r' R' r B r' R r f' R B' R'
+x z r B R' B' R z2 B r' R r R' B"
+NS2,Pn + HZ Pure,28,"r' R' r z S z' S R
+S y' S S y' S y2 S 
+x z' r' R' r z r' R r R' r z' r' R' r R
+x z R' r' R r R' z R r' R' r z' r' R r
+x z r' R r x R r' R z R r' R' r
+x R r' R' x' r' R r z' r' R r R'
+x z r R' r' R r R' z' R r' R r B
+y2 x r B R B' R r' R r R' r' R"
+NS2,Pn + HZ Pure,29a,"x r' R' r h z' h B
+y' S y' S y' H 
+y x r' R' r R r' R' r' z' r' R' r B
+y x r R r' R' z' r' R' r z r' R r' R'
+x z' B' r' R r R z R r R' r' R r
+x z2 R r R' r' R r R z R r R' b'
+x r' R' r R' B R' B' r' R' r R
+x z R r R' r z' r' R r z R r R' r'
+x z2 R' r' R r B R B' R r' R r"
+NS2,Pn + HZ Pure,29b,"y S y' H y S y' H y H 
+x R r' R r' R' z' r' R r B' R
+y' r' R r y' r l B r' l B'
+y z' r' R' r y z' r' R r b r' R' r"
+NS2,L4C,30a,"y2 x R r R' B' r' B' r B
+y2 x r B r' z' b' r' R' r b
+y2 x B' r' B r B R r' R'
+y' x R' r' R' r b z r B r' z' b' R
+y' x R' r' B' r B R r R' B'"
+NS2,L4C,30b,"x z' r' R' r b z r B r' z' b'
+x B' r B r' B' z' r' R' r b'
+y x B r' B' z' r' R' r b R
+y' x R r R' r' R r R' r2 R r R' r'
+x B r B' r' B' z' r' R r
+y2 x r R' B' r' B' r B R
+x z' r' B' r B R r R' B'"
+NS2,L4C,31,"S S S
+y2 x b' r' R' r b z r B r'
+y2 x b z r B r' B' z' r' R' r
+x z2 B R r R' B' r' B' r
+x z2 B' r' B' r B R r R'
+y' x R' B' r' B' r B R r
+y x r B R r R' B' r' B'"
+NS2,L4C,U-Perm,"y' x S y2 S
+y x b' r' R r R' z2 r' R r 
+y x' r' R' r z2 R r' R' r b"
+NS2,L4C,32," y x r' B r' B' z' r' R' r z B r'
+y x r/r2' B' r B R r R' B' r
+y x R2' B' r' B' r B R r R
+x r' B' r' B' r B R r R r
+y r l' B' l B l r l' r   
+z r2' R' r b z r B r' z' b' r"
+NS2,L4C,33,"S y2 H y2 S
+r2'/r R' r R' b' r2'/r B' r 
+r/r2' R' r R' x' B' R r' B
+r R' r R' y L' l L' l
+x r' R r R' B' r' B' r B r
+x R r' B' r B R r R' B' R'"
+NS2,L4C,34a,x b r' R r R' z2 r' R r R
+NS2,L4C,34b,"x B' r' R r R' z2 r' R r R' r 
+y x R' r' R' r z2 R r' R' r b'"
+NS2,L5C,35a,"y' S y2 S x z' S y2 S
+y' x r' R r R' r R y' r' R r B' r
+y' x b R r' b r R' b' r R' r' 
+y x r' R r R' b' R r' R r R' b' R"
+NS2,L5C,35b,"S y2 S z' y' S y2 S
+y2 x R r' R' r B r' R r' R' r B r'
+x r B' r' R r R' r B' r' R r R'
+y x B' r' R r R' r R y' r' R r B' r'
+x z R r' b z' R B' r' R B' R' r"
+NS2,L5C,36a,"S y2 S y S y2 S
+H y2 H y H y2 H 
+y' x r' R' r B r' R r' R' r B r' R
+y x R' r B r' R r' R' r B r' R r'
+y x r' R r R' r B' r' R r R' r B'"
+NS2,L5C,36b,"y' S y2 S y' S y2 S 
+S y2 S x' z S y2 S
+y' x B r' R r' R' r B r' R r' R' r
+x B' r' R' r B r' R r z' r' R r R'
+y' x B r' R r R' r R y' r' R r B'
+y2 x r' R r R' r z2 r' R r' R' r B r'"
+NS2,L5C,37a,"H y H y' S y S 
+S y S y' H y H 
+x B' r' R r R' r B' r' R r R' r
+y' x r' R' r B r' R r z' r' R r R' z' r' 
+y2 x R r' R r R' z' r2' R' r B r' R"
+NS2,L5C,37b,"y' S y' H y H y' S 
+y' H y' H y S y' S 
+x r B r' R r' R' r B r' R r' R'
+y2 x r' R r' R' r B r' R r' R' r B 
+x r' R r z' r B' R r' R' B' r"
+EG2,Ori,H,"z' B R B' b R' r' R' r b' R
+y' z' b' r' R' r b' R B r R' r"
+EG2,Ori,Z,"x' B R r R' r z R b z r B r'
+x' b' r' R' r R' z' r' B' z' R' b' R"
+EG2,Ori,U1,"y r' R r b R' z' r R r R'
+x z2 B R B' z' R r R' B' R' B' R"
+EG2,Ori,TS2,x R B' R r R r R' B' R
+EG2,Ori,TS1,x z R' r R' B' R' B' R r R'
+EG2,Ori,ZC2,"x b' R r R' B z' r' R r'
+x z' r2' R' r b' B R' z2 r' B"
+EG2,Ori,ZC1,"x B' R B' b r' R r B'
+x B r' R' r b' B R' z2 r2'"
+EG2,Ori,O1,"x z' b' R r2' R r b' R r R'
+x r' R r B' R r R r B'"
+EG2,Ori,O2,x z2 B r' R' r' R' B r' R' r
+EG2,Ori,U2,"x z r R' B' R B' r' z' r' R r R
+x z' r2' R r R B' R b' r' b"
+EG2,Ori,X1,"x z' B' R' B' R r R' B R B R' B' R
+x z' r' R' r B' r' R' r' R' B r'"
+EG2,Ori,X2,"x z r R r R' B' R r' R' r' R r R'
+x z r B' R r2' R r B r' R r"
+EG2,Ori,W1,"x r R' B r' R r' R' r R r'
+x r R' r' R r R' r B' R r'"
+EG2,Ori,W2,"x z' r' R' r b' r' R r B R B'
+x R' r' R' r b' B R' z2 r2' R r"
+EG2,Ori,S1,"x z' R' r B r' B' R r R' B' R
+x z' R' r' R r R b R B R B' R'"
+EG2,Ori,S2,"x z R' r' R r b' B R B' R b'
+x R' B' R r2' R r B' r' R r R"
+EG2,Pi U,Pi U + skip,"z r' R' r R' z' r2' R' r R
+x z2 R B r' R b' B r' R'"
+EG2,Pi U,Pi U + H,"y' R' r' R r2 z R r' R r
+x z2 B' r' R r R r' z r2' R r R r'"
+EG2,Pi U,Pi U + Z1,"x z' r B r' R r R' B z b' R
+x z r B r' B' r B r' R r R B R"
+EG2,Pi U,Pi U + Z2,"x z2 R' r' R r z r B R r' R' r'
+x r R r' R' r' z' b' r' R r R"
+EG2,Pi U,Pi U + U2r,"x z r' B' r B r' R' B' R B'
+x z' R r' R r z B r' B' r B"
+EG2,Pi U,Pi U + U2b,"x z r B' r' z' r' R' r R b
+x z r B' r' B r R r' R'"
+EG2,Pi U,Pi U + U1b,"x z2 B r' R r R' B r' z r' R r R
+x z' r' R r' R' B' r B r' B'"
+EG2,Pi U,Pi U + U1l,"x z B r R r' R' r' B' r
+x r' R' r R z B r' B' r"
+EG2,Pi U,Pi U + U1f,"x z' r' R' r R r z B r' B' r b'
+x R r' R r b' r' R r B R B'"
+EG2,Pi U,Pi U + U1r,"x z2 r' B r B' r' z' r' R r
+x z2 R r' R r z R' B' R r'"
+EG2,Pi U,Pi U + U2l,"x z' b' R r z R r R' B' b'
+x y' r R r R' B' r' R' b"
+EG2,Pi U,Pi U + U2f,"x z2 R r R' r' B' r B r'
+x z b' R' r' R r R b R'"
+EG2,Pi BR,Pi BR + X1,"x z' R r B' R r' B r' R r
+x z B R' B' R' r' R r b' B R' B'"
+EG2,Pi BR,Pi BR + O2,"x r B R' B' R r B' R r' R'
+x R' B' R B' r B' r' B r'"
+EG2,Pi BR,Pi BR + ZC2,x z R' r' R' r b r' R r
+EG2,Pi BR,Pi BR + W2,x R' r' R' r' b r' R
+EG2,Pi BR,Pi BR + O1,"x B R B' R b' z r B r' B
+x z B' r' R r R' B' r z r' R r"
+EG2,Pi BR,Pi BR + X2,"x z B R r R' r' R r R' r B' r
+x z' b' B R' r b' r' R' B' R"
+EG2,Pi BR,Pi BR + W1,x z2 r2' R r R B' R r'
+EG2,Pi BR,Pi BR + ZC1,x z r R r R' B' R r' R'
+EG2,Pi BR,Pi BR + S1,"x B' R r' R' r z' r' R' r b'
+x z2 b r' R r R' z R r R' B"
+EG2,Pi BR,Pi BR + S2,"x z' B' r' R r R r' R' r' R r R B'
+y R r z r R r R' B r' B'"
+EG2,Pi BR,Pi BR + TS1,"x R B' R r R r B'
+x z' r' R r' R' B z' r' R r"
+EG2,Pi BR,Pi BR + TS2,"x z R2 r R' B' R' B' r
+x z' R r' R r b' B R' B'"
+EG2,Pi FL,Pi FL + O1,"x z' B R' B' r R' B' R' B' R r R'
+z' B R' B' R' r R B R B' R'"
+EG2,Pi FL,Pi FL + X2,"x r' R' r B' r R' B r' R'
+x z R B' R B' r' b' B r' R'"
+EG2,Pi FL,Pi FL + W1,"x z r R' B R B' r' B' r B r'
+y2 z' R' r B b R' z' R r' R'"
+EG2,Pi FL,Pi FL + ZC1,"x z2 R r R' r' z' b r' R r b
+x z b' R r R' b' r' R' r b' R r'"
+EG2,Pi FL,Pi FL + X1,"x z2 R' B' R' r' R' r R r R' B r'
+x z B R' r z' b' R z R' r B R' r'"
+EG2,Pi FL,Pi FL + O2,"z2 r' R r R B' R' r' R' r R
+x z2 r' R r B' R r R r R' B' R"
+EG2,Pi FL,Pi FL + ZC2,"x z' b B' R r R' b' B r'
+x r' R' r R z B' R r' R' B'"
+EG2,Pi FL,Pi FL + W2,"x z' R r R' B' r B r' R' B' R
+x z B R' r' B' r B' R B"
+EG2,Pi FL,Pi FL + S1 perm,"x z2 r' R B R r' R r B r'
+x z2 R' r R r B' R r' R r' R r"
+EG2,Pi FL,Pi FL + S2 perm,"x z B r' R' r b' r' B R' r'
+x z b' R r z r' R r y R' r B"
+EG2,Pi FL,Pi FL + TS2,x z2 b' r' R r R' r' R' r b'
+EG2,Pi FL,Pi FL + TS1,x B R r' R' r R r R' B
+EG2,Pi BL,Pi BL + X1,"x r' R r' R' B R r' R' r'
+x z2 r R' r' R r R z B b' R r R'"
+EG2,Pi BL,Pi BL + O2,"x z b R r' R r b' R
+x z' r R r' B r' B' R' r"
+EG2,Pi BL,Pi BL + W1,"x z2 b' r' R' r b' z r R r R' r
+x b' r' R' r b' R B R' B'"
+EG2,Pi BL,Pi BL + ZC1,x z2 R r' R' B' z r' R r R b R'
+EG2,Pi BL,Pi BL + O1,"x z B R B' r b r' R
+x z R B' b B r' R r"
+EG2,Pi BL,Pi BL + X2,x z' r R r R' B' R r R' r
+EG2,Pi BL,Pi BL + ZC2,x r' R' r b' r' R r R
+EG2,Pi BL,Pi BL + W2,x z R' r b' r2' R r R
+EG2,Pi BL,Pi BL + S1,"x z2 r R r R' z' b' r' R r R
+x z2 B' r' R r R' B' R r R' B"
+EG2,Pi BL,Pi BL + S2,"x R' r B r' B' R r B'
+x z' B r' R' B r B' r' R"
+EG2,Pi BL,Pi BL + TS1,"x z' B r' R' r' R' B R'
+x z' r' R' r b' B R B' R"
+EG2,Pi BL,Pi BL + TS2,"x z' b r' R r R r' R' r b
+y x' r B R' B' R B R B' r"
+EG2,Pi FR,Pi FR + O1,"x z2 R' r' R r z B' r B r'
+x z B' r' R r' R' B r'"
+EG2,Pi FR,Pi FR + X2,"x z2 R r' R r b' r' R r R
+x R' r' R r R' z2 R r' R r b'"
+EG2,Pi FR,Pi FR + W1,"x z r R' B R' r' R' r'
+x z2 r' R' r b' r B R' B' r'"
+EG2,Pi FR,Pi FR + ZC1,x z2 R r R' B R r' R' r'
+EG2,Pi FR,Pi FR + X1,"x z' R' r' R' r b r' R' r R'
+x z' b r' R' r R' z2 R r' R' r R"
+EG2,Pi FR,Pi FR + O2,"x r' R' r z2 r' R' r b'
+x z' B' R r' R' z B R' B'"
+EG2,Pi FR,Pi FR + ZC2,"x z r R' B' r B r' R B'
+x' r' R' r B r' R r R' z' R r' R' r"
+EG2,Pi FR,Pi FR + W2,"y z B' R' b r' R r R B'
+x z' R' r' R b' R b r R'"
+EG2,Pi FR,Pi FR + S1,"x z' r B R' B' R r R' B' R r'
+x R' r' R' r b B R' B' R'"
+EG2,Pi FR,Pi FR + S2,"x r b' B R' z2 r' B r' R' r B
+x' R b' r' R r R' z' R2 r"
+EG2,Pi FR,Pi FR + TS2,"x z' b' R r2' R r b' r
+x z2 B R B' b r' R' r R'"
+EG2,Pi FR,Pi FR + TS1,"x z' B' R r' R' r' R r R' B'
+x z' b R r R' r' R r R r' R' b"
+EG2,Pn U,Pn U + skip,"x z r R' r' R r z R r R r' R' b
+x z2 b' R r R' r' R' z' r' R' r R r'"
+EG2,Pn U,Pn U + H,"x r' R' r b' B R' B'
+x z R r R' B z' r' R r"
+EG2,Pn U,Pn U + Z1,"x z2 b' r' R r B R B' b'
+x z' B R r' R' z' r' R' r b"
+EG2,Pn U,Pn U + Z2,"y' z' R' r' R' r b' R' z' R r' R
+x z B R B' R' r' R r b r' R r"
+EG2,Pn U,Pn U + U2r,"x z r' R' r R r R' r' B' r B r' R
+r' R r B' R B b' R r"
+EG2,Pn U,Pn U + U2b,"x R' B' r R' B' R' B' r'
+y2 x' B R' B' z' R' r B r' R"
+EG2,Pn U,Pn U + U1b,"x R r B' R r2' R r B
+x z B' b R r R' b' B r'"
+EG2,Pn U,Pn U + U1l,"x z2 B' r' R' r' R' B r' R'
+y' z' B R' r R B' R' r' R"
+EG2,Pn U,Pn U + U1f,x z R r R' B' R' B' R r
+EG2,Pn U,Pn U + U1r,x z2 b' r' R r R z' R r' R'
+EG2,Pn U,Pn U + U2l,x z' B R r' R' r' z r' R r
+EG2,Pn U,Pn U + U2f,x r' R' r z' r R r R' B'
+EG2,Pn BR,Pn BR + X1,"x z' r B r' B' R r R' B'
+x z2 r' R' r b' R' r' R' r R"
+EG2,Pn BR,Pn BR + O2,"x z r2' R r B' r' R r R r'
+x z' B' R r2' R r B' r' R r"
+EG2,Pn BR,Pn BR + ZC2,"x z R' r R' B R' r' R' r R r
+x z' r B r' B' r z2 R r' R'"
+EG2,Pn BR,Pn BR + W2,x R r R' r z R r' R r b'
+EG2,Pn BR,Pn BR + O1,"x z2 R' r' R' B r' R' r' B'
+x z B R' B' z' R r' R' r' R r R' B'"
+EG2,Pn BR,Pn BR + X2,"x R r R' B R r' R' r R r R'
+x z2 R' B' R B' r' z' r' R r R b"
+EG2,Pn BR,Pn BR + W1,"z x2 r B R B' r2' z' b' R r R'
+x z' B' r' R r R r' z B R B' R r"
+EG2,Pn BR,Pn BR + ZC1,"x z2 R' r b' B R' B' r'
+x z2 r B R B' z' r R' B"
+EG2,Pn BR,Pn BR + S1,"y' z' r B R' B' R r R' b' B r'
+x z' R r R' B R B R r' R B"
+EG2,Pn BR,Pn BR + S2,"x' r' B' r B r' R' r R r R'
+x z2 R' r' R r R b' R b R' b'"
+EG2,Pn BR,Pn BR + TS1,x r' R' r' R' B r' R' r'
+EG2,Pn BR,Pn BR + TS2,"x z' r' R' r b' B R' z2 r2' R r R'
+x z B R' B' r b' r' B R' B'"
+EG2,Pn FL,Pn FL + O1,"x z' r R' B' R' B' R r R
+x z' r R' r' R r R r' b r' R r"
+EG2,Pn FL,Pn FL + X2,"x z' r' R r R r' R' r b r' R r
+x z r' B R r' R r B r' R"
+EG2,Pn FL,Pn FL + W1,"x z' R' r z r' R' r R r R' b' R
+x r' R' r R' z2 r' R' r b' R"
+EG2,Pn FL,Pn FL + ZC1,x z2 b r' R' r R r R' b' R r'
+EG2,Pn FL,Pn FL + X1,"x z2 b' r' R r b' R' b R
+x z' r R r' R' r' B' R r R'"
+EG2,Pn FL,Pn FL + O2,"x z' r' B' r B' r B' r'
+x z' R' r b' r2' R r B R B'"
+EG2,Pn FL,Pn FL + ZC2,"x z R r R' B' r B r' B'
+x R r R' r' R' r b' r' R r R r'"
+EG2,Pn FL,Pn FL + W2,"x z2 r R' B' R B' r' R r' R'
+x B r' B' r B r' R r R B' R"
+EG2,Pn FL,Pn FL + S1,"x z2 R r' R' r R' r b' r2' R r R
+x z' r2' R r R B' R r' R r' R' r"
+EG2,Pn FL,Pn FL + S2,"x r' R r R B' R r' z r' R r R
+x z2 b r' R' r R' z R r' R' r B"
+EG2,Pn FL,Pn FL + TS2,"x z' B R B' b r' R r R r' R' r
+x r' R r B R' B' z B r' B' r"
+EG2,Pn FL,Pn FL + TS1,"x z2 r R r B' R r R r
+x z' r' R r R r R' B' R' B' r"
+EG2,Pn BL,Pn BL + X1,"x z' r' R' r z' r2' R r R B' R
+x z r' R' r b' r' R r R' r' R' r"
+EG2,Pn BL,Pn BL + O2,"x B r2' R r B' R r R
+x z' B R B' r R' B r' R' r R r"
+EG2,Pn BL,Pn BL + W1,"x z r' R' r R' z' r' R r' R' B
+x z2 R r R' r B r' R r R' B r'"
+EG2,Pn BL,Pn BL + ZC1,"x z' r' B' r B r' z r' R r
+x z' R r R' r' R r R B' R r' B"
+EG2,Pn BL,Pn BL + O1,"x z R r' R r z B' R r R' r
+x z r R' r' R' r B r' R' r'"
+EG2,Pn BL,Pn BL + X2,"x r' R b R' b' R r b'
+y' x' r' R r R' z2 r' b R B'"
+EG2,Pn BL,Pn BL + ZC2,"x z2 B' r' R' r b' B R'
+x z2 R B' b r' R r B"
+EG2,Pn BL,Pn BL + W2,"x z b' r' R r R' r R' r z' r2' R r
+x z R B' r' R r R r' z B R B' R"
+EG2,Pn BL,Pn BL + S1,"x r2' R r R B' R r R r R'
+x z b' R r R' B r R r R' r' b"
+EG2,Pn BL,Pn BL + S2,x z' B' r' R r R' z' R r' R r b'
+EG2,Pn BL,Pn BL + TS1,"x z' r' R r B' b B r' R r
+x z2 r b' B R' z2 B R' B' r' B'"
+EG2,Pn BL,Pn BL + TS2,"x z R r2' R r b' R r R
+x z B' R' B R B' R r R' B r'"
+EG2,Pn FR,Pn FR + O1,"x z' r B r' B r' B r
+x y' R r R' B x r' R r"
+EG2,Pn FR,Pn FR + X2,"x z2 R' r' R r R b r' R r
+x z' B R r' R' B r B' r'"
+EG2,Pn FR,Pn FR + W1,x z2 B' R r R' r z R r' R r
+EG2,Pn FR,Pn FR + ZC1,x z' R' B' R r B' r' B r
+EG2,Pn FR,Pn FR + X1,"x z2 R r' R' r' R r R' B' R r' R'
+x z2 R' B' R' r R' B R B R' B' R r'"
+EG2,Pn FR,Pn FR + O2,"x z B' R r R r R' B' R'
+x z' R' r' z r' R r R r b'"
+EG2,Pn FR,Pn FR + ZC2,"x z' B' R r R' r' R' r B r' R
+x z' R' r B' r' R r R r' R' B"
+EG2,Pn FR,Pn FR + W2,"x z R B' R r R' r' R' r B r'
+x z r R r R' B' R B R B' r' R"
+EG2,Pn FR,Pn FR + S1,x z' r' R r B R B' z r B r' B' r
+EG2,Pn FR,Pn FR + S2,x z' B' R r R' r z' r' R r R' b'
+EG2,Pn FR,Pn FR + TS2,"x z2 B' R' B' r R' B' R' B'
+x z R' r' R r R b r' R' r R'"
+EG2,Pn FR,Pn FR + TS1,"x z r' R' r b' z R r' R' r' R r R'
+x R r' R' r R r R' z' b r' R r"

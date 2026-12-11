@@ -1,6 +1,7 @@
 name: 5×5 LCE Trainer
 vis: config/5x5/Hoya/vis.yaml
 puzzle: config/5x5/puzzle.yaml
+destination: alggen/5X5/LCE
 metadata:
   trainerTitle: 5×5 LCE Trainer
   preRotations:
@@ -27,7 +28,7 @@ parser:
   document_format: allg-csv
   notation: cleanup
   source_link: null
-  source_path: data/5x5/LCE/hoyalce.csv
+  source_path: algdocs/5x5/lce.csv
   algsets:
   - LCE
   refrot: null

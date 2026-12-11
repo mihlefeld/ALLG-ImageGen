@@ -1,0 +1,673 @@
+Algset,Group,Name,Algs
+LL Trapezoids,T0,T0o+,"{U,R} r' U r' BR' r U' r' BR r2"
+LL Trapezoids,T0,T0o-,"(U) {U,R} r2' BR' r U r' BR r U' r"
+LL Trapezoids,T0,T0t,"(U') {U,R} R' BR' R U R' U' BR r U R U' r' U'
+(U') {U,F} r' U' R' F' U r' F r U' F U' R U r"
+LL Trapezoids,T0,T0t-,"(U) {U,R} F' r U r' F U' F' r U r' F"
+LL Trapezoids,T0,T0t+,"{U,R} r' F U' F' r U r' F U' F' r"
+LL Trapezoids,T1,T1o,"(U') {U,R} r' U' R U r R' U' R' U R
+(U') {U,R} r U R' U' r' R U R U' R'"
+LL Trapezoids,T1,T1o+,"{U,R} r' F' R U R' F' R' L R L' F U' F r"
+LL Trapezoids,T1,T1o-,"{U,R} r' F' U F' L R' L' R F R U' R' F r
+{U,R} F' R U R' U' F U F' R' L R L' F"
+LL Trapezoids,T1,T1r,"{U,R} r BR' r' R U' R' r BR r' U' F' R U' R' F
+(U) {U,R} r' U' R F R' U' R U F' R' U' R' U R U r
+(U) {U,R} F' L' U' L U F U' F R U R' U' F'"
+LL Trapezoids,T1,T1r+,"(U) {U,R} F R F' U R' U' r' L R L' r F R' F'
+(U) {U,R} R BR' U R' F' U' R U' R' F U' R BR U R'"
+LL Trapezoids,T1,T1r-,"(U) {U,R} r U R' U' r' L R L'"
+LL Trapezoids,T1,T1l,"{U,R} BR R' U' R BR' U' r' F r R' U' R r' F' r
+{U,R} r U R' BR' R U R' U' BR R U R U' R' U' r'
+(U) {U,R} F R U R' U' F' U F' L' U' L U F
+(U') {U,R} R' U' F' U F' R F' U R U BR U' BR R' BR"
+LL Trapezoids,T1,T1l+,"(U) {U,R} BR' R' L R BR R' L' R"
+LL Trapezoids,T1,T1l-,"(U) {U,R} r BR' U R' U' R BR r' F' R' L R L' F
+{U,R} R' F U' R BR U R' U R BR' U R' F' U' R"
+LL Trapezoids,T1,T1b,"(U) {U,R} r U BR U R' L R' L' R U' R BR' U' r'
+(U) {U,R} BR r' F R F' r BR R2' L R BR R' L' R
+(U) {U,R} L R' L' r2 U' r R2' U R U' r' U r R'
+{U,R} r' U' F' R U R' L R' L' R U' F U r"
+LL Trapezoids,T1,T1b+,"(U') {U,F} r R F R' U R F' R' U' r'
+(U') {U,R} r U R' U R U r U' L' U L r"
+LL Trapezoids,T1,T1b-,"(U) {U,R} r' R' U' r L' r' U r L R"
+LL Trapezoids,T2,T2o,"{U,R} F R U' BR' R BR R' U F R' F"
+LL Trapezoids,T2,T2o+,"{U,R} F' U R U' r' L R' L' r F"
+LL Trapezoids,T2,T2o-,"(U') {U,R} F U' r' L R L' r U R' F'"
+LL Trapezoids,T2,T2r,"(U) {U,R} R' F' R B' R B R' U R' U' F R"
+LL Trapezoids,T2,T2r+,"(U') {U,R} BR' R' F' R F R BR R' F' R' F R
+(U') {U,R} R BR U' BR R' U R U' BR R' U F' U F"
+LL Trapezoids,T2,T2r-,"(U') {U,R} r' L' U' L U R r' U' R U' R' U' r2 R'"
+LL Trapezoids,T2,T2l,"{U,R} R BR R' L R' L' R U' R U BR' R'"
+LL Trapezoids,T2,T2l+,"(U) {U,F} R U BR U' BR' R2' F r U r' F R
+(U') {U,R} L' r' L r U' L U' R U R' F U' F'
+(U') {U,R} r R2' U' L' U L r R' U R U R' U r"
+LL Trapezoids,T2,T2l-,"{U,F} F r R L' r' U r L r' U' R' F'
+(U') {U,R} F R BR R' BR' R' F' R BR R BR' R'"
+LL Trapezoids,T2,T2b,"(U) {U,R} r' R U' r U R' U' r2 R' U r2' L R L'"
+LL Trapezoids,T2,T2b+,"{U,F} R U BR' U' BR R' r U BR U' r'
+{U,R} F U R' U' R F' R' L' U L R"
+LL Trapezoids,T2,T2b-,"{U,R} F' r BR' R' L R BR R' L' r' R F"
+LL Trapezoids,T3,T3o,"(U') {U,R} R' U' R U r' R U' R' U r"
+LL Trapezoids,T3,T3o+,"(U) {U,R} F' L R' L' R F U' F' U R U' R' F"
+LL Trapezoids,T3,T3o-,"{U,R} F' r' L R L' r U R' U' F
+{U,R} F' r L R' L' r U R U' r2' F"
+LL Trapezoids,T3,T3r,"(U') {U,R} BR' U' R' U R BR U BR U' R' U' R U' BR'"
+LL Trapezoids,T3,T3r+,"(U') {U,R} R BR R' BR' R' F R BR R BR' R' F'"
+LL Trapezoids,T3,T3r-,"{U,R} r BR' L R' L' r U R U' r' BR r'"
+LL Trapezoids,T3,T3l,"{U,R} F' U' R U' R' U F U' R BR U BR' R'
+(U) {U,R} F' U' R U' R' U' F U F R U R' U' F'"
+LL Trapezoids,T3,T3l+,"(U') {U,F} R' F r R' F r U' r' R U' R U' r' F
+(U) {U,R} BR' R' BR r U r' BR' R BR r R' U' r' R"
+LL Trapezoids,T3,T3l-,"(U) {U,R} F R F' r' L R' L' r U R U' F R' F'"
+LL Trapezoids,T3,T3b,"{U,R} R' U' F L R' L' R U' R U R' F' U R"
+LL Trapezoids,T3,T3b+,"(U) {U,R} L R' L' r U R U' r'"
+LL Trapezoids,T3,T3b-,"(U) {U,R} r L R2' L' r U r2 R' BR' r U' r' BR r'"
+LL Trapezoids,T4,T4o,"(U') {U,R} R U R' U' r R' U R U' r'"
+LL Trapezoids,T4,T4o+,"(U') {U,R} F R U' r' L R' L' r U F'"
+LL Trapezoids,T4,T4o-,"(U) {U,R} R' U' L R' L' R F R U' R' U F' U R"
+LL Trapezoids,T4,T4r,"(U) {U,R} r' R BR U' R' U R' L R L' R BR' r R'"
+LL Trapezoids,T4,T4r+,"(U) {U,R} BR U R' U F' R U' BR U R' F U' F R"
+LL Trapezoids,T4,T4r-,"(U) {U,R} r U' r R' U' R' U r' R U r' L R L'"
+LL Trapezoids,T4,T4l,"(U') {U,R} F U R U' R' F' U' F' U R U R' U F"
+LL Trapezoids,T4,T4l+,"{U,R} L R BR' R' L' U' R U BR U' R'"
+LL Trapezoids,T4,T4l-,"(U') {U,R} R' F' R F R BR' R' F' R' F R BR"
+LL Trapezoids,T4,T4b,"(U) {U,R} R U BR' U R' U L' U' L U' R BR U' R'
+(U) {U,R} r' U r' U R2 U' r2' R U' r R' L R L'
+(U) {U,R} r' F' U L R L' R' U' F r R' L R L'"
+LL Trapezoids,T4,T4b+,"(U) {U,F} R' U' R BR U' BR r' U' r B U B' BR'
+(U') {U,R} r' L' r L U' L R' L' R F U F' L'"
+LL Trapezoids,T4,T4b-,"(U) {U,R} R' L R BR' R' L' R BR"
+LL Trapezoids,T5,T5o,"(U) {U,R} R' F' R' F R2 U R' F' U R U' R' F R' F' R F R
+{U,R} r' F U' r U' r2' L' r L' F U' F L' r
+{U,R} r' U' r U' r2' L' r L' F U' F L' F r
+(U) {U,L} R2' L R L' U F R U' R' U' R U' R' F' U R U'"
+LL Trapezoids,T5,T5o+,"(U) {U,R} r U R' U' r2 R' U' r' U' R U r R2'"
+LL Trapezoids,T5,T5o-,"{U,R} r' U' R U r R2' U r U R' U' r2 R'"
+LL Trapezoids,T5,T5r,"{U,R} R BR' L U' R U' R' U L' U BR R'
+{U,R} R BR' U' R' U L' U' L U' R U' BR R'
+{U, R} L F' R' U L' U L U' R U' F L'"
+LL Trapezoids,T5,T5r+,"(U') {U,R} R' F' U F' R U BR' U R' F' U F' R U BR'"
+LL Trapezoids,T5,T5r-,"(U') {U,R} R' L' U' L F L R' L' R F' U R
+(U) {U,R} R' U' F R U' R' U F' L R' L' R U R
+(U) {U,R} L R' L' R U' F' R U' R' U F R U R'"
+LL Trapezoids,T5,T5l,"(U) {U,R} R' F L U' R U' R' U L' U F' R
+(U) {U,R} R' F U' L U' R U R' U L' F' R"
+LL Trapezoids,T5,T5l+,"{U,R} L R U R' F' R' L R L' F U' L'
+(U') {U,R} BR' U' BR' U R' F' R BR U' R' U' F' U R"
+LL Trapezoids,T5,T5l-,"(U) {U,R} BR U' R' F U' F R U' BR U' R' F U' F R
+(U') {U,R} R BR U' BR R' U' F U' R BR U' BR R' U' F"
+LL Trapezoids,T5,T5b,"(U') {U,R} R' F' R BR' R BR R' U F U' BR U' BR'"
+LL Trapezoids,T5,T5b+,"(U') {U,R} R' U' F R' L R L' F' L' U L R"
+LL Trapezoids,T5,T5b-,"{U,R} L U F' L R' L' R F R U' R' L'
+{U,R} L R' L' r U' F R U' R' U F' R U r'"
+LL Headlights,H1,H1o,"{U,R} r U r' U' r' L r2 B U' B' r' U' r U r' L'
+{U,R} F' R U R' U' F BR' F' U' R U R' F BR"
+LL Headlights,H1,H1o+,"{U,R} R U R' U F' R U' BR U R' F' R U' BR U' R'"
+LL Headlights,H1,H1o-,"{U,R} R U R' U R U R'"
+LL Headlights,H1,H1t,"(U') {U,R} R' U' F' R U' R' U F L' U L R"
+LL Headlights,H1,H1t-,"{U,R} L R BR U R' U' R BR' R' L'"
+LL Headlights,H1,H1t+,"(U') {U,R} R' U' F' L R' L' R F U R"
+LL Headlights,H2,H2o,"(U) {U,R} L r U' r' U r B U B' r2' L' r U r U' r'
+{U,R} F BR' F' R U' R' U F BR F' U R U' R' U"
+LL Headlights,H2,H2o+,"{U,R} R U' R' U' R U' R'
+{U,R} R' U' R U' R' U' R
+{U,R} L U' L' U' L U' L'"
+LL Headlights,H2,H2o-,"{U,R} R' U' F' R U' BR U R' F' R U' BR R' U' R"
+LL Headlights,H2,H2t,"{U,R} R' L' U' L F' U' R U R' F U R"
+LL Headlights,H2,H2t-,"(U') {U,R} R' U' F' R' L R L' F U R"
+LL Headlights,H2,H2t+,"(U) {U,R} L R BR R' U R U' BR' R' L'"
+LL Headlights,H3,H3o,"(U') {U,F} r U R' F' U F U' R BR U' BR' r'
+{U,R} L R BR' U R' U' R BR U' R' U R U R' L'"
+LL Headlights,H3,H3o+,"(U) {U,R} R U' R' U r R' U R U' r'"
+LL Headlights,H3,H3o-,"(U') {U,R} L U R U' BR' R' U R U' BR R' L'"
+LL Headlights,H3,H3r,"(U') {U,R} r R U R U' r' U r' R L R' L' r R
+(U') {U,R} r U R' U' r2 R' U r' R' L R L' r R'"
+LL Headlights,H3,H3r+,"(U) {U,R} BR U' R' U' R U' BR R' U' R U BR"
+LL Headlights,H3,H3r-,"{U,R} R' L' r' U' L U L' U' r L r' U r R
+(U) {U,R} r U BR U' BR' U' r' L F U r U' r' L U' F'"
+LL Headlights,H3,H3l,"(U) {U,R} r U' R' U' R' D R' U R D' R' U r'
+{U,R} r U' R' U' R U' r' U r' U' L' U L r
+{U,R} R U' BR' R' U F' U' R U' R' F R U' BR R'"
+LL Headlights,H3,H3l+,"(U') {U,R} R U BR R' U R U' BR' R' BR' R U' R' U BR"
+LL Headlights,H3,H3l-,"(U') {U,R} L R BR' R' L' U' R U' R' U' R BR U' R'"
+LL Headlights,H3,H3b,"(U) {U,R} BR U' R U' R' U' BR' R U' R'
+(U') {U,R} F U R' U' R F' U' R' U' R"
+LL Headlights,H3,H3b+,"(U) {U,R} R U R' L' U' L R BR' R' U R U' BR U' R'"
+LL Headlights,H3,H3b-,"(U') {U,R} R BR U' BR' U R' F' U F' U R U' R' F'"
+LL Headlights,H4,H4o,"(U) {U,F} r U R BR' F BR R' U' R F' R' r'
+{U,R} R' U' L' U r U' L F U F' L' U r' R
+(U') {U,R} F R U' R' U F' U' F R U' R' U F U R U' R' F"
+LL Headlights,H4,H4o+,"{U,R} R U' R' F U' R BR U' BR' U R' F' R U' R'"
+LL Headlights,H4,H4o-,"(U') {U,R} R' F L' U' L R U R' F U' R U R' F R"
+LL Headlights,H4,H4r,"(U) {U,R} r U R' U R U' BR U R' U' R BR' U' r'
+(U) {U,R} F U R U' R' F' R BR R' U' R U BR' R'"
+LL Headlights,H4,H4r+,"(U') {U,R} BR' R U' R' U R' L R BR U R U' R' L'"
+LL Headlights,H4,H4r-,"(U) {U,R} R U R' F' U L' U' L F' U R U' R' F'
+(U') {U,F} r U R' U F' L' U' L F U' R r'"
+LL Headlights,H4,H4l,"{U,R} F U L R' L' r2 U' R' U r U' R' F'"
+LL Headlights,H4,H4l+,"(U') {U,R} F U R U' R' F U' R U' R' U' F"
+LL Headlights,H4,H4l-,"{U,R} F' U' R U R' L R' L' R F' U R U' R' F'"
+LL Headlights,H4,H4b,"(U') {U,F} F' r U' r' R' U' r' F r R F'
+(U') {U,R} L R U R2' D' R U' R' D R L'"
+LL Headlights,H4,H4b+,"(U) {U,R} F' U R' U R U F R' F R U' R' U F' U R"
+LL Headlights,H4,H4b-,"(U') {U,R} BR U' R U' R' U' BR' U' R' L R L'
+(U) {U,R} r U' R' L R' L' R U r' L R L'"
+LL Headlights,H5,H5o,"(U) {U,R} R' L' r L U' L' U r' U' L U R
+(U) {U,R} R' L' r R' L U' L' U r' R U' L U R"
+LL Headlights,H5,H5o+,"(U') {U,F} r' F' U' F R U F' U' F R' U r
+(U) {U,R} L U F' U' R U R' F U' R U R' U' L'
+{U,R} R' F' R U' R' U F' R U' R' L' U L F' R"
+LL Headlights,H5,H5o-,"{U,R} R' U R U' r' R U' R' U r"
+LL Headlights,H5,H5r,"(U) {U,R} F R U r' U' R U r2' L R L' U' F'
+{U,R} r' U R U R2' D' R U' R' D R U' r"
+LL Headlights,H5,H5r+,"(U) {U,R} R L R' BR R' L' U' R U BR' R' U' R"
+LL Headlights,H5,H5r-,"(U') {U,R} R BR' U R' F' R BR U R' F' R U' BR' U' R'"
+LL Headlights,H5,H5l,"(U) {U,R} L R BR' R' U R U' BR U R' U' L'"
+LL Headlights,H5,H5l+,"{U,F} r' U B' U' r B U' BR r' B' r BR' U B
+(U') {U,R} r' L F' U F L U L U' F' U' F r
+(U) {U,R} BR' R' F' R F R BR R' F' U' BR' R BR R' U F"
+LL Headlights,H5,H5l-,"{U,R} F' U R U R' U F' R U R' U' F'"
+LL Headlights,H5,H5b,"(U) {U,R} r' R' L R L' r U' R' U R
+(U) {U,R} r' R L R' L' r U' R U R'
+(U') {U,R} BR' U' R U R' BR U R U R'
+(U') {U,R} R' U R2 D R' U R D' R2' U R"
+LL Headlights,H5,H5b+,"(U') {U,R} R' U' F' R U' R' F R U' BR U BR' R' U' R"
+LL Headlights,H5,H5b-,"(U) {U,R} R' L' U' L F R U' R' U F' U R"
+LL Headlights,H6,H6o,"(U') {U,R} R' L' r' L U' L' r L r' U r R
+(U) {U,R} r' R L U L' r' L U' L' U r U' r R'"
+LL Headlights,H6,H6o+,"{U,F} r U R U F' U' F' R' U' R F' r' R'
+(U') {U,R} R BR' U' R' L' U L R BR' U R' U' R BR' R'
+(U) {U,R} R' U R BR' U R' F R BR' R' U F' U' F' U R"
+LL Headlights,H6,H6o-,"(U) {U,R} R' F L R U R' U' L' F U R U' R' F R
+(U') {U,R} R BR' U R' F' U F U' R BR R' U R U R'
+(U') {U,R} R' F U' R BR U' BR' U R' F' U' R U R' U R"
+LL Headlights,H6,H6r,"(U) {U,R} L R BR' r' U' R U r R2' L R BR R' L
+{U,R} r' U R U r2' L R L' U' R U r' U r
+{U,R} r' U R U r R2' U L' U' L R r' U r"
+LL Headlights,H6,H6r+,"(U) {U,R} F' L R' L' R F R U R' F U' R U R' F'
+{U,R} R U' R' F' U F U' R BR R' U' R BR' U' R'"
+LL Headlights,H6,H6r-,"{U,R} r' U' R U' BR' R' U R U' BR R' U' r
+(U') {U,R} BR' U' R' U R BR' U R' U R U BR'"
+LL Headlights,H6,H6l,"{U,R} BR' U' R' U R BR R' F' R U R' U' F R"
+LL Headlights,H6,H6l+,"{U,F} r' U' R U' BR B U B' BR' U R' r
+{U,R} r' U' F' U' R U R' F R' L R L' U r"
+LL Headlights,H6,H6l-,"(U) {U,R} R BR r2' L R L' r' L R L' R BR' R'
+(U) {U,R} F' R F U R' U' L' U L R F' R' F"
+LL Headlights,H6,H6b,"(U) {U,R} L R' L r R B R B' r' R' L
+(U') {U,R} R' U' R BR R' L R BR' R2' L' R U R"
+LL Headlights,H6,H6b+,"(U) {U,R} L U' R r' U' R U r R' U R' L'"
+LL Headlights,H6,H6b-,"(U') {U,R} L F U' F U' R U R' F U L' r' L r"
+LL Headlights,H7,H7o,"(U') {U,F} r' F' U' F R U' BR U BR' R' U r
+{U,R} R' U' L' U r U' L U L' r' L R"
+LL Headlights,H7,H7o+,"(U') {U,R} R' U R U' R' U' r2 R' U' R' U r
+{U,R} R U' R' U R U r' U' R U r R2"
+LL Headlights,H7,H7o-,"(U) {U,F} r' U' R F' U F U' R' F' U F r
+{U,R} L U R U' R' U F' R U' R' U F U' L'
+(U') {U,R} L R' L' R U' R U' BR' R' U R U' BR U' R'"
+LL Headlights,H7,H7r,"(U) {U,R} R' U' F R' L' r U' R U r' L F' U R
+(U) {U,R} R U BR U R' U' R BR R' U R U' BR U' R'"
+LL Headlights,H7,H7r+,"(U') {U,R} r' U R BR' U R' U' R BR U R' U r
+{U,R} R BR' U R' F' R U R' F U' R BR U' R'"
+LL Headlights,H7,H7r-,"(U') {U,R} r' U' L R' L' R F' R U' R' U F U r"
+LL Headlights,H7,H7l,"{U,R} BR' U' BR U R' U' R BR R' U R U' BR U BR
+(U) {U,R} BR' U' R U R' BR R BR' R' U R U' BR U' R'"
+LL Headlights,H7,H7l+,"(U) {U,R} L R U R' F' U' R U R' F U' L'
+{U,R} r R' U' r2' L R L' r2 R' U r' U' R
+{U,R} R BR R' L R' L' r L R' L' r2 BR' R'"
+LL Headlights,H7,H7l-,"{U,R} BR' r R' U' R' U r2 R' U' R' U R BR"
+LL Headlights,H7,H7b,"{U,R} L U R U' BR' U R' U' R BR R' L'"
+LL Headlights,H7,H7b+,"{U,R} R' U' F U' R U R' F' L' U L R"
+LL Headlights,H7,H7b-,"(U') {U,R} BR' U R' L' R U' BR R2' L R U R
+(U) {U,R} r' R' L R L' r R' U' R U' R' U R
+(U) {U,R} r' R L R' L' r R U R' U R U' R'
+(U) {U,R} r' R L R' L' r R U' R' U' R U R'
+(U') {U,R} BR' U' R U R' BR R U R' U' R U' R'"
+LL Headlights,H8,H8o,"(U) {U,R} r' R' U' r L' r' L U L' r L R
+{U,F} R' r' BR' R U' R' F BR F' R U r
+(U') {U,R} R' F U' R U' R' U' F' U F' L R' L' R F R"
+LL Headlights,H8,H8o+,"(U') {U,R} r' U' R U r R' U R' U' R"
+LL Headlights,H8,H8o-,"(U') {U,R} R' U' F' R U' R' U F' R U' R' U F' U R"
+LL Headlights,H8,H8r,"{U,R} R U' R' U r' L R L' R' r
+{U,R} R U' R' U' BR' R U' R' U BR
+{U,R} R' U' R U r' L R' L' r R"
+LL Headlights,H8,H8r+,"(U) {U,R} R U BR U R' F R U' BR' R' F R U' BR R'"
+LL Headlights,H8,H8r-,"{U,R} r U' r2' R L R' L' R2 r' U r' L R L'"
+LL Headlights,H8,H8l,"(U') {U,R} r' U R' D' R U R' D R2 U' R' U' r"
+LL Headlights,H8,H8l+,"(U) {U,R} R' F U' R BR U' BR' R' U F' U R"
+LL Headlights,H8,H8l-,"(U') {U,R} B' R B r' R' L R' L' r R
+{U,R} L R U' r' R U' R' U r R' U L'
+{R,BR} F' r BR r' R2 BR r' F' R r2'"
+LL Headlights,H8,H8b,"{U,R} r U' r2' L R L' r' L R L' U' R U' r'
+(U) {U,R} R BR' U' BR U' R U' R' U' BR' R U' R' U' BR R'"
+LL Headlights,H8,H8b+,"(U') {U,R} R' F' R U' BR' R U' R' U' R U' BR R' U F
+(U') {U,R} R' F' R U' BR' U' R' U' R U' BR R' U F U R"
+LL Headlights,H8,H8b-,"(U) {U,R} F R U' R' U F' R U' R' F' R' L R L' F"
+LL Headlights,H9,H9o,"(U) {U,R} R' U' F U' R U R' F' U L' U' L U R
+(U') {U,R} L R U' R' U' R U BR' R' U R U' BR R' L'"
+LL Headlights,H9,H9o+,"{U,R} L R BR' U R' U' R BR U R' U' L'"
+LL Headlights,H9,H9o-,"(U) {U,R} R U R' U' R U' r R2' U R U' r'
+(U') {U,R} R U' R' U R U r R2' U R U' r'
+(U) {U,R} R' U R U' R' U' r U R' U' r2 R'
+(U') {U,R} R' U' R U R' U r U R' U' r2 R'"
+LL Headlights,H9,H9r,"(U') {U,R} r' L' U' L U r U' r U R' U R U r'"
+LL Headlights,H9,H9r+,"(U) {U,R} F U R D' L' U L U D R' F'"
+LL Headlights,H9,H9r-,"(U) {U,R} R U' R' U' R BR' U R' F' U' F R U' BR R'
+(U) {U,R} F' R BR' R' U' R U BR R' U R U R' U F
+{U,R} R' U' F L R' L' R F' L R' L' R U R"
+LL Headlights,H9,H9l,"(U) {U,R} r U R' U r R2' L R L' R2 r' U r'
+{U,R} L R BR' R' L' U' R U BR R' U R U R'
+(U') {U,R} R BR' U R2' D' R U R' D R2 U BR R'"
+LL Headlights,H9,H9l+,"{U,R} F R U R' U' F L' U L U' F R U' R'"
+LL Headlights,H9,H9l-,"(U') {U,R} r U' R' F U' R U R' F' U' R U' r'"
+LL Headlights,H9,H9b,"(U') {U,R} r U BR R' U R U' BR' U R' U' R U' r'
+(U') {U,R} L R U R' F' U' R U R' F U' R U R' U' L'"
+LL Headlights,H9,H9b+,"(U') {U,R} R' U R U BR R' L R BR' R' L' U R
+(U') {U,R} R' U R U R' U L R BR' R' L' R BR
+(U) {U,R} R U R' U' L r' R U R U' r2' L' R
+{U,R} R U R' U L R BR R' L' R BR' U R'
+{U,R} R U' F R' U R U' F' R' U' R U R'"
+LL Headlights,H9,H9b-,"{U,R} F' U' R BR' U R' U R U R' BR U R' F R
+(U') {U,R} BR' R' U R U' BR U' R' U' F' U' R U R' F R"
+LL Headlights,H10,H10o,"(U') {U,F} R r F R' U R BR' F' BR R' U' r'
+{R,D} r R B r' D r D' B' D r' D' R'
+(U) {U,R} R U BR U R' U' R BR U' R' U L R BR R' L'"
+LL Headlights,H10,H10o+,"(U') {U,R} R U BR R' U R U' BR R' U R U' BR U' R'"
+LL Headlights,H10,H10o-,"(U') {U,R} r U R' U' r' R U' R U R'"
+LL Headlights,H10,H10r,"(U') {U,R} r U' R2' D R2 U' R2' D' R U R U r'"
+LL Headlights,H10,H10r+,"(U') {U,R} L R' L' r R B' R B r' R'"
+LL Headlights,H10,H10r-,"{U,R} R BR' U R' F' U F R U' BR U' R'"
+LL Headlights,H10,H10l,"(U) {U,R} R' U R U F R' U R U' F'
+{U,R} R U R2' D' R U R' D R2 U R'"
+LL Headlights,H10,H10l+,"{U,F} r R' U F' L' U L F U' R U' r'
+(U) {U,R} r' R' U' r L' r' U L U' L' U r L R
+(U) {U,R} BR U R' F R F' U' BR' R' F R BR R BR' R' F'"
+LL Headlights,H10,H10l-,"(U) {U,R} R' F' R BR R' F R U' BR U' R' F' R U BR'
+(U) {U,R} R' F U' R BR U' BR' R' U F' R U' R' U' R"
+LL Headlights,H10,H10b,"(U) {U,R} F U R' L R L' F' U L' r' L' r L
+(U) {U,R} r' U' L R' L' r L' U L U' R r' U r"
+LL Headlights,H10,H10b+,"(U) {U,R} F' L R' L' R F L' U L F R U R' U' F'"
+LL Headlights,H10,H10b-,"(U') {U,R} R BR R' U F R' U R U R' U F' R U' BR'"
+LL Diamonds,D1,D1o,"(U) {U,R} R' F U R' U R U F' R' U R2
+(U) {U,R} r U r' R U R' U' r R' U R U r'
+(U') {U,R} L' R U R' U' r' R U R U' r R2' L"
+LL Diamonds,D1,D1o+,"(U) {U,R} BR U BR R BR R' U' BR' R BR R' U F' U F
+(U') {U,R} BR R' BR' U' BR R BR' D' R' D R U' R' D' R D"
+LL Diamonds,D1,D1o-,"(U) {U,R} R BR R' L R BR R' L' R BR R'
+(U) {U,R} L R' D' R U R' D R U' L'"
+LL Diamonds,D1,D1t,"(U') {U,R} r' R2 U' R' U r R2' L R L'"
+LL Diamonds,D1,D1t-,"(U) {U,R} r U R' U' r' R L' U' L U' R U' R'"
+LL Diamonds,D1,D1t+,"(U) {U,R} BR' R' F' U' R U R' F U' R U BR"
+LL Diamonds,D2,D2o,"{U,R} R U' R F U' R' U' R U' F' R
+(U') {U,R} r U' R' U' r' R U R U' r R' U' r'"
+LL Diamonds,D2,D2o+,"(U') {U,R} L U R' D' R U' R' D R L'
+(U) {U,R} R BR' R' L R BR' R' L' R BR' R'"
+LL Diamonds,D2,D2o-,"{U,R} F r BR r' U' F' L F L' r' L r2 BR' r' F'
+(U) {U,R} D' R' D R U R' D' R D {U,R} R F' R' U R F R'"
+LL Diamonds,D2,D2t,"(U') {U,R} F' R U BR R' U' R U BR' U' R' F R U' R'"
+LL Diamonds,D2,D2t-,"(U) {U,R} F' U F R U' BR U' R' U' R U BR' R'
+(U) {U,R} r' R' L R L' r R' U' r' R2 U' R' U r
+(U') {U,R} r' R BR' R' L R' L' R L R BR R' L' r"
+LL Diamonds,D2,D2t+,"(U') {U,R} R' U' R U r U' r2' L R' L' R r' U r'
+(U') {U,R} F' U R BR R' U' F U' R BR R' F' R BR' R'"
+LL Diamonds,D3,D3o,"(U) {U,R} r' U' r R' U' R U r' R U' R' U' r
+(U) {U,R} R BR' R' U' R' U' R U' R BR R2' U' R"
+LL Diamonds,D3,D3o+,"(U') {U,R} R U' R F' R' U R' U' R' F R
+{U,R} R' F' R B' R' F' R B R' F' R
+(U) {U,R} R' U' R U L' r' R U R' U' r L"
+LL Diamonds,D3,D3o-,"{U,R} r' L' r2 U' r' L U r U' r' L U' F U' F'"
+LL Diamonds,D3,D3t,"(U) {U,R} r U R' U' r2 R' U R2' L R L'"
+LL Diamonds,D3,D3t-,"(U) {U,R} F R BR U R' U' R BR' U R' U' F'"
+LL Diamonds,D3,D3t+,"(U') {U,R} L R' L r2 R' U R U' R2' r L"
+LL Diamonds,D4,D4o,"{U,R} R' U R' BR' U R U R' U BR R2
+(U') {U,R} r' U R U r R' U' R' U r' R U r"
+LL Diamonds,D4,D4o+,"(U) {U,R} F U F' U L' r U r' U' L' r U r2' L r"
+LL Diamonds,D4,D4o-,"{U,R} R' F' R U R U' R F R' U R'"
+LL Diamonds,D4,D4t,"{U,R} R' U' F' U L' U' F U L' r U r' L R
+{U,R} R' U R U' r U' r2' L R' L' r' R U r'"
+LL Diamonds,D4,D4t-,"(U) {U,R} R' F U F' L R' L' R F U' F' U R"
+LL Diamonds,D4,D4t+,"(U) {U,R} R' F' R U R' F' U' R U R' F U' F R"
+LL Diamonds,D5,D5o,"(U) {U,R} R' F' R U' BR' R BR R' U F"
+LL Diamonds,D5,D5o+,"(U) {U,R} r U r' U r U' r' U' F r BR U' BR' r' F'
+(U') {U,R} F r BR U BR' r' U' F' r U r' U' F U' F'
+(U') {U,R} R U BR' U BR R' L R BR' R' L' R U' BR U' R'"
+LL Diamonds,D5,D5o-,"{U,R} r U R' U' r2 R' U' r R2' U R U' r'
+{U,R} r R2' U R U' r' U' r U R' U' r2 R'
+{U,R} R' U' F L R' L' R F' R U' R' U' R"
+LL Diamonds,D5,D5r,"{U,R} L R BR' U' R' U' R U R' L' R U BR U' R'
+{U,R} L R BR' R L' R' U' R' U' R U' BR U' R'"
+LL Diamonds,D5,D5r+,"(U) {U,R} R BR U' R' U R U BR' U R' F' U' F
+(U) {U,R} R BR U' BR R' U R U' BR' R' U R BR' R'
+(U) {U,R} R' F R BR U' BR' R' U F' U F U' F' R
+(U) {U,R} R' F' R U' R' U' R U' R' F' R U R' U' F' R"
+LL Diamonds,D5,D5r-,"{U,R} R F' R U L' r' L' r L U' R' F R'
+{U,R} BR U BR R' U R U' BR' U' BR U' R' U R BR
+(U) {U,R} R BR R' F R BR' R' U F' U R BR' R' U' F
+(U') {U,R} R' U' F R BR' R' U F' R U' F' U' R BR' R'"
+LL Diamonds,D5,D5l,"(U) {U,R} R BR R' F U' R U R' F' R U' R' U R BR' R'"
+LL Diamonds,D5,D5l+,"(U) {U,R} r R' BR' R' L R BR R' L' R2 r'"
+LL Diamonds,D5,D5l-,"(U) {U,R} R' U' R U' BR R' U R U' BR' R' U' R"
+LL Diamonds,D5,D5b,"(U) {U,R} R' U' F U' R U R' F' R U' R' U' R
+{U,R} R U' R' F' R U' R' U F U' R U' R'"
+LL Diamonds,D5,D5b+,"{U,R} R U BR U' r' L R' L' r U R BR' U' R'"
+LL Diamonds,D5,D5b-,"{U,R} F R U R' F' U' BR' F R F R' F' R' F' BR"
+LL Diamonds,D6,D6o,"{U,R} BR R BR R' U F R' F' R U' BR
+{U,R} BR' R' U' r R' U R U' r' R U BR"
+LL Diamonds,D6,D6o+,"{U,R} r U R' U' r2 R' U r R2' U R U' r'
+{U,R} r R2' U R U' r' U r U R' U' r2 R'
+{U,R} R U R' U F' U L' U' L F R U R'
+(U) {U,R} R' U R U R' F R' L R L' F' U R"
+LL Diamonds,D6,D6o-,"(U) {U,R} F r BR U BR' r' F' U r U r' U' r U' r'
+(U') {U,R} F U F' U r U' r' F U r BR U' BR' r' F'"
+LL Diamonds,D6,D6r,"(U') {U,R} R BR' U R' U' R BR R' U' F' U R U' R' F
+{U,R} R' U' F R U' R' U F U' R U R' F U R
+(U') {U,R} R BR R' U' R U' R BR R' U F U' BR' R' F"
+LL Diamonds,D6,D6r+,"(U') {U,R} F' r' U r R U R U' r' R U' r2' F
+(U') {U,R} F' r' F U R L R2' L' R U' F' r F"
+LL Diamonds,D6,D6r-,"{U,R} R U BR R' U' r' L R L' r U BR' U' R'
+{U,R} R U BR U' R' U' F U' F U' R BR R' U' F'
+{U,R} R' U' F' L R' L' R F' R U' R' U F' U R"
+LL Diamonds,D6,D6l,"(U) {U,R} R U R' U F' U' R U R' F R U R'
+(U') {U,R} R' U R U R' F R U' R' U F' U R
+(U) {U,R} r L D' R U R' D R2 U' R2' L' r'"
+LL Diamonds,D6,D6l+,"{U,R} R U R' U L' U L r R' U R U' r'"
+LL Diamonds,D6,D6l-,"(U') {U,R} R' U' F R U' R' U F' U L' U' L U R
+(U) {U,R} R U R' U F' U' R BR U R' F' R U' BR U' R'"
+LL Diamonds,D6,D6b,"(U) {U,R} L R' L' r2 R' U' R U r R2'"
+LL Diamonds,D6,D6b+,"(U) {U,R} R U BR' R' U R U' BR R' U R U R'
+(U') {U,R} R' U R BR U R' U' R BR' U R' U R
+(U') {U,R} R U R' U R U' BR' R' U R U' BR U' R'"
+LL Diamonds,D6,D6b-,"{U,R} F R' L' r U R U' r' L F'"
+LL Diamonds,D7,D7o,"{U,R} BR U R' F R F' U' R BR' R'
+(U) {U,R} F R U r' R U' R' U r R' U' F'
+(U) {U,R} F' R' F' R U' BR' R BR R' U F'
+{U,R} BR U' r R' U R' U' r' R U R BR'"
+LL Diamonds,D7,D7o+,"(U') {U,R} r BR' r' L R BR' R' L' R BR r R' BR r'
+(U) {U,R} F r BR r2' L' r U r U' r' L r BR' r' F'"
+LL Diamonds,D7,D7o-,"(U) {U,R} r' U' R U r R2' U' r2 R' U' R' U r"
+LL Diamonds,D7,D7r,"{U,R} L R U R' F' R U' R' U F U' L'
+(U') {U,R} R U' R' U' R BR' R' U R U' BR U' R'"
+LL Diamonds,D7,D7r+,"(U') {U,R} R' U' L' U r L U' L' U r' L R
+(U') {U,R} R' U' L' U r R' L U' L' U r' R L R
+{U,R} R' U' R U' BR U R' F' U' R BR R' U F' U R"
+LL Diamonds,D7,D7r-,"(U) {U,R} L' r2 R' U R' U' r R2' L' R L'
+{U,R} R' U' F U' F' U L' r' L r L R"
+LL Diamonds,D7,D7l,"{U,R} R' F' U' r' L R L' r U' R' U' F R
+(U') {U,R} R' F U' R U R' F' R U BR U' R' U R BR'"
+LL Diamonds,D7,D7l+,"{U,R} r L R L' r U' R' U L' U' L U r
+(U) {U,R} BR R L R' BR R' L' R U' R' U R BR
+{U,R} r U r' R' D' R U R' D R U' r U' r'"
+LL Diamonds,D7,D7l-,"(U') {U,R} BR r U' r' R2 U' R' U r R' U r' BR'
+(U) {U,R} L R BR U' r' L R' L' r U R BR' R' L'
+(U') {U,R} BR r BR' L R' L' R2 U' R' U BR r' BR'
+(U) {U,R} R BR U' r' L R' L' r U L R BR' R' L'"
+LL Diamonds,D7,D7b,"{U,R} B' R B r2' R U R2 U' r' R'
+(U) {U,R} L R' L' R2 U' r R2' U R U' r'"
+LL Diamonds,D7,D7b+,"(U') {U,R} F' L R BR' R' L' R BR R' F"
+LL Diamonds,D7,D7b-,"(U') {U,R} R U' R' F' U' R U R' F U' R U' R'"
+LL Diamonds,D8,D8o,"{U,R} R BR R' U F R' F' R U' BR'"
+LL Diamonds,D8,D8o+,"(U) {U,R} r' R' U' R' U r U r' U' R U r R2'
+(U) {U,R} r' U' R U r R2' U r2 R' U' R' U r"
+LL Diamonds,D8,D8o-,"(U') {U,R} r BR' r' R BR' R' L R BR R' L' r BR r'
+(U) {U,R} r BR' r' U r BR r' U r' D' r U r' D r"
+LL Diamonds,D8,D8r,"(U') {U,R} R U BR U' BR' U R' F' R U R' F R U R'
+{U,R} R' F' R BR' U R' U' R BR R' U R U' R' F R"
+LL Diamonds,D8,D8r+,"(U) {U,R} R' U R U R' F U' R U R' F' U R
+{U,R} R U R' U F' R U' R' U F R U R'"
+LL Diamonds,D8,D8r-,"(U') {U,R} F' R BR' R' L R BR R' L' F"
+LL Diamonds,D8,D8l,"(U') {U,R} R' L r R2' L' R L r' L' r2 U' R' U r
+{U,R} BR R' U' R U BR' U' R' F R U' R' U F' R"
+LL Diamonds,D8,D8l+,"{U,R} R U BR' R' L' U' R U BR U' R' L R U' R'
+(U') {U,R} R BR' R' L R BR' R2' L' R U' R U BR' R'
+{U,R} R' F' R BR' R' F R U' BR U' R' F R U BR'"
+LL Diamonds,D8,D8l-,"{U,R} R' F' U R U' R' U' F U' R BR U BR'
+{U,R} R' F' U F' R U' R' U F R U' R' F R"
+LL Diamonds,D8,D8b,"(U) {U,R} R' U R BR R' U R U' BR' U R' U R
+{U,R} R U BR' U R' U' R BR R' U R U R'"
+LL Diamonds,D8,D8b+,"(U') {U,R} F' L R L R' F' U F R L' R' L' F' U' F'
+(U') {U,R} F' R L' R' L' F' U F L R L R' F' U' F'"
+LL Diamonds,D8,D8b-,"(U) {U,R} L R' L' r U' r2 R' U' R' U r U r'"
+LL Diamonds,D9,D9o,"{U,R} R U' R' F L R' L' R F' U' R U' R'"
+LL Diamonds,D9,D9o+,"(U') {U,R} r U R' U r2 R' U' R' U r U r'"
+LL Diamonds,D9,D9o-,"(U') {U,R} R' U' F' L' U L U' F U R
+(U') {U,R} r' U' R U' R r2' U R U' r' U' r"
+LL Diamonds,D9,D9r,"{U,R} R' U' F' L R' L' R U' R U R' F U R
+{U,R} R' U' F' R U' R' U R' L R L' F U R
+(U) {U,R} R' U R U R' F' U' R U R' F L' U L R"
+LL Diamonds,D9,D9r+,"(U) {U,R} R' U' F' R U' R' U F U R"
+LL Diamonds,D9,D9r-,"(U) {U,R} r U' R' F r U' R' U R r' F' R U r'
+{U,R} r R2' L F' U F L' F' U' F r2 R'"
+LL Diamonds,D9,D9l,"(U) {U,R} r U' r2' U' R U r' L R' L' U r'
+{U,R} L R BR U R' U' R BR' U' R' U R U R' L'"
+LL Diamonds,D9,D9l+,"(U') {U,R} R' U' F' U' R U R' F L' U L R
+{U,R} BR' R' F' R' L R L' F U' R U BR
+(U) {U,R} R' F' U F' R U' BR' R' U F R U BR'"
+LL Diamonds,D9,D9l-,"{U,R} R U BR R' U R U' BR' U' R'"
+LL Diamonds,D9,D9b,"(U) {U,R} R U' R' U' R BR R' U R U' BR' U' R'
+(U') {U,R} R U R' U F U' R U R' F' R U R'
+(U') {U,R} R' U' R U' BR' U R' U' R BR R' U' R
+{U,R} R' U R U R' F' R U' R' U F U R"
+LL Diamonds,D9,D9b+,"(U') {U,R} L R BR U R' U' R BR' U R' U' L'
+(U') {U,R} L R BR U R' U' L' U' R U BR' U' R'"
+LL Diamonds,D9,D9b-,"(U') {U,R} L' r' U R U' r' L' R' L r2 L
+{U,R} BR' U' R' U F' L R' L' R F R BR
+(U') {U,R} R' L' U' L F' R U' R' U F U R"
+LL Diamonds,D10,D10o,"{U,R} F R' L R F' L U' L' F R' L' R F'
+(U') {U,R} F R' L R F' L U L' F R' L' R F'
+{U,R} BR U BR U R' U' R BR R' U F' R U' R' F R"
+LL Diamonds,D10,D10o+,"{U,R} BR' R' U' R U R' F U' R U R' F' R BR
+(U) {U,R} L R BR U R' U' R BR U R' U' R BR R' L'"
+LL Diamonds,D10,D10o-,"(U) {U,R} F R U R' U' R BR' U R' U' R BR R' F'"
+LL Diamonds,D10,D10r,"(U') {U,F} r' U' R BR U' BR r' U' r BR' U R' U r
+(U') {U,R} R' L' r L U' R U' R' U L' U r' L R"
+LL Diamonds,D10,D10r+,"{U,R} L R' L' R2 U r' U' R U r R2'"
+LL Diamonds,D10,D10r-,"(U) {U,R} F' U R BR U R' U' R BR' U R' U F
+(U) {U,R} R BR' U R' F' U R U' R' F R U' BR R'"
+LL Diamonds,D10,D10l,"(U) {U,R} R' U' F' R U r' L R' L' r U' F U R
+(U) {U,R} L R BR' U R' U L' U' L U' R BR R' L'
+{U,R} L R BR' R' U R' L R L' R U' BR R' L'"
+LL Diamonds,D10,D10l+,"{U,R} BR U' R' F' U' R U R' F U' R U' BR'
+(U) {U,R} R U R' U F' L R' L' R F R U R'"
+LL Diamonds,D10,D10l-,"{U,R} r U R' U' r R2' L R L' r R'
+(U') {U,R} L R' L' R2 U r R2' U R U' r'"
+LL Diamonds,D10,D10b,"(U) {U,R} F R U R' F' R U' R' U F U' F'
+{U,R} BR' R' U' R BR R' U R U' BR' U BR
+(U) {U,R} F' U R U R' F R U' R' U F' U F"
+LL Diamonds,D10,D10b+,"(U) {U,R} F' U' F R U' BR U R' U' R U BR' R'
+(U) {U,R} F R BR' U R' F R U' BR' R' U F U' F'"
+LL Diamonds,D10,D10b-,"(U) {U,R} R U' R' F' R' L R L' F U' R U' R'
+{U,R} BR U BR' R' U F' U' R U R' U' F R
+(U') {U,R} r U' R F R' U' R U F' R U' R2' U' r2"
+LL Diamonds,D11,D11o,"(U) {U,R} r' U r' U R' U' r R U' r2' U' R U R'"
+LL Diamonds,D11,D11o+,"(U') {U,R} r' R2 U' R' U r' R U R U' r'
+(U') {U,R} r' U' R U r' R U R' U' r2 R'"
+LL Diamonds,D11,D11o-,"{U,R} BR' R' F R U' R' U F' R U' R' U R BR
+(U) {U,R} r U' r U' R2' U r2 R' U r' U' R' U R"
+LL Diamonds,D11,D11r,"{U,R} r' R' L R L' R U' R' U r"
+LL Diamonds,D11,D11r+,"{U,R} R U BR U R' F' U' F R U' BR U BR U' R'"
+LL Diamonds,D11,D11r-,"(U') {U,R} L U F' U' R U R' F U' L'
+{U,R} R BR U' R' U R U' BR' U R' F' U F"
+LL Diamonds,D11,D11l,"{U,R} L U F' R' L R L' F R U' R' L'
+(U') {U,R} r BR' r' L U' R U' R' U L' U r BR r'
+{U,R} L R' L' R U R BR' R' U R U' BR U' R'"
+LL Diamonds,D11,D11l+,"(U) {U,R} R' L' r U' L U L' r' L R"
+LL Diamonds,D11,D11l-,"(U) {U,R} R' U L' U L R U' r' R U' R' U r
+(U) {U,R} L R U' r' L R' L' r R U R' U L'"
+LL Diamonds,D11,D11b,"(U') {U,R} R' U' L D' L U L' D L' R
+{U,R} R' L D R U R' U' D' L' U R
+{U,R} BR' U' BR U R' U' R BR' R' U R BR"
+LL Diamonds,D11,D11b+,"(U') {U,R} L R BR' R' U R U' BR R' L'"
+LL Diamonds,D11,D11b-,"(U') {U,R} R U' R' F' L R' L' R F R U R'"
+LL Diamonds,D12,D12o,"(U) {U,R} r' U' R U r R2' U' r U R' U' r2 R'"
+LL Diamonds,D12,D12o+,"(U') {U,R} L R BR R2' L' R2 U' R' U' R U' BR' U' R'
+{U,R} BR R' U' R U' R' F' R U R' U' F R U' BR'
+(U') {U,R} L R BR U' R' U' R U R' L' R U BR' U' R'"
+LL Diamonds,D12,D12o-,"(U) {U,R} R BR R' F' U' R BR R' U F U F
+{U,R} L U' R U' R' U R BR U R' U' R BR' R' L'"
+LL Diamonds,D12,D12r,"(U) {U,R} R BR R' U' R BR' R' U F' U F
+(U) {U,R} L R BR R' U R U' BR' U R' U' L'"
+LL Diamonds,D12,D12r+,"(U') {U,R} R U BR U' R' U L R BR' R' L'
+(U') {U,R} R U R' U F R U' R' U F' R U R'"
+LL Diamonds,D12,D12r-,"(U') {U,R} L U R U' BR R' U R U' BR' R' L'"
+LL Diamonds,D12,D12l,"(U') {U,R} r' R' BR' L U' R U' R' U L' U BR r R
+(U') {U,R} r' R' BR' U' L U' R U R' U BR L' r R"
+LL Diamonds,D12,D12l+,"(U') {U,R} R U BR U' R' L U' R U R' U R BR' R' L'
+(U) {U,R} R U BR U' BR R' F U' R BR U BR U' R' F
+{U,R} R' F' U' BR' F' U' R U R' F BR U F R
+(U') {U,R} R U BR R' U R U R' U L U R U' BR' R' L'"
+LL Diamonds,D12,D12l-,"{U,R} L R U R' U' L'"
+LL Diamonds,D12,D12b,"(U) {U,R} R U BR U R' U' R BR' R' U R U R'
+(U') {U,R} R' U R BR' R' U R U' BR U R' U R
+(U') {U,R} R U R' U R U' BR U R' U' R BR' U' R'"
+LL Diamonds,D12,D12b+,"{U,R} R' U' F' R' L R L' F L' U L R
+(U') {U,R} R U BR R' U' R U R2' L R2 BR' R' L'
+(U') {U,R} R U' R' F U' R U R' F' U R' L R L'"
+LL Diamonds,D12,D12b-,"(U) {U,R} R U BR U R' F' U' R BR R' U F' R U R'
+{U,R} L R U' R' U R U BR R' U R U' BR' R' L'
+(U') {U,R} L U' R U R' U R BR U R' U' R BR' R' L'"
+LL Diamonds,D13,D13o,"{U,R} r U' r U' R2' U r2 R' U r' U R' U' R
+(U) {U,R} R' F' R BR R' U F' R U' R' U R U' BR' U' BR'"
+LL Diamonds,D13,D13o+,"(U) {U,R} F R BR' R' U R U' BR R' U R U' R' F'
+{U,R} r' U r' U R' U' r R U' r2' U R U' R'
+(U) {U,R} F' R U R' F' R' F R2 U' R2' F' R F'"
+LL Diamonds,D13,D13o-,"(U') {U,R} r R2' U R U' r R' U' R' U r
+(U') {U,R} r U R' U' r R' U' R U r R2'"
+LL Diamonds,D13,D13r,"(U) {U,R} R U' R' F' L R' L' R F U' R U' R'
+(U') {U,R} R' U' F L R' L' R F' L' U L R"
+LL Diamonds,D13,D13r+,"(U) {U,R} L U' R U R' U R' L' r U R U' r'
+(U') {U,R} R' L U' D R U' R' U D' L' U R"
+LL Diamonds,D13,D13r-,"(U') {U,R} L R BR' U R' U' R BR R' L'"
+LL Diamonds,D13,D13l,"(U) {U,R} r U' R' L R' L' R U' R U' r'
+(U') {U,R} BR L U' R U' R' U L' U BR'"
+LL Diamonds,D13,D13l+,"(U') {U,R} R U' R' F' R' L R L' F R U R'"
+LL Diamonds,D13,D13l-,"(U') {U,R} R' U' R BR U BR U R' L' U' L R BR' U' BR'
+(U) {U,R} R' U' F' U' R BR U BR' R' U F' U' F' U R"
+LL Diamonds,D13,D13b,"(U) {U,R} F U F' U' R U R' F R U' R' F'
+{U,R} L U R' D R2 U' R2' D' R L'"
+LL Diamonds,D13,D13b+,"(U') {U,R} L U F' R U' R' U F U' L'
+(U') {U,R} R' U R BR B' R B R' BR' R' U' R"
+LL Diamonds,D13,D13b-,"(U) {U,R} R' L' r L U' L' U r' L R
+(U) {U,R} R' L' r R' L U' L' U r' R L R"
+LL Diamonds,D14,D14o,"{U,R} r2' R U R U' r' U r' R2 U' R' U r
+{U,R} r U R' U' r2 R' U r' U' R U r R2'"
+LL Diamonds,D14,D14o+,"{U,R} R' F' R BR U R' F' R U' BR' U' BR'
+(U) {U,R} L R U R' U' R BR U R' U' R BR' R' L'
+(U) {U,R} R' F' R U R' F' R' L R L' F U' F R"
+LL Diamonds,D14,D14o-,"{U,R} R U' R' F R' L R L' F' U' R U' R'
+(U) {U,R} R' F' U F' L R' L' R F R U' R' F R
+{U,R} R U' R' F R U' R' U F' U R' L R L'"
+LL Diamonds,D14,D14r,"(U') {U,R} r R2' F U' L U' R U R' U L' F' r2 R'
+{U,R} R U BR U' R' U L R U R' U' R BR' R' L'
+{U,R} F R BR' U' BR' U R' F' R BR U R' F' U' F'"
+LL Diamonds,D14,D14r+,"{U,R} L U R U' R' L'
+(U') {U,R} R' L' U' L U R
+{U,R} L R' L' R U R U' R'"
+LL Diamonds,D14,D14r-,"{U,R} r' U' R U' R' U' r U r' L' U' L U r
+{U,R} R U BR' U' R' L U' R U R' U R BR R' L'"
+LL Diamonds,D14,D14l,"{U,R} R' F' R U R' F R U' BR U' BR'
+(U) {U,R} r U' L R L' r U' R' U r' U r'"
+LL Diamonds,D14,D14l+,"(U) {U,R} F' R U R' U R BR R' U F' U R U BR R'
+{U,R} L R U' R' U' R U BR U R' U' R BR' R' L'"
+LL Diamonds,D14,D14l-,"(U) {U,R} R U' R' U' R BR U R' U' R BR' U' R'
+(U') {U,R} R' U' R U' BR' R' U R U' BR R' U' R"
+LL Diamonds,D14,D14b,"(U') {U,R} R U' R' F R U' R' U F' U' R U' R'
+{U,R} R' U' F' U' R U R' F R U' R' U' R"
+LL Diamonds,D14,D14b+,"{U,R} R' U' F' U' R BR U R' F' R U' BR R' U' R
+(U') {U,R} R' U' F' U' R U R' F R' L R L' U R"
+LL Diamonds,D14,D14b-,"{U,R} BR U' R' F' U' R BR U R' F U' F R
+(U') {U,R} L R' L' R U R BR U R' U' R BR' U' R'"
+LL Diamonds,D15,D15o,"(U') {U,R} L R U' R' U R U BR U R' U' R BR' R' L'"
+LL Diamonds,D15,D15o+,"(U) {U,R} R U' R' F R' L R L' F' R U R'"
+LL Diamonds,D15,D15o-,"(U') {U,R} BR U BR U R' F R U' BR' R' F R
+(U') {U,R} R U BR U R' L' U L U R BR' U' R'"
+LL Diamonds,D15,D15r,"(U') {U,R} F' U' F U' R BR R' U R BR' R'
+(U) {U,R} L U R U' BR U R' U' R BR' R' L'"
+LL Diamonds,D15,D15r+,"{U,R} R U BR U R' U' R BR' U' R'"
+LL Diamonds,D15,D15r-,"{U,R} R BR U' r R2' U R U' r' R U BR' R'"
+LL Diamonds,D15,D15l,"(U) {U,R} r U' BR R' L R BR' R2' L' R2 U r'"
+LL Diamonds,D15,D15l+,"(U) {U,R} R' F' U r2 R' U' R' U r R' U' F R
+(U') {U,R} R U BR R' U R U' BR' R' U' R' L R L'"
+LL Diamonds,D15,D15l-,"(U) {U,R} R' U' F' U' R U R' F U R"
+LL Diamonds,D15,D15b,"(U) {U,R} L U' R U R' U L'
+(U) {U,R} R U' R' U R' L R L'"
+LL Diamonds,D15,D15b+,"(U) {U,R} r U' R' F r R' U' R U r' F' R U r'
+(U) {U,R} R U BR' U' R' U L R U R' U' R BR R' L'"
+LL Diamonds,D15,D15b-,"{U,R} r' U R BR' r' R U R' U' r BR R' U' r"
+LL Diamonds,D16,D16o,"{U,R} R' U R U' r2' U' r R U' R' U r' U r'
+(U) {U,R} R U' R' U r' U r2 R' U R U' r2' U' r"
+LL Diamonds,D16,D16o+,"(U) {U,R} R' U' R U r U' r2' R U' R' U r' U r'
+(U') {U,R} F' U' F R U' R' U F' L R' L' R U F"
+LL Diamonds,D16,D16o-,"{U,R} r' U' F L R' L' R F' R U' R' U' r
+{U,R} R U R' U' r' U r2 R' U R U' r2' U' r"
+LL Diamonds,D16,D16r,"{U,R} r' U r' R' U R D' R U' R' D r U' r2'
+(U) {U,R} R' U' F' R U' R' U F' R' L R L' F' U R"
+LL Diamonds,D16,D16r+,"{U,R} r' R L R' L' r2 R' U R U' r'
+{U,R} r U R' U' r2 R' U' R2' L R L'"
+LL Diamonds,D16,D16r-,"{U,R} R BR' U R' F' U' R U' R' U F R U' BR R'"
+LL Diamonds,D16,D16l,"(U) {U,R} r U' r R U' R' D R' U R D' r' U r'
+(U) {U,R} R BR U' BR U R' F' R F' U' R BR' R U' F
+(U') {U,R} R U' R' F U F U' R BR R' F' U' R BR U' R'"
+LL Diamonds,D16,D16l+,"(U) {U,R} R' F U' R BR U R' U R U' BR' R' U F' R"
+LL Diamonds,D16,D16l-,"(U) {U,R} r' R2 U' R' U r U' R2' L R L'"
+LL Diamonds,D16,D16b,"(U') {U,R} R' L D' L U' L' D L' U R
+{U,R} L R' D R2 U R2' D' R U' L'
+{U,R} r U' R' U r U R' L' U' L r U R'"
+LL Diamonds,D16,D16b+,"(U) {U,R} R BR' U R' F' R U R' U' F R U' BR R'"
+LL Diamonds,D16,D16b-,"{U,R} R' F U' R BR R' U' R U BR' R' U F' R"
+LL Cat Chameleons,C1,C1o,"{U,F} F r2' F' r U R' F' R U r' F' R2 r' U R F'
+{U,R} R U' R F U R' U R2 r' U' R' U r U F' R"
+LL Cat Chameleons,C1,C1o+,"(U') {U,R} R BR U F R' U R U' F' U' BR' R'"
+LL Cat Chameleons,C1,C1o-,"(U') {U,R} R' F' U r' L R L' r R' U' F R
+(U') {U,R} R' F' U' BR' R U' R' U BR U F R
+(U') {U,R} L' R U' R' U R U r' U R U' r R2' L"
+LL Cat Chameleons,C1,C1t,"{U,R} R' U' R BR' R' F' R U R' U' F U' R U BR
+{U,R} R U R' F R BR R' U' R U BR' U R' U' F'
+(U) {U,R} F R U R' U' F' U' F U L R' L' R U' F'"
+LL Cat Chameleons,C1,C1t-,"{U,R} BR' L R U' R' U BR R U R' L'
+(U') {U,R} r' U' R U r R' U' R' L' U L R"
+LL Cat Chameleons,C1,C1t+,"(U) {U,R} r U R' U' r' R L' U' L R U R'"
+LL Cat Chameleons,C2,C2o,"{U,R} BR' F' R F U F' R' F U' R' U' R U BR"
+LL Cat Chameleons,C2,C2o+,"(U) {U,R} L U F' L R' L' R F U' L'"
+LL Cat Chameleons,C2,C2o-,"(U) {U,R} R' U' F R' L R L' F' U R"
+LL Cat Chameleons,C2,C2r,"(U) {U,R} R U' R' F' U' R BR U R' F' R U' BR U' R'"
+LL Cat Chameleons,C2,C2r+,"(U') {U,R} R' U' F R U' R' U F' U R"
+LL Cat Chameleons,C2,C2r-,"{U,R} R U' R' L' U L r R' U R U' r'
+(U) {U,R} R U R' L' U' L U' r R' U R U' r'"
+LL Cat Chameleons,C2,C2l,"{U,R} R' U R BR U R' F' U' R BR R' U F' U R
+(U') {U,R} R' U R BR U R' U' R BR' U R' L' U L R"
+LL Cat Chameleons,C2,C2l+,"(U) {U,R} R' L' U' L R U r' R U' R' U r
+{U,R} L R U' R' BR' U' R U R' BR L'"
+LL Cat Chameleons,C2,C2l-,"(U') {U,R} R U BR' R' U R U' BR U' R'"
+LL Cat Chameleons,C2,C2b,"(U) {U,R} L R U R' U' R BR' R' L' U' R U BR U' R'
+(U') {U,R} R' U' R BR R2' L R2 BR R' L' U R U' BR
+(U) {U,R} F R U R' U' F' U F' U' L R' L' R U F
+{U,R} F R BR U R' U' R BR' R' F U' R U' R' U' F"
+LL Cat Chameleons,C2,C2b+,"{U,R} R U' F R' U R U' F' r' U' R U r R2'"
+LL Cat Chameleons,C2,C2b-,"(U) {U,R} r' R' L R L' r R' U r U R' U' r2 R'
+(U') {U,R} r U r2' L R L' R' L' r2 U' r2' L r"
+LL Cat Chameleons,C3,C3o,"{U,R} BR R' BR U' F U R' U' R' F U' F' R F' R' BR"
+LL Cat Chameleons,C3,C3o+,"(U) {U,R} L' r2 R' U R' U' r U' R' U' R U R' L"
+LL Cat Chameleons,C3,C3o-,"(U) {U,R} R BR U F U R' U' R F' U' BR' R'"
+LL Cat Chameleons,C3,C3t,"(U') {U,R} F R U' BR U' R' U R BR' U' R' U' F'
+{U,R} F R U r' F R U' R' U F' r R' U' F'
+(U) {U,R} r' U' r R' L R' L' r2 R' L' U L r"
+LL Cat Chameleons,C3,C3t-,"(U) {U,R} BR U R' F U' L' U L F' R U' BR'
+(U) {U,R} BR R' L' U' L R U' BR R' U' R U BR' U' BR'"
+LL Cat Chameleons,C3,C3t+,"{U,R} F U R U' R' F U' F R U' R' U F' U F"
+LL Cat Chameleons,C4,C4o,"{U,R} BR' U' R' U R U F' R F U' F' R' F BR"
+LL Cat Chameleons,C4,C4o+,"(U) {U,R} R' U' F L R' L' R F' U R"
+LL Cat Chameleons,C4,C4o-,"(U) {U,R} L U F' R' L R L' F U' L'
+{U,R} L F R U' BR U' BR' R' U F' U L'
+{U,R} L R U R' F' U' R U R' F R U' R' L'"
+LL Cat Chameleons,C4,C4r,"{U,R} R' U' L R' L' R F U' R U R' F' U R"
+LL Cat Chameleons,C4,C4r+,"(U') {U,R} R U BR' U R' U' R BR U' R'"
+LL Cat Chameleons,C4,C4r-,"(U) {U,R} BR' U' R' U R BR U R' F' U F R U' BR U' BR'"
+LL Cat Chameleons,C4,C4l,"(U') {U,R} R' U' F' R U' BR' R BR R2' U' R U' F
+(U') {U,R} R U' R' F' R U' BR U R' F' U' R BR U' R'"
+LL Cat Chameleons,C4,C4l+,"(U) {U,R} BR R U D BR' R' U R U' BR U' D' R' BR'
+(U) {U,R} R U BR U' BR' U R' F' R U R' F U' R U' R'"
+LL Cat Chameleons,C4,C4l-,"(U') {U,R} R' U' F U' R U R' F' U R"
+LL Cat Chameleons,C4,C4b,"(U') {U,R} BR' U' R' U' F' R U R' U' F U' R BR
+(U') {U,R} F U R U BR R' U' R U BR' U R' F'"
+LL Cat Chameleons,C4,C4b+,"(U') {U,R} R U r' U' F' R U R' U' F U r U' R'
+{U,R} R' U L' R U BR U' R' U L R BR' R' U' R"
+LL Cat Chameleons,C4,C4b-,"(U') {U,R} R' U' r U BR R' U' R U BR' U' r' U R"

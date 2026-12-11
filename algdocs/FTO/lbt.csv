@@ -1,0 +1,121 @@
+Algset,Group,Name,Old Group,Old Name,Algs
+LBT,In Slot,IS1,"Group 1: one solved, one on top",1,BL R' L' R L BL'
+LBT,In Slot,IS2,"Group 1: one solved, one on top",2,"Uo' BR' L R L' R' BR (Uo)
+L BL' R' L R L' BL L'"
+LBT,In Slot,IS3,"Group 1: one solved, one on top",3,F R' L R L' R B' R' B F'
+LBT,In Slot,IS4,"Group 1: one solved, one on top",4,BL' R B' R' B R' L R L' BL
+LBT,In Slot,IS5,"Group 2: one solved, one in middle",5,"Uw' BL L' R' L R BL' Uw
+BL L' R B' R' B L BL'
+Uw L R' L' BL L' R L BL' Uw'"
+LBT,In Slot,IS6,"Group 2: one solved, one in middle",6,"D BR' R L R' L' BR D'
+L BL' B' R B R' BL L'
+Uw L BL' R B' R' B BL L' Uw'
+Uw' R' L BL' L R L' BL L' Uw
+Uw' L' U R' L' R L U' L Uw"
+LBT,In Slot,IS7,"Group 2: one solved, one in middle",7,"BLw' U' R B' R' B U B' BLw L
+R' F' R L' R' L F L' R L"
+LBT,In Slot,IS8,"Group 2: one solved, one in middle",8,"Uo' BRw U L' B L B' U' B BRw' R' (Uo)
+Uo' L F L' R L R' F' R L' R' (Uo)"
+LBT,In Slot,IS9,"Group 3: one on top, one in middle",9,L R' L R U' B' R B R' U L
+LBT,In Slot,IS10,"Group 3: one on top, one in middle",10,(U) R' L' R U R' L R L' U' L
+LBT,In Slot,IS11,"Group 3: one on top, one in middle",11,(U') Uw L U R' L' R L U' L R' L R Uw'
+LBT,In Slot,IS12,"Group 3: one on top, one in middle",12,R' L' R L' U R B' R' B U' L'
+LBT,In Slot,IS13,"Group 4: one in wrong slot, one on top",13,"F' L' R U' R' U L R' F R
+Uo' F BL R D R' D' BL' F' (Uo)"
+LBT,In Slot,IS14,"Group 4: one in wrong slot, one on top",14,"F' BR' L' D' L D BR F
+R F U L' R' L R U' F' R'"
+LBT,In Slot,IS15,"Group 4: one in wrong slot, one on top",15,L' R' L R U' L' R' L R
+LBT,In Slot,IS16,"Group 4: one in wrong slot, one on top",16,BL' L R' L' BL L' R L
+LBT,In Slot,IS17,"Group 5: one in wrong slot, one in middle",17,R' L' R U L' B L B' U' L
+LBT,In Slot,IS18,"Group 5: one in wrong slot, one in middle",18,Uo' L R L' U' R B' R' B U R' (Uo)
+LBT,In Slot,IS19,"Group 5: one in wrong slot, one in middle",19,R D R' U R' D' R
+LBT,In Slot,IS20,"Group 5: one in wrong slot, one in middle",20,Uo' L' D' L U' L D L' (Uo)
+LBT,In Slot,IS22,Group 6: both in slot,22,R F' L' R U' R' U L R' F
+LBT,In Slot,IS23,Group 6: both in slot,23,BL' R B' R' B U B' R B R' U' BL
+LBT,In Slot,IS24,Group 6: both in slot,24,R' L' R L' B L' B'
+LBT,In Slot,IS25,Group 7: both on top,25,L R' L R U' B' U L U' B
+LBT,In Slot,IS26,Group 7: both on top,26,R' L' F' L' R L R' F R L
+LBT,In Slot,IS27,Group 7: both on top,27,R' L' R L' U L' R' L R U' L'
+LBT,In Slot,IS28,Group 7: both on top,28,U' L' R' L F' L R L' R' F R
+LBT,In Slot,IS29,Group 8: both in middle,29,L BL' B' BL L R' L' R BL' B BL L'
+LBT,In Slot,IS30,Group 8: both in middle,30,R' L' R L U' F R B' R' F' B
+LBT,In Slot,IS31,Group 8: both in middle,31,R' F' R' B' R' B R' F L' R L
+LBT,In Slot,IS32,Group 8: both in middle,32,Uw' L U L' B L' B' R' L' R U' L' Uw
+LBT,One solved,OS1,Group 9: pair on top,33,U' F R' L R L' F'
+LBT,One solved,OS2,Group 9: pair on top,34,U BL' R B' R' B BL
+LBT,One solved,OS3,Group 9: pair on top,35,L' U' R' L R L' U R' L R
+LBT,One solved,OS4,Group 9: pair on top,36,Uo' R U L R' L' R U' L R' L'
+LBT,One solved,OS5,Group 10: pair in middle,37,"R B' R' F R B R' F'
+Uw F R B' R' B F' Uw'
+Uw' B' R F' R' B R F R' Uw"
+LBT,One solved,OS6,Group 10: pair in middle,38,"L R' L' BL' L R L' BL
+Uw BL' L R' L' R BL Uw'
+Uw' BL' B' R B R' BL Uw"
+LBT,One solved,OS7,Group 10: pair in middle,39,Uw F U R B' R' B U' F' Uw'
+LBT,One solved,OS8,Group 10: pair in middle,40,Uw' BL' U B' R B R' U' BL Uw
+LBT,One solved,OS9,Group 11: triangle on top above opposite slot,41,U F U' L R' L' R U F'
+LBT,One solved,OS10,Group 11: triangle on top above opposite slot,42,U BL' U R B' R' B U' BL
+LBT,One solved,OS11,Group 11: triangle on top above opposite slot,43,Uo' U' R' U' R L R' L' U R (Uo)
+LBT,One solved,OS12,Group 11: triangle on top above opposite slot,44,U L U L' R' L R U' L'
+LBT,One solved,OS13,Group 12: triangle on top in back,45,Uo' U BR U L R' L' R U' BR' (Uo)
+LBT,One solved,OS14,Group 12: triangle on top in back,46,U' BL' U' R' L R L' U BL
+LBT,One solved,OS15,Group 12: triangle on top in back,47,Uo' U BR U R B' R' B U' BR' (Uo)
+LBT,One solved,OS16,Group 12: triangle on top in back,48,U BL' U' R B' R' B U BL
+LBT,One wrong,OW1,Group 13: pair on top,49,U' L' U' R' L R L' U L
+LBT,One wrong,OW2,Group 13: pair on top,50,Uo' U R U L R' L' R U' R' (Uo)
+LBT,One wrong,OW3,Group 13: pair on top,51,U L U B' R B R' U' L'
+LBT,One wrong,OW4,Group 13: pair on top,52,U' L' U' R B' R' B U L
+LBT,One wrong,OW5,Group 14: pair in middle,53,L' U L R' L' R U' L
+LBT,One wrong,OW6,Group 14: pair in middle,54,Uo' R U' R' L R L' U R' (Uo)
+LBT,One wrong,OW7,Group 14: pair in middle,55,R' L R U B' R B R' U' L'
+LBT,One wrong,OW8,Group 14: pair in middle,56,"Uo' L R' L' U' B L' B' L U R (Uo)
+R B' R F L' R L R' F' R B"
+LBT,One wrong,OW9,Group 15: triangle on top above opposite slot,57,"Uo' B' R B U R' L R L' U' R' (Uo)
+L R' L' F R L' R' L F' R"
+LBT,One wrong,OW10,Group 15: triangle on top above opposite slot,58,R L U' R' L R L' U L' R'
+LBT,One wrong,OW11,Group 15: triangle on top above opposite slot,59,Uo' U R U R' L R L' U' R' (Uo)
+LBT,One wrong,OW12,Group 15: triangle on top above opposite slot,60,U L U R B' R' B U' L'
+LBT,One wrong,OW13,Group 16: triangle on top in back,61,Uo' U R' L F R F' R L' U' R' (Uo)
+LBT,One wrong,OW14,Group 16: triangle on top in back,62,U' L R' F' L' F L' R U L
+LBT,One wrong,OW15,Group 16: triangle on top in back,63,Uo' U R U R L R' L' U' R' (Uo)
+LBT,One wrong,OW16,Group 16: triangle on top in back,64,U' L' U' L' R' L R U L
+LBT,One middle,OM1,Group 17: pair on top,65,"(U) Uw' R' L' R L Uw
+Uo' U L' D' L' D L' (Uo)"
+LBT,One middle,OM2,Group 17: pair on top,66,"(U') D L R L' R' D'
+(U') Uw L R' L R L Uw'
+U' R D R D' R"
+LBT,One middle,OM3,Group 17: pair on top,67,Uw L U' B' R B R' U L' Uw'
+LBT,One middle,OM4,Group 17: pair on top,68,Uw' L' U R B' R' B U' L Uw
+LBT,One middle,OM5,Group 18: pair in middle,69,R B' R' B U R' L' R L
+LBT,One middle,OM6,Group 18: pair in middle,70,Uo' L R' L' R U' R L R' L' (Uo)
+LBT,One middle,OM7,Group 18: pair in middle,71,"(U) Uo' L R' L' R U' R' B' R B (Uo)
+R' L R U' B' R B R' U L'"
+LBT,One middle,OM8,Group 18: pair in middle,72,R' L R U L R' L' R U' L'
+LBT,One middle,OM9,Group 19: triangle on top above opposite slot,73,U L U R' L R L' U' L'
+LBT,One middle,OM10,Group 19: triangle on top above opposite slot,74,(U') Uo' R' U' L R' L' R U R (Uo)
+LBT,One middle,OM11,Group 19: triangle on top above opposite slot,75,(U) D R' U' R' L R L' U R D'
+LBT,One middle,OM12,Group 19: triangle on top above opposite slot,76,Uw' U' L U L R' L' R U' L' Uw
+LBT,One middle,OM13,Group 20: triangle on top in back,77,U L R' L' R U' L' R' L R
+LBT,One middle,OM14,Group 20: triangle on top in back,78,U' L R' L' R U R' L' R L
+LBT,One middle,OM15,Group 20: triangle on top in back,79,Uo' L R F L' R' L R F' L' R' (Uo)
+LBT,One middle,OM16,Group 20: triangle on top in back,80,R' L' F' R L R' L' F R L
+LBT,All top,AT1,Group 21: triangles on left,81,"Uo' R L R' L' U' R L R' L' (Uo)
+Uo' L R' L' R U B' R' B R (Uo)
+U R' U' R L' R' L U R"
+LBT,All top,AT2,Group 21: triangles on left,82,B' R B R' U L' R' L R
+LBT,All top,AT3,Group 21: triangles on left,83,L R' L R U' R B' R' B U L
+LBT,All top,AT4,Group 21: triangles on left,84,"R L U L R' L' R U' L' R'
+Uo' R' L R F R L' R' L F' L'"
+LBT,All top,AT5,Group 22: triangles on right,85,B' R B R' U' R' L' R L
+LBT,All top,AT6,Group 22: triangles on right,86,Uo' L U L' R L R' U' L' (Uo)
+LBT,All top,AT7,Group 22: triangles on right,87,Uo' U L' R' U' R' L R L' U R L (Uo)
+LBT,All top,AT8,Group 22: triangles on right,88,U R L U' B' R B R' U L' R'
+LBT,All top,AT9,Group 23: triangles in back,89,Uo' L U F L' R L R' F' U' L' (Uo)
+LBT,All top,AT10,Group 23: triangles in back,90,L B U' L U B L' BL L' BL' B
+LBT,All top,AT11,Group 23: triangles in back,91,F' BL' F' B L' B' L F BL F
+LBT,All top,AT12,Group 23: triangles in back,92,Uo' BR R' L R BR' L' U' R L R' L' (Uo)
+LBT,All top,AT13,"Group 24: both in slot, corner on top",93,BL' U' BL R' L R L' BL' U BL
+LBT,All top,AT14,"Group 24: both in slot, corner on top",94,L' U' R B' R L' R L B U L
+LBT,All top,AT15,"Group 24: both in slot, corner on top",95,"BL' U BL R' L R L' BL' U' BL
+BL' U' BL R B' R' B BL' U BL"
+LBT,All top,AT16,"Group 24: both in slot, corner on top",96,U L U L' R B' R' B' L B' U' L'

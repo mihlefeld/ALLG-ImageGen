@@ -1,0 +1,102 @@
+Algset,Group,Name,Algs
+L6X,Trapezoids,T1,"(U) {U,R} r U R' U' r' L R L'
+(U') {U,R} r U R' U' r' R U R U' R'
+(U') {U,R} r' U' R U r R' U' R' U R
+{U,R} R U R D R' U R D' R' U R'
+R BR r' U' R' U r BR'
+(U') R' F' r U R U' r' F"
+L6X,Trapezoids,T2,"{U,R} F' U R U' r' L R' L' r F
+L U' r' F R F' r U R' L'"
+L6X,Trapezoids,T3,"(U') {U,R} R' U' R U r' R U' R' U r
+BR r' U' R U r BR' R'
+(U') r U' r' B r U r' B'
+(U) r' F' r U R' r U' r' F R
+(U) {U,R} L R' L' r U R U' r'"
+L6X,Trapezoids,T4,"(U') {U,R} R U R' U' R' r U R U' r'
+(U) {U,R} R' U R' D' R U R' D R U R
+(U') F' r U R' U' r' F R
+(U) {U,R} R' L R BR' R' L' R BR"
+L6X,Trapezoids,T5,"(U) {U,R} r2' R U R U' r' U' r2 R' U' R' U r
+(U) {U,R} r U R' U' R2 r' U' r' U' R U r2' R
+(U') R' F' r U r R2' F R U r' F' r2 R'"
+L6X,Headlights,H1,"{U,R} L U L' U L U L'
+r BR r' U r BR r'"
+L6X,Headlights,H2,"{U,R} R U' R' U' R U' R'
+r BR' r' U' r BR' r'"
+L6X,Headlights,H3,"(U) {U,R} R U' R' U R' r U R U' r'
+r' F' r U R r' U r' F' R2 r'"
+L6X,Headlights,H4,"(U') {U,R} F U R U' R' F U' R U' R' U' F
+r R BR' r' U R' r2 U r BR'
+{U,R} r U' R' U' R U' r' U r U' R' U' R U' r'"
+L6X,Headlights,H5,"{U,R} R' U R U' r' R U' R' U r
+(U') r' F r U' R' r U' r' F R
+R' r' F r U' R U' r' F r"
+L6X,Headlights,H6,"(U) {U,R} L U' R r' U' R U R' r U R' L'
+(U') R' F r F' r U r' U' R U' r' F"
+L6X,Headlights,H7,"{U,R} R U' R' U R U r' U' R U r R2'
+(U') {U,R} R U R' U' R U' r' U' R U r R2'
+(U) r BR r' U' r BR' R' U' r BR r2' R
+(U') {U,R} R' U R U' R' U' R2 r' U' R' U r"
+L6X,Headlights,H8,"(U') {U,R} r' U' R U R' r U R' U' R
+(U) R' F' r U R r' U r' F' r
+(U') r BR' r' U R' U r BR' r' R
+{U,R} R' U' R F' U' R' U' R U' F"
+L6X,Headlights,H9,"(U) {U,R} R' U R U' R' U' r U R' U' R2 r'
+(U) {U,R} R U R' U' R U' r2' R U R U' r'
+r' F r U' r' F' R U r' F' R2 r'"
+L6X,Headlights,H10,"(U') {U,R} r U R' U' R r' U' R U R'
+{U,R} R U R D' R U R' D R' U R'
+(U) R BR r' U' R' r U' r BR r'
+r' F r U' R U' r' F r R'"
+L6X,Diamonds,D1,"(U') {U,R} r' R2 U' R' U r R2' L R L'
+R' F' r U R2' r U r' F' r2"
+L6X,Diamonds,D2,"{U,R} r U' (R' U' R) r' U (R U' R') (r U' r')
+F R' F' r U R' U' r' F R2 F'"
+L6X,Diamonds,D3,"(U) {U,R} r U R' U' r2 R' U R2' L R L'
+{U,R} r' U' r R' U' R U R r' U' R' U' r
+R BR r' U' R2 r' U' r BR r2'
+{U,R} R U' R F' R' U R' U' R' F R"
+L6X,Diamonds,D4,"r' L r F' r' L r F r' L r
+{U,R} r' U R U' r U r' U R' U' r R U' R'"
+L6X,Diamonds,D5,"{U,R} r U R' U' R2 r' U' r R2' U R U' r'
+{U,R} F L' r U R' U' r' L R F'"
+L6X,Diamonds,D6,"{U,R} r U R' U' R2 r' U r R2' U R U' r'
+R U' F r U' R' U r' F' R U R'
+{U,R} F R' L' r U R U' r' L F'"
+L6X,Diamonds,D7,"(U') F' r U R2' r U r' F' R2 r'
+(U') F' r U R r U r' F' r' R'
+(U') {U,R} R U' R' F' U' R U R' F U' R U' R'
+(U') {U,R} F' L R BR' R' L' R BR R' F"
+L6X,Diamonds,D8,"(U') R' U R' F' r U R' U' r' F R' U' R
+{U,R} (R' U R) U R' F U' (R U R') F' U R
+(U') {U,R} F' R BR' R' L R BR R' L' F"
+L6X,Diamonds,D9,"{U,R} R U' R' F U' R U R' F' R U R'"
+L6X,Diamonds,D10,"(U') {U,R} R2' L R L' U r U R' U' r2 R'
+F' U' r' F r2 U R' U' r' F R
+R' F' r U R2 r' U' r' F r R'"
+L6X,Diamonds,D11,"{U,R} r' R' L R L' R U' R' U r
+(U') R' F' r U r' U r' F' r R
+(U') R2 r' F r U' r U' r' F R"
+L6X,Diamonds,D12,"{U,R} L R U R' U' L'
+(U) r' F' U' F U r"
+L6X,Diamonds,D13,"(U') {U,R} r U R' U' r R' U' R U r R2'
+(U') {U,R} r R2' U R U' r R' U' R' U r
+(U) R U R' U' {U,R} R U R' F R U' R' F'
+(U') r U R' U F' U' F R U' r'"
+L6X,Diamonds,D14,"{U,R} L U R U' R' L'
+r' F' r U r U' r' F
+(U) r' U' F' U F r"
+L6X,Diamonds,D15,"(U') r' F r U' r U' r' F
+(U') {U,R} L U' R U' R' U L'"
+L6X,Diamonds,D16,"(U) {U,R} r' R2 U' R' U r U' R2' L R L'
+R r' F' r U R2' r U' r' F R
+(U') R r2' F r U' R' F r2 U' r' F"
+L6X,Cat Chameleons,C1,"{U,R} r U R' U' R r' L' U' L R U R'
+R' F' r U R r' U' r' U' F U r
+{U,R} R U' R' U' r' U R U' r U' r' U R' U' r"
+L6X,Cat Chameleons,C2,"(U') {U,R} R U BR' R' U R U' BR U' R'
+(U') {U,R} R' U' F R U' R' U F' U R
+r' U' F' U r U r R' U' r' F R"
+L6X,Cat Chameleons,C3,"{U,R} R' F' U r' R L R' L' r U' F R
+R' F' R r' U r' F' R2 r' U' F U R"
+L6X,Cat Chameleons,C4,"{U,R} R' U' F U' R U R' F' U R"

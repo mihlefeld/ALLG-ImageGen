@@ -1,0 +1,93 @@
+Algset,Group,Name,Algs
+EFSP,All,1,"R' U' R' U' R' U R U R
+(U') R' S2 R U' R' S2 R
+M' U' M U R U' M' U r'
+R U2 R S2 R' U R S2 R' U R'
+(U) F' r' U' R' F' R U r F
+(U2) R' U R U R' U' R' U' R' U R2"
+EFSP,All,2,"R U R' U' R' F' R U2 R U' R' U' R' F R
+R' F' R U R U R' U2 R' F R U R U' R'
+(U') M' U R U' r' S' R U R' S
+S' R U' R' S r U R' U' M
+R U R' U' F2 L' U' L U F2
+F2 U' L' U L F2 U R U' R'
+(U) R' U' R U R2 U2 R2 U2 R2 U R' U R
+r U R' U M U' S' r U' r' S
+S' r U r' S U M' U' R U' r'"
+EFSP,All,3,"(U) R' U' R' U' R2 U R U R
+R2 U' R' U R U R U R' U' R
+R' S2 R U2 R' S2 R
+(U2) R' U R U' R' U' R' U' R U R2
+(U) R' U' S' U2 S U' R
+(U') R' U S' U2 S U R
+(U) R2 U2 R U R U R2 U' R' U' R
+(U) R2 U R' U' R' U2 R U R U' R2
+(U') R' U R U R2 U' R' U' R' U2 R2
+(U') R' U2 R U R U' R2 U2 R2 U R'
+(U) R2 U2 R2 U' R U R U2 R' U' R'
+(U2) R U R U2 R' U' R' U R2 U2 R2"
+EFSP,All,4,"(U2) R' F' R U2 R U' R' U' R' F R2 U R'
+(U') R U' R2 F' R U R U R' U2 R' F R
+(U') R U' R' F2 U' L' U L F2
+(U2) F2 L' U' L U F2 R U R'
+R' U' R F R' F' U R F' U' F
+(U') F' U F R' U' F R F' R' U R
+(U') R F U F' R' F R U2 R' U R U R' F'
+(U2) F U' F' U' R F U R' U R U F' R'
+(U') R L' U L U2 R' U' R L' U' R' U2 L
+(U') R' U R U R2 U2 R2 U2 R2 U R' U' R
+(U') R' U R U' R2 U2 R2 U2 R2 U' R' U' R"
+EFSP,All,5,"(U') R U2 R' U R U R' U2 R U' R'
+y' r' U' R U2 R' U R U R' U2 r"
+EFSP,All,6,(U) R U' R' U' R U2 R' U R U R'
+EFSP,All,7,"(U) R U' R' U R U R' U2 R U' R' U' R U' R'
+R' U2 R' U' R' U R2 U2 R' U R U R' U' R
+(U) R U R' U' R' U' R2 U' R2 U2 R U R U R'
+(U) R' U2 R U2 R' U' R' U' R U' R' U R U R2"
+EFSP,All,8,"(U2) r M' U M2 U2 M2 U r' M
+(U2) r M' U' M2 U2 M2 U' r' M
+(U2) L U y' R2 U2 R2 U2 R2 U F'
+(U2) y' F U' R2 U2 R2 U2 R2 U' F'
+(U2) R' S2 R2 U R2 S2 R2 U' R'
+(U2) R' S2 R2 U' R2 S2 R2 U R'
+R2 U2 R2 U2 R S R2 S' R'
+(U2) R' U2 R U2 R2 U2 R2 U2 R U2 R
+(U2) R' U2 R' U2 R2 U2 R2 U2 R' U2 R
+R2 U2 R2 U' R2 U' R' U' R' U2 R U R'
+R' U' R' U R U' R' U' R2 U R U2 R U R'
+R U2 R' U' R U2 R2 U2 R2 U R2 U R"
+EFSP,All,9,"(U) R2 U2 R' U R U R U2 R U' R' U' R
+(U') R' U R U R' U2 R' U' R' U' R U2 R2
+(U) R U2 R' U' R U2 R' U R U R' U2 R U R'
+R U R' U2 R U R' U' R' U' R2 U' R2 U2 R
+(U') R U' R' U2 R U' R' U' R U2 R' U R U2 R'"
+EFSP,All,10,"(U') R U R' U2 R U' R' U' R U2 R'
+y' r' U2 R U' R' U' R U2 R' U r"
+EFSP,All,11,"(U2) R' U' R' U' R U R U R
+(U) R' S2 R U R' S2 R
+(U') F' r' U' R' F R U r F
+(U') F' L' R U R' U' M' U l
+(U) R2 U' R U R U R U' R' U' R
+(U') r U' M U R' U' M' U M
+(U') F' R U R' U' M' U R U' r' F"
+EFSP,All,12,R U R' U R U R' U2 R U' R' U' R U R'
+EFSP,All,13,"R U R' U R' U' R2 U' R' U R' U R
+(U2) R U' R U R U R U' R' U' R2 
+R2 U' R' U' R U R U R U' R
+R U' R S2 R' U R S2 R2
+(U2) M2 U M U2 M' U M2
+M2 U M' U2 M U M2"
+EFSP,All,14,"R' U R' U' R' U' R' U R U R2
+R2' U R U R' U' R' U' R' U R'
+R2 S2 R' U' R S2 R' U R'
+M2 U' M' U2 M U' M2
+(U2) M2 U' M U2 M' U' M2"
+EFSP,All,15,"M' U M2 U M2 U M' U2 M2
+(U) M' U' M2 U' M2 U' M' U2 M2
+(U) M2 U M2 U M' U2 M2 U2 M'
+M2 U' M2 U' M' U2 M2 U2 M'
+(U') M2 U2 M U' M2 U' M2 U' M
+M2 U2 M U M2 U M2 U M
+R U R' U R' U' R' U R U' R' U' R2 U R"
+EFSP,All,16,"M2 U M2 U2 M2 U M2
+M2 U' M2 U2 M2 U' M2"

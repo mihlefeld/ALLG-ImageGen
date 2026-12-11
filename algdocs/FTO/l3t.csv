@@ -1,0 +1,212 @@
+Algset,Group,Name,Algs
+1L3T,O-even,Os+,"{L,F} R' U R' D' R U' R' D R2"
+1L3T,O-even,Os-,"{L,F} R2' D' R U R' D R U' R"
+1L3T,O-even,Oc0,"{B,U} U' R U' R' Rw U R' U' R Rw' U'"
+1L3T,O-even,Oc+,L R' L' R' B' R' B
+1L3T,O-even,Oc-,"{B,U} R U' R' U' {U,BL} R D' R U' R' D R'"
+1L3T,O-even,Oa0,"{B,U} U Rw R' U R U' Rw' R U R' U"
+1L3T,O-even,Oa+,"{B,U} U' R U R {R,F} R' D R' U R D' R"
+1L3T,O-even,Oa-,B' R B R L R L'
+1L3T,O-odd,Ob0,"{B,BR} Rw U R' U' Rw' R U R U' R'"
+1L3T,O-odd,Ob+,"{BL,F} R' U B' S' B U' R"
+1L3T,O-odd,Ob-,"{BR,U} R U' L H' L' U R'"
+1L3T,V-even,Vs0,"{L,D} D' R' U' S H U R D
+(U) Rw' U' R' F' U Rw' F Rw U' F U' R U Rw"
+1L3T,V-even,Vs+,"Rw U  R' U' R F R' U R F' U' Rw'
+{B,R} R' U R' U' R D R' U R D' U' R"
+1L3T,V-even,Vs-,"Rw U F R' U' R F' R' U R U' Rw'
+{L,B} R' U D R' U' R D' R' U R U' R"
+1L3T,V-even,Vc0,"{R,BR} D' Rw U R' U' R BR' R' U R U' BR Rw' D"
+1L3T,V-even,Vc+,R' U' S U R L R' L' B' R B
+1L3T,V-even,Vc-,"{L,U} U' R BR R' U R U' BR R' U R U' BR U R' "
+1L3T,V-even,Va0,"{B,BL} D' Rw U R' U' R BR R' U R U' BR' Rw' D"
+1L3T,V-even,Va+,"{B,U} R U' BR' U R' U' R BR' U R' U' R BR' R' U"
+1L3T,V-even,Va-,"{U,BL} R U H U' H L R L' R"
+1L3T,V-odd,Vb0,"[U] {U,BR} Rw' L R L' Rw R' U S'"
+1L3T,V-odd,Vb+,"{BL,F} B R' U' S U B' R
+[U] {U,BL} H U' S U S"
+1L3T,V-odd,Vb-,"B' BLw U H U' L BLw'
+[U'] {U,BL} S' U' S' U H'"
+1L3T,Q-even,Qs0,"[U] {L,F} R U R' U' Rw R' U R U' Rw'"
+1L3T,Q-even,Qs+,"[U'] {U,BR} H U' S'"
+1L3T,Q-even,Qs-,"[U] {U,BR} S U H'"
+1L3T,Q-even,Qc0,[U] H' U S'
+1L3T,Q-even,Qc+,"[U'] {B,U} U' R' D R' U R D' R U' R U R'"
+1L3T,Q-even,Qc-,"[U'] {U,BR} S U' S"
+1L3T,Q-even,Qa0,"[U'] {U,BR} S U' H"
+1L3T,Q-even,Qa+,"[U] {U,BL} S' U S'"
+1L3T,Q-even,Qa-,"[U] {B,BL} U R D' R U' R' D R' U R' U' R
+[U] {L,U} R U' R' U R' D R' U' R D' R U"
+1L3T,Q-odd,Qb0,"[U] {R,U} U' R BR' U R' U' R BR' U R' U' R BR' U R'"
+1L3T,Q-odd,Qb+,"[U] {L,F} U R D R' U' R D' R' U R' U' R
+{B,U} U R BR' R' U' R U BR R' U'"
+1L3T,Q-odd,Qb-,"{R,D} R U R' U Rw BR Rw' U R U' R'"
+1L3T,Q-odd,Qr0,"[U] {R,U} U R Rw' U' R U R' Rw U' R'"
+1L3T,Q-odd,Qr+,"{U,BL} S U S' U S"
+1L3T,Q-odd,Qr-,"{B,BL} R D R' U R D' R2' U' R BR' U R' U' R"
+1L3T,Q-odd,Ql0,"[U'] {L,U} R U Rw' R U' R' U Rw R' U'"
+1L3T,Q-odd,Ql+,"[U] {B,BL} U Rw' U' R U R' Rw U' BR U R' U' R"
+1L3T,Q-odd,Ql-,"{U,BR} S' U' S U' S'"
+1L3T,J-even,Js0,"[U'] {B,BL} Rw' U R U' R' Rw BR Rw' R U R' U' Rw
+{U,BL} R U B R' L R' L' R B' R U' R'"
+1L3T,J-even,Js+,"[U] {B,L} Rw U' Rw' R BR R' Rw U Rw' R BR'"
+1L3T,J-even,Js-,"[U] {L,U} R' D' R U' R' D R U"
+1L3T,J-even,Jc0,"{R,U} Rw' R U' R' D R' U R D' Rw"
+1L3T,J-even,Jc+,"[U] {BL,F} B R' U S U' B' R"
+1L3T,J-even,Jc-,"{U,BR} S' U' S' U' H'"
+1L3T,J-even,Ja0,"[U'] {L,F} Rw D R' U R D' R U' Rw' R'"
+1L3T,J-even,Ja+,"{U,F} S U H' U S'
+{U,BL} H U S U S"
+1L3T,J-even,Ja-,"[U] {F,BR} R' B U S' U' R B'"
+1L3T,J-odd,Jb0,R' U R B' R B R' L R' L' U' R
+1L3T,J-odd,Jb+,"[U] {U,BR} S' U H"
+1L3T,J-odd,Jb-,"[U] {R,U} U' R' Rw U R U' Rw' U"
+1L3T,J-odd,Jr0,[U] S U S'
+1L3T,J-odd,Jr+,"[U] {B,BL} U R' U' Rw U R' U' Rw2 R'"
+1L3T,J-odd,Jr-,"[U'] {B,U} U' R BR' U R' U' R BR U R'"
+1L3T,J-odd,Jl0,"[U] {R,BR} L R' U R D' R U' R' D L'
+{L,F} U R' U' R BR' U Rw'
+R U' R' U Rw U'"
+1L3T,J-odd,Jl+,"[U'] {R,U} R U' BR' R' U R U' BR R' U"
+1L3T,J-odd,Jl-,"[U] {U,BL} H' U S"
+1L3T,L-even,Ls0,"R' U' L' R B' R B R' L R' U R
+D Rw H S Rw' D'"
+1L3T,L-even,Ls+,"[U'] {L,U} U' R' D' R U R' D R"
+1L3T,L-even,Ls-,"[U'] {B,L} BR R' Rw U' Rw' R BR' R' Rw U Rw'
+{U,BL} S U H U H"
+1L3T,L-even,Lc0,"[U] {R,U} Rw' D' R U' R' D R' U R Rw"
+1L3T,L-even,Lc+,"{U,F} Rw' S H Rw S"
+1L3T,L-even,Lc-,[U] S U' H U' H
+1L3T,L-even,La0,"{L,F} Rw R' U R D' R U' R' D Rw'"
+1L3T,L-even,La+,"{R,U} U' R U Rw' U' R' D R' U R D' Rw"
+1L3T,L-even,La-,"[U'] B' BLw U' H U L BLw'
+{L,F} U R' U' R BR R U R' U' Rw R' U R U' Rw'"
+1L3T,L-odd,Lb0,"{U,BL} R U' R' L R' L' R B' R B U R'"
+1L3T,L-odd,Lb+,"[U'] {L,F} U Rw' R U' R' U Rw U'"
+1L3T,L-odd,Lb-,"[U'] {U,BR} H' U' S"
+1L3T,L-odd,Lr0,"{R,BR} Rw' R U R' U' Rw BR Rw' U R U' R' Rw"
+1L3T,L-odd,Lr+,"[U'] {U,F} S' U' H"
+1L3T,L-odd,Lr-,"[U] {R,U} U' R BR U R' U' R BR' U R'"
+1L3T,L-odd,Ll0,"[U'] {U,F} S' U' S"
+1L3T,L-odd,Ll+,"[U] {L,U} R U' BR R' U R U' BR' R' U"
+1L3T,L-odd,Ll-,"[U'] {B,U} U' R U Rw' U' R U Rw R2'"
+1L3T,W-even,Ws0,"[U] {U,F} S' U H U' {U,BL} S'"
+1L3T,W-even,Ws+,"[U] {B,U} BR' R' U' R D R' U R D' BR
+[U] {BR,U} U' R' U' R D R' U R D' U"
+1L3T,W-even,Ws-,"[U'] {BL,F} U R U R' D' R U' R' U' D"
+1L3T,W-even,Wc0,"[U'] {B,U} R U' R' U R U' BR' R' U R U' BR R' U"
+1L3T,W-even,Wc+,[U'] S U' S' U S
+1L3T,W-even,Wc-,[U'] Rw' L R L' U' H' U Rw R'
+1L3T,W-even,Wa0,"[U] {R,U} R U' R' U R U' BR R' U R U' BR' R' U"
+1L3T,W-even,Wa+,"[U] {U,BL} Rw B' R' B U S' U' Rw' R"
+1L3T,W-even,Wa-,[U] S' U S U' S'
+1L3T,W-odd,Wb0,[U'] H' U S U S
+1L3T,W-odd,Wb+,"[U'] {U,BR} BR' R U' S' U R' BR"
+1L3T,W-odd,Wb-,"[U] {U,BR} Rw' L R L' Rw R' U' H'"
+1L3T,W-odd,Wr0,"[U'] {U,F} Rw' L R L' U S' U' Rw R'"
+1L3T,W-odd,Wr+,"{U,BL} Rw' R U S' U' L R' L' Rw"
+1L3T,W-odd,Wr-,"[U] {U,BR} S U' S' U' S'"
+1L3T,W-odd,Wl0,[U] Rw' R L R' L' Rw U' Rw' L R L' R' Rw
+1L3T,W-odd,Wl+,"[U'] {U,BL} S' U S U S"
+1L3T,W-odd,Wl-,Rw R' U' H' U B' R B Rw'
+1L3T,B-even,Bs0,"{U,BL} R' U' L R L' U' R B' R' B U R' U R
+[U] {U,F} U H U H U' S U' S"
+1L3T,B-even,Bs+,"[U] {U,BL} S U S U H"
+1L3T,B-even,Bs-,"[U'] {U,BL} H' U' S' U' S'
+[U'] H U' H U' S"
+1L3T,B-even,Bc0,"[U'] {U,BR} S' U' S' U' S'"
+1L3T,B-even,Bc+,"[U'] {L,F} U R D' R U' R' D' R' U R D' R' U'
+[U] {F,U} U' BLw' U' R L R' L' U BLw U
+[U] {B,BL} D' R' BR' R U R' U' BR R D"
+1L3T,B-even,Bc-,"[U] {U,BL} S U H U S'"
+1L3T,B-even,Ba0,"[U] {U,BL} S U S U S
+{U,BR} S' U' Rw' R H' R' Rw"
+1L3T,B-even,Ba+,"[U] S' U Rw R' L R' L' R' Rw2
+[U'] {U,F} H U' S U' H'
+[U'] {U,F} S U' H' U' S'"
+1L3T,B-even,Ba-,"[U] {BR,U} U' BLw' U' L R L' R' U BLw U"
+1L3T,B-odd,Bb0,"S' U' H U S'
+{U,BR} H' U' S U S"
+1L3T,B-odd,Bb+,[U] H Rw' R U' S' U Rw R'
+1L3T,B-odd,Bb-,S U Rw' R B' R B R2' Rw
+1L3T,B-odd,Br0,"[U'] {F,BR} R' B S' U R B' R' B U' R B'"
+1L3T,B-odd,Br+,"{U,BL} B' BLw U S' U' BLw' B"
+1L3T,B-odd,Br-,"[U] {U,BR} S' U' S' U S"
+1L3T,B-odd,Bl0,BLw' B U S U' BLw L'
+1L3T,B-odd,Bl+,S' U' S U S
+1L3T,B-odd,Bl-,"[U'] {U,BR} B' BLw U S U' BLw' B"
+1L3T,Z-even,Zs0,Rw U' Rw' H S Rw U Rw'
+1L3T,Z-even,Zs+,"U' B U' R B' R' B U R' L R L' B R B R'
+U' {BL,F} B R' L R' L' R U' L R' L' R U B' R"
+1L3T,Z-even,Zs-,"[U] {U,BR} H U' S' U S"
+1L3T,Z-even,Zc0,"[U] H' U' H' U S
+[U'] {U,BR} H U' S' U H"
+1L3T,Z-even,Zc+,"U' {L,F} U R' U' R U R D R' U' R D' R'"
+1L3T,Z-even,Zc-,"[U] {B,U} U' R BR' R' U R U' BR R' U"
+1L3T,Z-even,Za0,"[U] {F,BR} B R' U' S' U B' R"
+1L3T,Z-even,Za+,"[U] {U,BR} S U' S U S'"
+1L3T,Z-even,Za-,"[U'] {B,BL} R' U' R U R' Rw U' R' U Rw U R' U' Rw
+[U'] {BR,U} D R' U R U' R D' R' U R' U' R"
+1L3T,Z-odd,Zb0,"{R,U} U' R BR' R' U R U' BR U R'"
+1L3T,Z-odd,Zb+,"[U'] {U,BL} S' U H' U' H'
+[U'] {U,BR} S U S U' H"
+1L3T,Z-odd,Zb-,[U'] S U S
+1L3T,Z-odd,Zr0,"[U'] {U,BR} S U S U' S"
+1L3T,Z-odd,Zr+,[U'] H U S'
+1L3T,Z-odd,Zr-,"[U'] {U,BL} Rw R' L R' L' Rw2 R'"
+1L3T,Z-odd,Zl0,[U'] S U H
+1L3T,Z-odd,Zl+,"{BL,F} B R' U' S' U R B'"
+1L3T,Z-odd,Zl-,"[U'] {BR,U} U R U' R' L' R L U R' U'"
+1L3T,S-even,Ss0,"[U] {R,BR} U R' U' R' D R' U R D' R' U'
+[U] {B,U} U R' U' R D' R U' R' D R' U' R U'"
+1L3T,S-even,Ss+,"[U'] H' U S' U' S
+[U] {R,F} D' U R' U' Rw R' U' R U Rw' R D"
+1L3T,S-even,Ss-,"[U'] {BR,BL} B R' L R' L' R U H U' R B'"
+1L3T,S-even,Sc0,"[U] {BL,F} R' B U' S U R B'
+[U] Rw' L R L' U H U' Rw R'"
+1L3T,S-even,Sc+,"[U] {BL,F} D' R U' R' U R' D R U' R U R'"
+1L3T,S-even,Sc-,[U'] H' U S' U' H
+1L3T,S-even,Sa0,"[U'] {U,BL} S' U S' U' H"
+1L3T,S-even,Sa+,"[U'] {L,U} R U' BR U R' U' R BR' U R'"
+1L3T,S-even,Sa-,"[U] {R,U} U' R U R' U' R' D' R U R' D R"
+1L3T,S-odd,Sb0,"{R,U} R U' BR U R' U' R BR' R' U"
+1L3T,S-odd,Sb+,[U] S' U' S'
+1L3T,S-odd,Sb-,[U] H' U' S' U S'
+1L3T,S-odd,Sr0,"[U] {U,BR} H' U' S'
+[U] {U,BL} H U' S"
+1L3T,S-odd,Sr+,"[U] {BL,F} U' R' U R B R' B' U' R U"
+1L3T,S-odd,Sr-,"B' BLw U H' U' BLw' B
+{F,BR} B R' U R' L R L' U' R B'"
+1L3T,S-odd,Sl0,"[U] {U,BL} S' U' S' U S'"
+1L3T,S-odd,Sl+,"[U] {B,U} Rw' R U' R U Rw R"
+1L3T,S-odd,Sl-,"[U] {U,BL} S U' H'"
+1L3T,T-even/Even TCP,Ts0,H S
+1L3T,T-even/Even TCP,Ts+,"{R,BR} R' U' R Rw' U' R U R' Rw U"
+1L3T,T-even/Even TCP,Ts-,"{L,U} R U R' Rw U R' U' R Rw' U'"
+1L3T,T-even/Even TCP,Tc0,"{B,U} U' R' D R' U R D' R"
+1L3T,T-even/Even TCP,Tc+,H'
+1L3T,T-even/Even TCP,Tc-,"{B,U} U' R U R D R' U' R D' R' U R'"
+1L3T,T-even/Even TCP,Ta0,"{B,BL} U R D' R U' R' D R'"
+1L3T,T-even/Even TCP,Ta+,"{B,BL} U R' U' R' D' R U R' D R U' R"
+1L3T,T-even/Even TCP,Ta-,"{U,BL} S'"
+1L3T,T-odd/Odd TCP,Tb0,"{B,BR} R' U' R D' R U' R' D R' U' R"
+1L3T,T-odd/Odd TCP,Tb+,"{R,BR} U Rw' U' R U Rw R2' U' R"
+1L3T,T-odd/Odd TCP,Tb-,"{L,U} U' Rw U R' U' Rw2 R' U R'"
+1L3T,T-odd/Odd TCP,Tr0,"[U] {B,BL} R D R' U R D' R U' R"
+1L3T,T-odd/Odd TCP,Tr+,"[U] {B,BL} R D R' U R D R U' R' D R'"
+1L3T,T-odd/Odd TCP,Tr-,"{L,U} U' D R' U R D' {L,D} R' U R U'"
+1L3T,T-odd/Odd TCP,Tl0,"[U'] {B,U} R' D' R U' R' D R' U R'"
+1L3T,T-odd/Odd TCP,Tl+,"{R,BR} U D' R U' R' D {BR,F} R B' R' B"
+1L3T,T-odd/Odd TCP,Tl-,"[U'] {B,U} R' D' R U' R' D' R' U R D' R"
+1L3T,X-even,Xs0,S U S U S' U' H
+1L3T,X-even,Xs+,[U'] S' U' S' U' S U S'
+1L3T,X-even,Xs-,[U] S U S U S' U' S
+1L3T,X-odd,Xb0,H' U S U' S' U' S'
+1L3T,X-odd,Xb+,[U'] S' U S U' S' U' S'
+1L3T,X-odd,Xb-,[U] S U' S' U S U S
+1L3T,Y-even,Ys0,[U'] S' U H U H
+1L3T,Y-even,Ys+,"{U,BL} S' U' S U' S"
+1L3T,Y-even,Ys-,"{U,BR} S U S' U S'"
+1L3T,Y-odd,Yb0,"[U'] {U,BL} S' U S' U H"
+1L3T,Y-odd,Yb+,"{U,BL} S U' S U' S'"
+1L3T,Y-odd,Yb-,"{U,BR} S' U S' U S"

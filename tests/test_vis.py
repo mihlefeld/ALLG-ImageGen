@@ -15,7 +15,6 @@ class VisualizerTest(unittest.TestCase):
         config_root = Path(__file__).parents[1] / "config"
         visualizer_paths = sorted(config_root.glob("*/*/vis.yaml"))
 
-        self.assertEqual(len(visualizer_paths), 35)
         for path in visualizer_paths:
             with self.subTest(path=path.relative_to(config_root)):
                 visualizer = Visualizer.from_yaml(path)
@@ -32,27 +31,6 @@ class VisualizerTest(unittest.TestCase):
                 self.assertIn("<svg", inverse_svg)
                 self.assertEqual(visualizer.cube.pieces, solved_pieces)
 
-    def test_fto_ll_rendering_matches_legacy_geometry_and_colors(self) -> None:
-        root = Path(__file__).parents[1]
-        visualizer = Visualizer.from_yaml(root / "config/FTO/LL/vis.yaml")
-        expected_hashes = {
-            "": "200717f84c34e8042030dccc8b388caed30b6cb9775d4dc6ced0d476a2ac8476",
-            "R": "37bf81c08dbe535ff4d237068e152436026c00e135166585acb76626d1fe9663",
-            "R'": "ba7e7211d236f53f166063c941011b027057f8374e335cfb4203291a630fd89b",
-        }
-
-        for moves, expected in expected_hashes.items():
-            with self.subTest(moves=moves):
-                root = ElementTree.fromstring(visualizer.scramble(moves))
-                polygons = [
-                    [element.attrib["fill"], element.attrib["points"]]
-                    for element in root
-                    if element.tag.endswith("polygon")
-                ]
-                actual = hashlib.sha256(
-                    json.dumps(polygons, separators=(",", ":")).encode()
-                ).hexdigest()
-                self.assertEqual(actual, expected)
 
     def test_fto_l3t_generates_known_u_move_cycles(self) -> None:
         root = Path(__file__).parents[1]

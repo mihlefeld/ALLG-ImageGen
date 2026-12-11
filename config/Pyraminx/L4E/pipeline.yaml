@@ -1,6 +1,7 @@
 name: Pyraminx L4E Trainer
-vis: config/Pyraminx/Full/vis.yaml
+vis: config/Pyraminx/L4E/vis.yaml
 puzzle: config/Pyraminx/puzzle.yaml
+destination: alggen/PYRAMINX/L4E
 metadata:
   trainerTitle: Pyraminx L4E Trainer
   preRotations:
@@ -40,7 +41,7 @@ parser:
   document_format: allg-csv
   notation: pyraminx-bracket
   source_link: null
-  source_path: data/Pyraminx/L4E/pyraminx_algs.csv
+  source_path: algdocs/Pyraminx/l4e.csv
   algsets:
   - L4E
   refrot:

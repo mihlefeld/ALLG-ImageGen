@@ -1,6 +1,7 @@
 name: Megaminx ZBLS Trainer
 vis: config/Megaminx/ZBLS/vis.yaml
 puzzle: config/Megaminx/puzzle.yaml
+destination: alggen/MEGAMINX/ZBLS
 metadata:
   trainerTitle: Megaminx ZBLS Trainer
   preRotations:
@@ -38,7 +39,7 @@ parser:
   document_format: allg-csv
   notation: cleanup
   source_link: null
-  source_path: data/Megaminx/ZBLS/megazbls.csv
+  source_path: algdocs/Megaminx/zbls.csv
   algsets:
   - ZBlS
   refrot:

@@ -1,6 +1,7 @@
 name: 3×3 ZBLL Trainer
-vis: config/3x3/Full/vis.yaml
+vis: config/3x3/LL/vis.yaml
 puzzle: config/3x3/puzzle.yaml
+destination: alggen/3X3/ZBLL
 metadata:
   trainerTitle: 3×3 ZBLL Trainer
   preRotations:
@@ -33,7 +34,7 @@ parser:
   document_format: allg-csv
   notation: cleanup
   source_link: null
-  source_path: data/3x3/ZBLL/3x3-zbll.csv
+  source_path: algdocs/3x3/zbll.csv
   algsets:
   - T-ZBLL
   - U-ZBLL

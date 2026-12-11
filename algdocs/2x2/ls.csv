@@ -1,0 +1,1095 @@
+Algset,Group,Name,Algs
+LS-1,PBL,PB1,"F2 R2 U' R' F R' F2 R U' R'
+(U) F' R U' R' F U2 F R U R'
+R U R' F2 R F' R U R2 F2"
+LS-1,PBL,PB2,"(U2) R' F R F' R' F R F' R' F R F'
+(U) R' F R F' R U2 R' F R' F' R
+(U2) F R' F' R F R' F' R F R' F' R
+y R U R' U F2 U' R U' R'"
+LS-1,PBL,PB3,"(U2) R U' R U' R' F R' F' R U R'
+(U) R2 U' F2 U R2 U' F2"
+LS-1,PBL,PB4,"(U2) R2 U R2 U' R2 
+(U2) R U' R' U2 R U R'"
+LS-1,PBL,PB5,"y' (U2) R2 U' R2 U R2
+(U) R' F R F' U R U2 R'"
+LS-1,PBL,PB6,"R U' R' F R F' R U R' U R'
+R F' R U R2 U' R' F R
+R' U R2 U R2 F R F' R' U2 R
+(U) F R F' U R U' F R' F'
+(U') F2 U R2 U' F2 U R2"
+LS-1,Sune,S1,"(U2) y' R' U2 R U' F R2 F'
+(U') F R' F' R U R U2 R' U R U2 R' "
+LS-1,Sune,S2,"(U2) R U R' U2 F R' F' R2 U R'
+y' (U) R' F2 R U' R' U' R U' R' F R"
+LS-1,Sune,S3,"(U') R U' R2 F R F' R' F R F'
+(U) R U2 R' U R U' R' U R U' R'
+y (U) R' F R U2 R' F R2 U' R' F"
+LS-1,Sune,S4,"(U) F R' F' R U' F R' F' R
+(U) F2 R F' U R' F R2"
+LS-1,Sune,S5,"(U') F R' F' R U F R' F' R
+F' R' F R2 U' R' F2
+y (U') R U' R' F U R U' R' F "
+LS-1,Sune,S6,y R' F2 R U2 R' F R U' R' F R
+LS-1,Anti-Sune,AS1,(U2) R U2 R' U y' R' U2 R
+LS-1,Anti-Sune,AS2,R U' R2 F R F' U2 R U' R' 
+LS-1,Anti-Sune,AS3,(U') R U' R' U2 R U' R2 F R F'
+LS-1,Anti-Sune,AS4,"(U') R' F R F' U R' F R F'
+(U') R2 F' R U' F R' F2
+(U2) R U R' F R F' R U R2 U' R U R'"
+LS-1,Anti-Sune,AS5,(U) R' F R F' U' R' F R F'
+LS-1,Anti-Sune,AS6,"R U2 R' U2 R U' R' U R U' R'
+(U) R2 U R2 U2 R U R' U R2
+(U2) F R' F' R F R' F' R2 U R'"
+LS-1,U-A,UA1,"(U') R2 F R F' R U' R' U R' 
+(U2) R' F R F' U R U' R' U R U' R'.
+y' (U') F R' F' R2 U' R' U R U' R"
+LS-1,U-A,UA2,y (U) R' F R U L' U L2 F' L' F
+LS-1,U-A,UA3,"(U') R U' R' U R U' R' U R U' R'  
+(U2) R U R' U' R U R' U' R U R'"
+LS-1,U-A,UA4,"(U') F' R2 F' R2 F R2
+y (U2) R U R' F' R U' R' F R U' R'
+(U') R F R F' R' F R' F' R"
+LS-1,U-A,UA5,(U') F2 U' R' U R' F' R2
+LS-1,U-A,UA6,"(U2) R2 U' F R F' R U' R2 U R2
+y' (U') F R' F' R2 U' R U R' U R U' R'
+(U2) F' R U2 R' F U2 R' F R"
+LS-1,U-B,UB1,"(U2) R U' F R' F' R U R' U' R2
+(U) R U' R U R' F R' F' R2"
+LS-1,U-B,UB2,"(U') R U' R' U' R U' R2 F R F'
+(U2) R' F R F' R U' R' U2 R U' R'"
+LS-1,U-B,UB3,y (U) R' F R U' R' F R U' R' F R
+LS-1,U-B,UB4,"(U) R F2 R F2 R' F2
+(U) R U2 R' U' F R F' R U R2
+R' F' R U2 R U2 R' U' F"
+LS-1,U-B,UB5,"(U) R2 F R F' U R U2 R' U2 R'
+F' U F U' R U R' U R U' R'
+(U2) F R F' R U R' U R' F' U' F
+(U2) F' R' F2 R2 U R' U2 R' F2 R"
+LS-1,U-B,UB6,"(U2) R U' R U R' U R U2 R2
+(U2) R U R' U' R U2 R' U2 R U R'"
+LS-1,L-A,LA1,"(U2) R2 F' R U' R' F2 R2 U' R2
+(U2) R2 F' R U' R U R2 F2
+(U') R U2 R' U2 R U' R' U R U2 R'
+(U') R U R' U' R U2 R' U2 R U2 R'"
+LS-1,L-A,LA2,"(U2) R U R' U' F R' F' R2 U R'
+(U2) R2 F R F' R U R2 U' R2 U' R2"
+LS-1,L-A,LA3,(U) R U' R' U2 R U2 R2 F R F' 
+LS-1,L-A,LA4,(U) R U' R2 F R F' R U' R'
+LS-1,L-A,LA5,"(U) R2 F' R U' F U R' F
+y R U R' U2 F R' F2 R F'"
+LS-1,L-A,LA6,y' (U) R U2 R U2 R' U2 F R F'
+LS-1,L-B,LB1,"(U') R U R' F R F' R U R2
+R U2 R' U2 R U' R2 F R F'"
+LS-1,L-B,LB2,"y' (U) R' U R U' R' F R' F' R U2 R
+y R' F2 R U2 R' F R2 U' R' F
+(U) R U2 R' F2 R F' U R' F R2"
+LS-1,L-B,LB3,"(U2) F' R' F2 R F
+(U') R U2 R' F' U' F
+(U2) R U' R' F' U2 F"
+LS-1,L-B,LB4, (U2) R U R' F R' F' R2 U R'
+LS-1,L-B,LB5,"(U2) R2 F R U' R U B2 (z2)
+R U' R2 F R F' U R' F R F'"
+LS-1,L-B,LB6,(U') R U R' F' R U' R' F2
+LS-1,T-A,TA1,(U') R U' R2 F R F' U R U' R'
+LS-1,T-A,TA2,"y' (U2) R' U2 R' F R F' R U R' U' R
+y F' R U R2' F' R U2 R' F2 R"
+LS-1,T-A,TA3,"y (U) R' F R U' R' F R2 U' R' F
+(U2) F R' F' R2 U R' U' R U R'"
+LS-1,T-A,TA4,"y' (U2) R2 F R F' R U' R' U' R
+R U R' U2 R U R' F R' F' R
+(U') R U2 R' U R U2 R' F R' F' R"
+LS-1,T-A,TA5,"(U') F2 R F2 R' F2 R' 
+(U') x U2 R U2 R' U2 R'
+y (U2) R U' R' F2 R U R' F'"
+LS-1,T-A,TA6,(U') R U2 R' U2 R U2 R'
+LS-1,T-B,TB1,"(U2) R2 U' R' F R' F' R U' R'
+y' R' U' R U R' U2 R' F R F' R
+(U2) F R' F' R2 U R' U2 R U2 R'"
+LS-1,T-B,TB2,(U) R U2 R' U2 R U2 R' U R U' R' 
+LS-1,T-B,TB3,(U') R U' R' U R U' R2 F R F'
+LS-1,T-B,TB4, (U') F R' F' R2 U' R' U R U R' 
+LS-1,T-B,TB5,"(U) R2 F' R2 F R2 F
+(U) x R2 U' R2 U R2 U"
+LS-1,T-B,TB6,y (U) R' F2 R U2 R' F2 R
+LS-2,Hammer,H1," (U) F2 U R U R' U2 F2 R U' R'
+(U) R' F R F' R U' R' U R U R' U' R' F R F'"
+LS-2,Hammer,H2,"(U2) R' F R F' R U' R2 F R F'
+F R U R' F U' F2 U' F"
+LS-2,Hammer,H3,"(U2) R' U' R U' R2 U2 F R F'
+R U2 R2 F R U R U' R' F'
+(U') R U R' U' R U2 R2 F R F'"
+LS-2,Hammer,H4,(U') R U R' U R' F R F' R U' R'
+LS-2,Hammer,H5,R U2 R2 F R F' R' F R F'
+LS-2,Hammer,H6,"(U') R U2 R' U R2 U' R' F R' F'
+y' F R2 F' R' U2 R U' y R U' R'
+R2 F' U' F U' F R2 F' R'"
+LS-2,Spaceship,SS1,"(U2) F' U F R' F R F' R U2 R'
+y' (U) R2 U R' U2 R U' F R F' R
+y' (U) R2 U R' U' F R' F' R U' R2"
+LS-2,Spaceship,SS2,"R U R' U R U2 R' F R' F' R
+y R' F2 R U R' F R2 U' R' F"
+LS-2,Spaceship,SS3,"(U') R U2 R' U R U' R'
+R U R' U2 R U2 R'"
+LS-2,Spaceship,SS4,"(U') R U' R2 F R2 U R' F' R U' R' F'
+y' (U2) R2 U' R2 U' R' U2 R2"
+LS-2,Spaceship,SS5,(U') R F R F' U R'
+LS-2,Spaceship,SS6,"y R U' R' F R' F' R2 U' R' F
+R U' R' F2 R F2 R' F2 R'
+F R' F' R F' R U' R' F2"
+LS-2,Stollery-A,SA1," R U R' F' U' F
+y' F R F' R' U' R"
+LS-2,Stollery-A,SA2," (U) R U R' U' R U R2 F R F'
+(U2) R' F R F' R U' R' U R U' R'"
+LS-2,Stollery-A,SA3,F' R U' R' F2
+LS-2,Stollery-A,SA4,F R F' R U R2
+LS-2,Stollery-A,SA5,"R' F R F' R U R' U2 R U2 R'
+(U') R F R' F' R U R U' R' U2 R'
+(U2) R' U R F' U F U2 R' "
+LS-2,Stollery-A,SA6,"y R U' R' F R' F' R U' R' F R
+(U') R U2 R2 F2 R F2 R' F2 R"
+LS-2,Stollery-B,SB1,"(U') R' U R2 U R2 U' F R F'
+(U) R U R2 F' U' F R' U R"
+LS-2,Stollery-B,SB2,"(U) F R F' R' U' R2 U R2
+R2 U R F R' F' R2
+R F' U' R' U' R U F"
+LS-2,Stollery-B,SB3,"y' R' U R2 U2 R' U2 R'
+y'  (U) R U' R' U' R' U R'
+y R' F R U' R' F' R U' R' F R"
+LS-2,Stollery-B,SB4,(U') F' R F2 R F2 R' F
+LS-2,Stollery-B,SB5,"R2 U R2 F R F' R' U' R
+R2 F' U F R2 U R' U' R
+R2 F' R U R U' R' F R2"
+LS-2,Stollery-B,SB6,"(U2) F2 R2 U2 R' U R' F U' R'
+R2 U2 R2 F2 R U R' F U' R'
+R U' R' U F' R U' R' F2"
+LS-2,Stollery-C,SC1,"(U') R2 U R' U' R' F R F' U R'
+(U) R U' R' U' R U' F R F' U R'
+(U2) F R F' R' U R2 U R2"
+LS-2,Stollery-C,SC2,(U2) F' U F U' R U' R'
+LS-2,Stollery-C,SC3,"(U') F2 R' F2 R U2 R' F2 R
+y' R' U R U' R' F R' F' R2"
+LS-2,Stollery-C,SC4,"F R' F' R2 U R2 F R F'
+R U2 R2 F R2 U R' F' R U' R' F'"
+LS-2,Stollery-C,SC5,R U R' U R U' R'
+LS-2,Stollery-C,SC6,"(U) F R' F' R U' R U R'
+R U' F R F' U R'"
+LS-2,Two-Face,TF1,"y R' F2 R U' R' F R2 U' R' F 
+(U2) F' U' F U R U' R2 F R F'"
+LS-2,Two-Face,TF2,"(U') R U R' U R' F R F' U R U2 R'
+(U) R' F R F' R U R2 F R F' R U2 R'
+(U2) R U2 R' U R U' R' U' F R' F' R "
+LS-2,Two-Face,TF3,(U) R U R2 F R F' U R U2 R' 
+LS-2,Two-Face,TF4,(U2) R U2 R' U' R U R'
+LS-2,Two-Face,TF5,"R2 F2 U' R U R' U F2 R2
+F R' F' R2 U2 F R2 F' U R'"
+LS-2,Two-Face,TF6,"(U') F R F' R U R' U R'
+y' (U2) R' U' R' F R F' U2 R"
+LS-2,Turtle,T1," y (U) R U' R' F U2 R' F R
+R U R' y' R' U R U R' U R"
+LS-2,Turtle,T2,"y R U2 R' U2 R' F R U2 F'
+(U) R U' F2 R F2 R' F2"
+LS-2,Turtle,T3," y (U) R' F R U2 R' F R U' R' F R
+y' (U') R2 U2 R' U2 R2 U R' U R
+(U) R U2 R U R' F R' F' R2"
+LS-2,Turtle,T4,"F R' F' R2 U R' U R U' R'
+(U') F' U2 F R' U2 R U2 R"
+LS-2,Turtle,T5,"(U) R U2 R' U' R U R2 F R F'
+F R' F' R2 U' F R F' U R'
+(U) F' U' R' F R2 U' R' F2"
+LS-2,Turtle,T6,"R2 U' R U' R' U2 R U' R2
+(U) R U R' U' F' R U' R'  F2
+y' (U) R2 U2 R' F R F' U R'"
+LS-2,Gun-A,GA1,R U R' U R2 U' R' F R' F'
+LS-2,Gun-A,GA2,"(U') R U R' F' U' F R U R'
+(U2) R' F R F' U' R U' R' U R U' R'
+(U) R F R' F' R2 U' R' U R"
+LS-2,Gun-A,GA3,(U) R' F R F' R U' R'
+LS-2,Gun-A,GA4,"(U2) F' U F U2 R' F R F'
+y (U2) R' F R U2 F' R U R'"
+LS-2,Gun-A,GA5,(U') R U2 R2 F R F'
+LS-2,Gun-A,GA5,(U2) R2 U' R2 U R' U R' U R2
+LS-2,Gun-B,GB1,"R U R' U' R U' R' U R' F R F' 
+F R2 F' U' R' U R2 U R2"
+LS-2,Gun-B,GB2,"(U') F2 R U R U2 R U2 R2 F
+ y (U) R' F' R U R U' R' F U2 R' F R"
+LS-2,Gun-B,GB3,"R U R' U2 F2 R U R' F 
+(U') R U' R' U R' F R F' R' F R F'"
+LS-2,Gun-B,GB4,y' (U') R U' R2 U R2 U R'
+LS-2,Gun-B,GB5,(U) R' F' R U' F R' F2 R
+LS-2,Gun-B,GB6,"(U2) R2 U2 R U2 R' F R F' R'
+R U' R' y' R U R2 U' R2 U' R"
+LS-3,Hammer,H1,"(U) R' F2 R F' R U R2 F' R F'
+R U' R2 F R U R' F R U' F'
+(U) R' F R F' R U' R2 F R F' R U R'
+R U' R2 F R U R' U' R' F' U R"
+LS-3,Hammer,H2,y (U2) R U' R' F R' F R2 U' R' F
+LS-3,Hammer,H3,"(U) R' F R F' R U R' U2 R' F R F'
+(U) R U' R' U2 R U2 R' U2 R U2 R'"
+LS-3,Hammer,H4," y (U) R' F' R U' R U' R' F R' F R
+R' F R F' U2 R2 U R2 U' R2"
+LS-3,Hammer,H5,"F R F' R U' R' U2 R2 
+ (U) R' F R F' U2 R U' R' U2 R U' R'
+(U) R' F R F' R U' R2 F' R U' R' F2 R
+y R' F2 R2 U' R' F R U' R' F"
+LS-3,Hammer,H6,R U2 R' U R' F R F' U R U' R'
+LS-3,Spaceship,SS1,(U') R2 U' R' U2 R U' F R F' R
+LS-3,Spaceship,SS2,R U2 R' U' R U' R2 F R F'
+LS-3,Spaceship,SS3, y (U) R' F2 R U' R' F R
+LS-3,Spaceship,SS4,"(U2) R U R' U R U R' U' R U R' 
+(U2) R U' R' U R U' R' U R U R'
+(U2) R2 U R2 U R U2 R2"
+LS-3,Spaceship,SS5,(U) F' R' F' R U' F
+LS-3,Spaceship,SS6,R' F R F' R U R2 F R F'
+LS-3,Stollery-A,SA1,"R' F R F' R U R' F' U' F
+(U) R2 U' R2 F R F' R U' R' U' R
+y' (U) R' F R F' U' R' U' R2
+y' R' U' R' U2 F R F' U R'"
+LS-3,Stollery-A,SA2,"y' (U2) R' U R' F R F' R
+(U2) R U' R' U F' U F
+R U' R2 F R F' U' R U2 R'"
+LS-3,Stollery-A,SA3,"F' U R' F' R U' F
+ R U R' U' R U' R' U2 R U' R' 
+R U R' U' R U2 R' U' R U2 R'"
+LS-3,Stollery-A,SA4,"y' R' U' R U' R' U R
+y' (U) R U2 R' U2 R'"
+LS-3,Stollery-A,SA5,"(U) R U' R2 F' R U' F R' F2 R
+(U) F2 R U R' U' R U' R' F2"
+LS-3,Stollery-A,SA6,R U' R' U R U R2 F R F'
+LS-3,Stollery-B,SB1,(U') R U' R' U R' F R F' U R U' R'
+LS-3,Stollery-B,SB2,"R U' R U R' U' R' F R F' U R'
+(U) R2 F R2 F' R' U' R
+(U') R2 U2 R U2 R F R F'
+(U)  R2 U2 R' U2 R F R F'"
+LS-3,Stollery-B,SB3,"R2 U R2 U2 R' U R' F R F' R
+R' U R U' R U' R2 F R F' R"
+LS-3,Stollery-B,SB4,"(U) R U2 R2 F' R U' F R' F2 R
+(U') R' F R F' R' F2 R F' R' F2 R
+(U) R U R' U R U' R2 F R F' U2 R U R'"
+LS-3,Stollery-B,SB5,R U' R' U R U' F R F' U R'
+LS-3,Stollery-B,SB6,(U') R' U R' U R U' R
+LS-3,Stollery-C,SC1,"(U2) R F R' F' U' R'
+F' U' F R U R' 
+(U') R' F R F' U' R U2 R'"
+LS-3,Stollery-C,SC2,F2 R U' R' F2 U2 R' F R
+LS-3,Stollery-C,SC3,"R' F R F' R U R' U R U' R'
+(U2) R U' R' U R' U' F R F' U R"
+LS-3,Stollery-C,SC4,"R U' R' U2 R' F R F' R U' R' 
+(U) R2 U R' F R' F' R2"
+LS-3,Stollery-C,SC5,(U') F' R U' R' F2 R U R'
+LS-3,Stollery-C,SC6,R U R2 F R F'
+LS-3,Two-Face,TF1,R U2 R' U R U' R2 F R F'
+LS-3,Two-Face,TF2,"(U) F R' F' R U' R' F R F' R U R' U' R U R'
+(U2) R F R' F' R U' R' F R' F'
+(U') F R F' R U R' U' R' U' R U' R'"
+LS-3,Two-Face,TF3,"(U) R U R2 F R F' R U' R' 
+R' U F R F' U2 R "
+LS-3,Two-Face,TF4,"y' (U2) R' U2 R U R' U' R
+(U2) R2 U R U' R' F R F' R'"
+LS-3,Two-Face,TF5,"(U') R U2 R' U2 F2 R U R' F
+R U2 R U' R' F' U2 F2 R F'"
+LS-3,Two-Face,TF6," (U2) F U R U' R' F' R U' R' 
+(U) R' F' U' F R' U R"
+LS-3,Turtle,T1,(U') R' F R F' U2 R U' R'
+LS-3,Turtle,T2,"y' (U') R' U R' U' F R F' R U R2
+(U') R U' R' F' U' F U' R U2 R'
+y R' U' R U' R' U2 R F' R U R'"
+LS-3,Turtle,T3,(U') R U' R' U2 R U' R' U R U' R'
+LS-3,Turtle,T4,R' U R2 U' R2 F R F' U2 R 
+LS-3,Turtle,T5,(U2) R U' R2 F R F' U2 R U R'
+LS-3,Turtle,T6,"(U) R' F R F' R U R' U' R U' R'
+(U') R2 U R2 U' R' F R F' U R'
+(U') R U' R2 F R F' U2 R U2 R'"
+LS-3,Gun-A,GA1,(U) R U' R2 F R F' U R U2 R' 
+LS-3,Gun-A,GA2,"(U') R U R' U' R' F R F' U2 R U' R'
+ y' (U2) F R' F' U2 R U2 R U2 R'"
+LS-3,Gun-A,GA3,"F R' F' R U' R U2 R2 F R F'
+ (U') R U' F R F' U2 R2 F R F' "
+LS-3,Gun-A,GA4,(U') R' U2 R U R' F R F' U R
+LS-3,Gun-A,GA5,F R' F' R U R' F R F' R U' R'
+LS-3,Gun-A,GA5,"(U) R' U R2 U' R2 U' R
+(U) R2 U' R' U2 R U R' U' R
+R U R' U2 R U R' U' R U R'"
+LS-3,Gun-B,GB1,"(U) R2 U' R' U2 R U' F R2 F'
+(U) R U R' U' R' F R F' R U R2 F R F'"
+LS-3,Gun-B,GB2,"(U2) R' F' R U R U' R' U2 F
+y (U2) F' R U R' U' R' F' R U R' F' R
+(U2) F' U F2 R F' R U R' U R'"
+LS-3,Gun-B,GB3,"R2 U2 R' U' R U' R2
+y (U') L F' L' F L' U L"
+LS-3,Gun-B,GB4,(U) F' U' F2 R F' R U R2
+LS-3,Gun-B,GB5,y (U) R' F2 R2 U' R' F
+LS-3,Gun-B,GB6,(U2) R U' R' U2 F R' F' R
+LS-4,Sune-A,SA1,"(U2) F R F' R U R2 U' R U' R' 
+(U') R U R2 F R F' U2 R' F R F'
+R2 F R F' U R U2 R' U R'
+F R U2 R' U R U' R' F "
+LS-4,Sune-A,SA2,"R U2 R2 F2 R U2 R U' R' F
+y (U2) R' F' R2 U R U' R' F R' F'
+y2 (U2) x U' R' F2 R U' R' U' R U R' F'"
+LS-4,Sune-A,SA3,R U R' F R' F' R
+LS-4,Sune-A,SA4,(U) R' F2 R F' U R' F R
+LS-4,Sune-A,SA5,R U' R' U R U2 R'
+LS-4,Sune-A,SA6,"R' F R F' U R U2 R' U2 R U' R'
+(U') R U2 R' F R' F' R2 U' R' F R' F' R"
+LS-4,Sune-B,SB1,"y' (U2) R2 F R F' U R U2 R' U R
+(U2) R' U2 R U2 R2 F R F' U2 R'"
+LS-4,Sune-B,SB2,"y (U2) F' R U' R' U' R U' R'
+y' (U') R' U' R U R2 F R F' R"
+LS-4,Sune-B,SB3,"(U') R F R' F' R U2 R U2 R2
+(U2) R' F R F' U2 R' F R F' R U R'"
+LS-4,Sune-B,SB4,"y R2 F' R U R' F R2 U R' U' R
+R' U R U2 R' U R' U R' U' R"
+LS-4,Sune-B,SB5,"y' (U2) R U' R2 U' R2 U R'
+(U') R U' R' U R U R' U' R' F R F'"
+LS-4,Sune-B,SB6,"y R U' R' F U2 R' F' R
+(U') R U' R' U' R' F' R U R U' R' F
+R' F R F' R' U2 R' U2 F R F'
+y R' U' F R F' R U' R U2 R'"
+LS-4,Sune-C,SC1,"(U') F R' F' R U' R U R' U R U' R'
+(U') F R' F' R U2 R' U2 R U2 R"
+LS-4,Sune-C,SC2,"R U' R' U R U' R' U' R' F R F'
+y F U2 R' F' R U R U' R'"
+LS-4,Sune-C,SC3,R U' R U' R' F R' F'
+LS-4,Sune-C,SC4,"F R' F' R U' R U2 R' F R' F' R
+y' (U) R' F' R U' R' F2 U' R U R' U2 R"
+LS-4,Sune-C,SC5,"F R U2 R2 F R
+F R' F' R2 U2 R'"
+LS-4,Sune-C,SC6,"(U2) R U R2 F R F' R' F R F'
+(U2) R' U2 R U2 R' U R U' R' U R'"
+LS-4,Pi-A,PA1,"y (U) R' F' R U2 F' R U R'
+(U) F' U' F U2 R' F R F'"
+LS-4,Pi-A,PA2,"(U2) R' F R F' R U2 R' U' R U' R'
+y (U2) F' R U R2 F' R U' R' F2 R"
+LS-4,Pi-A,PA3,"y (U2) F' R U' R' U2 R' F R F'
+(U') F' R U2 R' U' R U' R' F R U' R'"
+LS-4,Pi-A,PA4,"(U') R U' R2 U' R U' R' U2 R
+(U2) R U R' U2 R' F R F' R' F R F'
+(U2) F R U' R2 F R F' R' F R
+y' (U') F' R U2 R U2 R' F2 R F'
+F R' F' R F R' F' R2 U2 R'"
+LS-4,Pi-A,PA5,"(U2) R' F' R U R' F2 R F2
+(U') R U' R' U2 R' F R F' R U R'"
+LS-4,Pi-A,PA6,"(U2) R2 F R F' R U' R' U2 R'
+y' (U') R U R' U' R U2 R U2 R2
+(U') F' R U2 R' U2 R' F R2 U' R'
+U y R' F' R U R' F' R U2 R' F' R"
+LS-4,Pi-B,PB1,"(U) R U R' U2 R U2 R' F R' F' R
+R U2 R' U R U' R' F R' F' R"
+LS-4,Pi-B,PB2,"y (U2) F' R U R2 U' R U' R' U2 R
+(U) F2 R F2 R' F2 U R'"
+LS-4,Pi-B,PB3,"y (U2) F' R U R' U2 R' F R F' R U R'
+y' R' U2 R U2 R' U2 R U2 R' U' R
+(U) F R U R' U' R U2 R2 F R
+y F U' R U2 R' U' R U R' F'
+y' (U2) R U2 R' U2 R U' R U R2"
+LS-4,Pi-B,PB4,"y' (U2) R' U2 R' F R F' R U' R' U2 R
+(U2) F R U R U' R' F' R2 U2 R
+F R' F' R2 U R' F R' F' R U"
+LS-4,Pi-B,PB5,F R' F' R2 U' R' U R U2 R'
+LS-4,Pi-B,PB6,"(U) R U2 R' U2 R U' R'
+y (U') F R U' R' U R U' R' F'"
+LS-4,U,U1,(U2) F R' F' R2 U' R' U R U' R'
+LS-4,U,U2,(U') R U' R' U R' F R F' R U R'
+LS-4,U,U3,y' (U2) R' U' R U' R' F R F' R U R'
+LS-4,U,U4,"(U') R U R' U' R U' R'
+(U2) R' U2 R' U2 R"
+LS-4,U,U5,"(U2) R2 F R U R' U' R' F' R2
+y' R' F R F' R U' R U2 R'
+y (U2) F U R U R' U' R U' R' U F'"
+LS-4,U,U6,y' R U' R U R' U R'
+LS-4,L,L1,(U) R U' R' U R' F R F'
+LS-4,L,L2,"(U2) F R' F' R2 U' R2 F R F'
+(U) R' F R' F' R U2 R' U' R
+R U' R' U R' F R F' R U2 R'"
+LS-4,L,L3,"(U') R2 F R F' R' U' R2
+(U2) F' R U R U' R' F R'"
+LS-4,L,L4,"y' (U2) R' U' R U R' F' R U R U' R' F
+y' (U2) R' F R' F' R U R U' R' U' R"
+LS-4,L,L5,y R2 F R U' R
+LS-4,L,L6,"y2 R B2 U' R' F R' F' R
+R U2 R' U2 R U' R' F R' F' R"
+LS-4,T,T1,y' (U2) R2 F R F' R U' F R F'
+LS-4,T,T2,(U2) R2 F' R U R' U' R' F R2
+LS-4,T,T3,"y' (U) F R F' U R' U' R
+(U2) R U' R' U R' F R F' R U' R'
+R U2 R' F R F' R U R' U' R'"
+LS-4,T,T4,R U' R' U' R' F R F'
+LS-4,T,T5,"(U') R2 U' R' F R' F'
+y' (U2) R' U' F' R U' R' F2 R"
+LS-4,T,T6,y' (U) R2 F R F' R U R' U' R
+LS-4,H,H1,"y (U2) R' F' R U' R' F R F' R U R'
+(U2) R2 U2 R U R' U R U2 R' U' R"
+LS-4,H,H2,"y F U' R U' R' F'
+R' U2 R' F R U R' U' R' F'"
+LS-4,H,H3,"y (U2) R' F' R U R' U' R U' R' U2 R
+y (U) R' F R U R' F' R U R' F' R
+R U R2 F R F' R U R' U' R U R'"
+LS-4,H,H4,(U2) R U R' U' R U' R2 F R F'
+LS-4,H,H5,"y (U) F' R U' R' F U2 R' F R F'
+y (U2) F' R U' R2 F R F' R U2 R' 
+y' (U) R2 F R F' R U R' U R U' R' U2 R
+(U) R U R' U' R U' R U' R' F R' F'
+(U2) R U' R2 F R F' R U R2 F R F'"
+LS-4,H,H6,"y' (U') R U R' U R' U2 R' F R F'
+y' R' F2 R U R' U2 F R"
+LS-5,Hammer-A,HA1,"R' F R2 U2 R' U R U' R' F
+R U2 R2 F' R U R U' R' F
+y' (U') R U2 R' U2 R' F R' F'"
+LS-5,Hammer-A,HA2,"R' F R F' R U R' F R' F' R
+y (U2) R' F R2 U' R' F R' F2 R"
+LS-5,Hammer-A,HA3,R' F R F' R U' R' U R U2 R'
+LS-5,Hammer-A,HA4,"(U2) F' R U' R' F2 R U' R'
+(U2) R U2 R' U' R2 U R2 U' R2"
+LS-5,Hammer-A,HA5,"F2 R U2 R' U2 R' F2 R
+R' F2 R U2 R U2 R' F2
+R2 U R2 U' R2 U R' F R F'
+y R2 U' F R2 U' R' U R' U R2
+y' (U') R' U R' U R' U2 R U' R2"
+LS-5,Hammer-A,HA6,"F' R U2 R' U2 R' F R
+F' R U R' U' R' F R2 U R'
+y R' U R2 U' R2 U' R F
+y R2 U' R' U R' U' R U R2 F"
+LS-5,Hammer-B,HB1,"(U2) R U R2 F R F' U R U' R'
+(U) F R' F' R U R U R2 F R F'"
+LS-5,Hammer-B,HB2,"(U') R U' R' F R' F' R U2 R U2 R'
+(U) R' F2 R F' R U' R' F R' F2 R"
+LS-5,Hammer-B,HB3,R U2 R'
+LS-5,Hammer-B,HB4,"y' (U2) R' U' R2 U R' U' R' F R F'
+(U') F U2 R' F' R U' F2
+(U2) R' F R F' R U' R' F R' F' R"
+LS-5,Hammer-B,HB5,(U') R U2 R' F R' F' R
+LS-5,Hammer-B,HB6,"y R' F R F' R U R' U2 R' F R
+R2 U2 R' U R' U R' F R F' R
+y R' U' F R F' R U' R U2 R'"
+LS-5,Spaceship-A,SA1,"(U2) R' U' R U R' F R F' R' U' R2
+(U2) R' U2 R' U2 F R F' R U R'
+(U') R U R2 F2 R F' R' F2 R"
+LS-5,Spaceship-A,SA2," R' F2 R U' R U2 R' F
+F' R U2 R' U R' F2 R
+F R U2 R2 F2 R F'
+(U) F R' F' R2 U2 R2 F R F'"
+LS-5,Spaceship-A,SA3,R' F R F' R U2 R'
+LS-5,Spaceship-A,SA4,"(U') F2 R U2 R U' R' F R'
+R U2 R' F R' F' R U R U' R'
+(U2) R' U2 R U2 R U2 R' F R F'"
+LS-5,Spaceship-A,SA5,"y' (U') R' U' R U' R' U' R
+y' (U') R' U R U' R' U' R"
+LS-5,Spaceship-A,SA6,"(U') F' R U2 R' F R U2 R' F
+(U') R U R' F2 R U R' F
+y R2 F R2 U R' U' R U' R' U' R"
+LS-5,Spaceship-B,SB1,"R U R' U' F R' F' R2 U' R'
+(U') F' U F R U R' U' R U' R'
+(U') R2 U R2 U' R2 U' R' F R F'"
+LS-5,Spaceship-B,SB2,(U2) R' F' R U2 R U2 R' F
+LS-5,Spaceship-B,SB3,(U) R U R' U R' F R F'
+LS-5,Spaceship-B,SB4,(U) R U2 R' U' F2 R U R' F
+LS-5,Spaceship-B,SB5,"(U) R' F R F' U' F R' F' R
+y (U) F' R U R' U' R U' R' F"
+LS-5,Spaceship-B,SB6,"y' R2 U' R U R2
+y' (U2) R' U R U R' U' R"
+LS-5,Stollery,S1," y' (U2) R2 F R F' R U2 R' U R
+y (U2) R2 F R U' R U2 R' F R 
+y' R' U' R U2 R' F R' F' R2"
+LS-5,Stollery,S2,"F R' F' R U2 R' F R F'
+y' R U R' U' R' F R2 F'
+(U2) R' F2 R F2 R' F2 R"
+LS-5,Stollery,S3,"(U) R' F2 R F' R' F2 R
+y' (U') F R F' U2 R' U' R"
+LS-5,Stollery,S4,"(U) F2 R U R' F U' R U2 R'
+(U2) R U2 R' U F' R U' R' F2
+y' (U) R2 F R F' R U' F R2 F'"
+LS-5,Stollery,S5,"(U2) R' U R' U' R U' F R F'
+y F R' F2 R F2 R' F2 R F' 
+(U) R' U R' F R F' R U' R"
+LS-5,Stollery,S6,"F' U F U2 R U' R'
+y' R' U R U2 F R' F'
+y F U2 R U R' U' F'
+(U') R' F2 R F R' F2 R"
+LS-5,Pinwheel,P1,"y' (U2) R U' R' F U2 R2 F R2
+y' (U2) R U' R' F R2 F' R2
+y (U2) R' F' R2 U' R' F R' F' R"
+LS-5,Pinwheel,P2,"(U) R U' R2 F2 R F' U R' F R
+y' (U') R' F R' F' R U2 R U R' U' R
+ (U) F R F' R U R2 U2 R U' R'
+y' (U') F R2 F' R U2 R U2 R'
+y' (U') R' F R' F' R U R' U' R U R2"
+LS-5,Pinwheel,P3,"y (U2) R' F' R2 U R' U R U2 R'
+(U) F R' F' U2 R U2 R
+y (U) R U' R' U2 F U2 F"
+LS-5,Pinwheel,P4,"y' (U) R' F R' F' R2 U R' U' R
+y (U) R' U R' F' R2 U R' F' R"
+LS-5,Pinwheel,P5,"y' R' U R U' F R2 F'
+y (U2) R' F R U2 R U' R' F
+F' U F U' R U2 R'"
+LS-5,Pinwheel,P6,"(U) R2 U2 R' U2 R' U R'
+(U') R2 U2 R U2 R' U R'
+(U') R U' R' U' R U R' U R U2 R'
+(U) R U2 R' U2 R U R' U' R U' R'"
+LS-5,Turtle-A,TA1,"y' F R F' R U2 R U2 R'
+(U) F' R U R' U' R U2 R2 F' R
+y' (U') R U' R' U R' F R' F' R U R'"
+LS-5,Turtle-A,TA2,"y' R' U' R2 U' R' F R' F' R
+y' R' U' R U' R' U' F R' F' R2
+R U2 R' U' R U' R' F R' F' R"
+LS-5,Turtle-A,TA3,"(U2) R F' R U R' U2 R' F2 
+F R' F' R U2 R' U2 R' U2 R
+(U2) R' U' R2 F R F' R U' R' U2 R"
+LS-5,Turtle-A,TA4,"y (U') F' R U R' U R U' R' F 
+y' (U2) R' F R F' R U2 R U' R'
+y R' F R F' R U R' U R' F R"
+LS-5,Turtle-A,TA5,"(U') R U R2 U' R2 U' R2 U2 R
+y' (U2) R' U' F2 R U2 R U' R' F
+R U2 R2 F2 R U R' F R
+(U2) R' U R' U' R U R' U2 R "
+LS-5,Turtle-A,TA6,"y' (U') R U' R U2 R' U R'
+y' (U') R2 U R' U2 R U' R2"
+LS-5,Turtle-B,TB1,"(U2) R' F R2 U' R' F' R' F R
+R U2 R' U2 R U2 R' U2 R' F R F'
+F U2 R2 F R U2 R' U R"
+LS-5,Turtle-B,TB2,"y R' U2 F R U2 R' F U' R
+R' F2 R F' U R' F2 R F'
+y' (U) F R U' R2 F R F' R U2 F'"
+LS-5,Turtle-B,TB3,"R' F' U' F U' R U2 R
+ y (U2) R U2 R' U2 R U2 R' F R U R'
+(U) R U2 R' U' R U R' F R' F' R"
+LS-5,Turtle-B,TB4,"R' U2 R U' R' U R U' R
+(U) R U R' U R' U2 R' U2 R
+(U') R' U' R U2 R' U2 R U' R"
+LS-5,Turtle-B,TB5,"R U2 R' U2 R' F R F' R U R' 
+(U) R U2 R2 F2 R F' U R' F R"
+LS-5,Turtle-B,TB6,"F R' F' R U' R U' R'
+(U') R U' F R F' U' R'"
+LS-5,Pinwheel Poser,PP1," y' R2 F R2 F' R U R' 
+y' (U') R' U R U R2 F R F' R
+y (U') R' F R F' R U R2 F R
+y' R' F R F' R U R' F R F'"
+LS-5,Pinwheel Poser,PP2,"y' (U2) R U2 R' U2 R' F R2 F'
+y' (U) R2 U2 R U R' U' F R F' U R'"
+LS-5,Pinwheel Poser,PP3,"y' (U) F R2 F' U R' U' R
+(U) R U2 R' U F' U' F
+y F' R U R' U2 R' F' R
+(U) R U2 R2 F R F' U' R U R'"
+LS-5,Pinwheel Poser,PP4,"(U') R U R' U' R U R' U' R U' R'
+y' R U2 R' U' R U' R' F R F'
+(U') R U' R U2 R' U2 R2
+R' F' R U' R' F2 R2 U R'"
+LS-5,Pinwheel Poser,PP5,"R' U2 R' U2 F R F'
+y F' U2 F' U2 R U R'
+y' (U) R U2 R' U' R2 U R' U2 R'"
+LS-5,Pinwheel Poser,PP6,"y' R' U R U' R2 F R F' R
+y R' F R U' R2 F R U' R"
+LS-6,Hammer,H1,"y' (U2) R U' R2 U' R F R' F' R
+(U') R U' R' F R F' U' R' U' R
+(U2) R U2 R' U2 R' F R F' R U' R'
+y' (U) F R' F' R U R U' R2 U' R"
+LS-6,Hammer,H2,"y' (U2) R' U2 R U' R' U2 R
+y' (U) R' U' R U2 R' U' R"
+LS-6,Hammer,H3,"y R F' U R' F R2 U2 F
+y' R U2 R' U2 R' U F R F'
+y' R U' R U' F U2 R2 F
+y (U2) R' F' R2 U2 R' U2 R' F R F'"
+LS-6,Hammer,H4,"y (U2) F R2 U' R' F R' F2
+R U2 R2 F' R U' R' F2 R
+y' (U) F R F' U' R2 F R F' R
+R' F R2 U2 R' U' R' F2 R"
+LS-6,Hammer,H5," R U2 R2 F R F' R U R'
+y (U2) R F' R U R2 U2 R U R'"
+LS-6,Hammer,H6,(U2) R' F R F'
+LS-6,Spaceship,SS1,"y' (U2) R2 F R F' R U R' U2 R
+y (U) F' R U R' U2 R' F R
+y (U) F' U' R' F R2 U R' "
+LS-6,Spaceship,SS2,"y R2 F2 R F' R U R' U2 R
+(U) F' U F U2 R U' R2 F R F'"
+LS-6,Spaceship,SS3,y (U) R' F R F' R U R2 F' R
+LS-6,Spaceship,SS4,"y (U2) R' F R F' R' F2 R2 U' R'
+y R' F R F' R U' R' F R U2 R'
+y' (U2) R' U R U R2 F R F' U R
+y' R' F R F' R U R' U2 R' U2 R 
+y' (U) R U' R' U' F R' F' R U' R'"
+LS-6,Spaceship,SS5,"y (U2) R U2 R' U' R U' R2 F2 R
+y' F2 R U R' F R U R2 
+y F2 R U R' U2 F' R U' R'"
+LS-6,Spaceship,SS6,"y' (U') R' U2 R F R' F'
+y' (U') R' F' U' F R
+y (U') F R U' R' F'
+R' F R F' U' R U' R'"
+LS-6,Two-Face,TF1,"y' F R F' R U R U' R'
+(U') R' F R F' U R U R'
+y' F R F' U' R' U R"
+LS-6,Two-Face,TF2,y' (U2) R' U' R
+LS-6,Two-Face,TF3,"(U2) R U' R' F R F' R U R2
+y' R' U2 R' F R F' R U R' U R
+y (U2) F' R U2 R' U R U2 R'"
+LS-6,Two-Face,TF4,"R' F2 R2 U R' F R' F2 R
+y' R' U R' F R F' R U2 F R' F'"
+LS-6,Two-Face,TF5,"R' U' R2 U' R' U2 F R F'
+y' R U' R' F R' F2 U' F R
+F R' F' U2 R' U2 F R F'
+y R U' R' U2 F' U2 R U R'"
+LS-6,Two-Face,TF6,"(U2) R U' R' F' R U' R' F2
+y (U2) R2 F2 R U' R' F2 R2
+y (U) R2 F' R U R U' R2 F R2"
+LS-6,Turtle,T1,(U') R U R' U2 R' F R F'
+LS-6,Turtle,T2,y' R' F' R U R' U2 R' F2 R2
+LS-6,Turtle,T3,(U') R U' R2 F R F' R U R'
+LS-6,Turtle,T4,"y (U) F' R U' R' F R U2 R'
+y' (U2) R' U2 R' F R F' U R"
+LS-6,Turtle,T5,"(U) R U' R' U2 R U' R' 
+(U) R U2 R' U' R U2 R' "
+LS-6,Turtle,T6,"y R2 F R U2 R' F R F' U R
+(U) F U2 R2 F U' R U' R
+(U2) F' R U R' U2 R' F2 R2 U' R'
+y (U) R U2 R' U' R U R' F R U2 R'"
+LS-6,Pinwheel-Poser-A,PPA1,(U) R U2 R' U R' F R F'
+LS-6,Pinwheel-Poser-A,PPA2,"R U' R2 F R F' U R U R'
+y' R' U2 R U R' U2 R' F R F' R
+y' R U' R' F R' F' R2 U R' U' R'"
+LS-6,Pinwheel-Poser-A,PPA3,"y' F R' F' U' R' U' R
+y' F R' F' R U R' U' R'
+y F R U R' U2 F'
+y' F U R U' R2 F'"
+LS-6,Pinwheel-Poser-A,PPA4,"F R U2 R2 F' R U R' F R
+(U) F' U F U' R U' R2 F R F'
+y' R' F U2 R2 F U' R U' R2"
+LS-6,Pinwheel-Poser-A,PPA5,"y (U2) R' U' R U' R' U2 F2 R
+R U2 R' U' R U R' U' R' F R F'
+y' F R2 F' R U R' U' R' F R F'
+y' (U2) R' F' R U' R' F2 U2 R"
+LS-6,Pinwheel-Poser-A,PPA6,"y (U) R' U2 R U R2 F' R U R
+y' (U) F R' F' U' R2 F R F' R
+(U2) R' U R' U2 R U R' U2 R"
+LS-6,Pinwheel-Poser-B,PPB1,"y' (U) F R' F' U R' U' R
+y' (U) R' U R' F R F' U2 R"
+LS-6,Pinwheel-Poser-B,PPB2,"R' F R F' U2 R' F R F'
+R' U' R U' R' U2 F R F'"
+LS-6,Pinwheel-Poser-B,PPB3,"R U' R' U R U' R' U R U2 R'
+y' F U2 R2 F R U2 R2"
+LS-6,Pinwheel-Poser-B,PPB4,"R U' R' U R U R' F R' F' R
+(U) R U2 R' U2 R2 U' R' F R' F'
+y (U2) R F' U' R' U' R2 U R'"
+LS-6,Pinwheel-Poser-B,PPB5,"y' (U2) R2 U2 R U' R2 F R F' R'
+y' R2 U2 R' U' R2 F R F' R'
+y (U') R U R' U R U' R2 F2 R F"
+LS-6,Pinwheel-Poser-B,PPB6,"y' (U') R U2 R' U R U2 R' U R'
+y' R U R' U2 R U R' U R'
+y' (U2) R' U' F2 R U R' F R
+y' R U R' U R U2 R2 U' R"
+LS-6,Pinwheel-Poser-C,PPC1,"y' (U') R U R2 U' R' F R F'
+y' (U2) R' U2 R U F R F'
+(U2) F' U2 F U R U R'
+R U2 R' U' R' F R F' R U R'
+y (U) F' R U R' U R' F2 R"
+LS-6,Pinwheel-Poser-C,PPC2,"(U') R2 U R' U2 R' F R' F'
+y' (U2) F R' F' R2 U R' U' R U' R2
+(U2) F' R U2 R' F R U2 R' U2 F"
+LS-6,Pinwheel-Poser-C,PPC3,"y' R U' R' F R' F' R F R' F'
+y' R' U2 R U R' U' R U R' U' R
+(U) R2 U2 R' F U2 R2 F"
+LS-6,Pinwheel-Poser-C,PPC4,"R U' R' U F2 R U R' F
+R U2 R' U2 R U2 R' U' R U' R'"
+LS-6,Pinwheel-Poser-C,PPC5,"(U2) R' F R2 F' U' R' U' R
+y' F' U F U' R U R' U R'"
+LS-6,Pinwheel-Poser-C,PPC6,"y' (U) R' U' R U' F R' F'
+(U) F' U' F U' R U' R' U'
+(U') R U R2 F R F' R U2 R'"
+LS-6,Gun-A,GA1," R' U' F R F' R' U' R U2 R
+(U) F' R U' R' F2 U R' F R F'
+y' (U) R' U R U' R' U' R U' F R2 F'"
+LS-6,Gun-A,GA2,"y' (U2) R' U R U2 F R F'
+y' (U2) R' F R F' R U2 R2 U' R'
+(U2) R U2 F R F' U R'
+(U2) F' U F U2 R U R'"
+LS-6,Gun-A,GA3,"R' F2 R F' R' F2 R2 U2 R'
+y (U2) R U2 R2 F2 R F' R U2 R'"
+LS-6,Gun-A,GA4,"(U2) R' F R2 U' R' U' R U R' F'
+y R' F2 R F' R U R' F' R U R'
+y' R U' R' U R U' R U R2 U' R
+R2 U' F R' F' R2 U2 R"
+LS-6,Gun-A,GA5,(U') R U' R'
+LS-6,Gun-A,GA6,"y' R U2 R2 F R F' R U' R2 U' R'
+y (U) R U2 R' F R U2 R2 F' R
+y' R' F2 R F' R U' R' U R' F"
+LS-6,Gun-B,GB1,"y (U2) F' R U' R' F R' F' R2 U2 R'
+y (U2) F' R U' R' F R U2 R2 F R
+y' R U' R U R' U2 R U' R' F R' F'
+y' R U2 R U2 R' U F R' F'"
+LS-6,Gun-B,GB2,"(U') R' U R U2 R' F R2 F'
+(U) R U' R2 F2 R F' R' F2 R"
+LS-6,Gun-B,GB3,y' (U) R' U' R' F R F' R
+LS-6,Gun-B,GB4,"R' F R F' R' F R F' R U2 R'
+(U2) R2 U R' U R' U' R U' R2
+y' R U2 R' U2 R U R2 F R F' R'
+y (U') R F' R U R2 U2 F
+y' (U') R U' F R U2 R2 F"
+LS-6,Gun-B,GB5,"y (U2) F' R U2 R U' R' F R' F'
+y' (U') R2 U' F R' F' U R2
+y' (U') R2 U' R' U R' F R F' U' R'
+(U') F2 U' R U' R' U F2
+(U2) R' F R U2 R U' R' U2 F'"
+LS-6,Gun-B,GB6,"y' (U) R' U' R' F' R U' R' F2 R2
+y' (U) R' U2 R U' R U2 R' U2 R'"
+LS-7,Antisune-A,ASA1,"R' U R U' R2 U' F R F' R
+(U) R' F2 R U' F R U2 R' F
+R U2 R' U' F R' F' R2 U R'
+y' R2 U' R2 U R2 U' F R F'
+y' R' U R U2 R' F R' F' R U' R"
+LS-7,Antisune-A,ASA2,"F' U2 R U R' U' R' F R
+y R' F' R U R' U' F' U R"
+LS-7,Antisune-A,ASA3,y' R' U' R' F R F' R U R' U2 R
+LS-7,Antisune-A,ASA4,(U') F' R U' R' F2 U2 R U2 R'
+LS-7,Antisune-A,ASA5,"y' (U) R2 F R F' U R
+y F' R' F2 R2 U' R'"
+LS-7,Antisune-A,ASA6,"y' (U2) F' R U' R' F2 R2 U2 R'
+y' (U2) R U2 R' U2 R U' R' U R U' R
+y (U2) R' F' R2 U' R' F R U' R' F
+F2 R U' R' U2 R' F R2 U R'
+y' (U2) R U R' U' R U2 R' U2 R U' R"
+LS-7,Antisune-B,ASB1,"y' (U) R' F R F' U R U' R U R'
+(U') F R' F' R2 U2 R' U2' R U' R'"
+LS-7,Antisune-B,ASB2,"(U2) F R' F R U R' F R
+(U) R U R' F R' F' R2 U' R'
+y' (U2) R' U2 R U2 R2 F R F' R"
+LS-7,Antisune-B,ASB3,y (U2) R2 U R' U2 R' F2 R F' R'
+LS-7,Antisune-B,ASB4,"R U' R' U' R U' R' U2 R' F R F'
+y' R2 U R' U R' U R2 U' R2"
+LS-7,Antisune-B,ASB5,"(U2) R' U R2 U R2 U' R
+y' (U2) F' R U2 R U2 R' F"
+LS-7,Antisune-B,ASB6,R' F R F' U2 R U R'
+LS-7,Antisune-C,ASC1,y F' R' F2 R U' R' F R F'
+LS-7,Antisune-C,ASC2,(U) R' U2 R U2 R2 F R F' R'
+LS-7,Antisune-C,ASC3,"R2 U R' U R U2 R2
+y R' F' R F' R U R'"
+LS-7,Antisune-C,ASC4,"y (U') R U2 R' F U' R U' R'
+R' U R' U' R U2 R' F R F' U R"
+LS-7,Antisune-C,ASC5,"y' R' U R U' R' U2 R
+y' R2 U' R' U R U' R
+(U2) R2 F R F' U R U2 R2"
+LS-7,Antisune-C,ASC6,"(U) R' F R2 F' R U R' U R'
+(U) F R F' R U R' F R F' R'"
+LS-7,Pi-A,PA1,"(U') R U R' U2 F R' F' R
+R U R' U R U R' F' U F
+R U2 R' U R U R' F R' F' R"
+LS-7,Pi-A,PA2,"(U2) F R' F' R2 U R' U R U2 R'
+y (U2) F' R' F R U' R' F R2 U' R'"
+LS-7,Pi-A,PA3,"y' (U') R' U2 R U2 R2 F R F' U R
+y' R' U R' F R F' R U R' U2 R"
+LS-7,Pi-A,PA4,"R2 U2 R U R' F R' F'
+y (U2) F' R' F R2 U' R' F R U' R'
+y' (U2) R2 U R' U R U' R' U R U' R'"
+LS-7,Pi-A,PA5,(U') R U R' U' R U R' U2 R U R'
+LS-7,Pi-A,PA6,"(U2) F R' F' R2 U' R' F R' F' R
+y (U2) R U R' U' R U2 R' F2"
+LS-7,Pi-B,PB1,"(y') R' U2 R U R' F R F' R U R'
+y (U2) R' U R' F' R2 U R' F2 R
+(U') R' U R' U2 R U R' U2 F R F'"
+LS-7,Pi-B,PB2,"y (U) F U R U R' U R U' R' F'
+(U2) F R' F' R U R' U2 R U R' U R
+y2 z' (U2) F R' U' R2 U R' U R U2 R'"
+LS-7,Pi-B,PB3,"y' R2 F R F' U R U' R' U R
+(U2) R' U2 R U2 R' U R' U' R2
+y (U') F' R' F2 R2 U' R' U' R' F R"
+LS-7,Pi-B,PB4,"y' (U2) R' U' F R' F' R2 U R' U R
+y (U') F2 R U2 R' F R U' R' U R U' R'"
+LS-7,Pi-B,PB5,"y' (U') R' U' R U R' U2 R
+y (U') R' F2 R U2 R' F R"
+LS-7,Pi-B,PB6,"y' (U) R2 F R F' R U' R' U2 R
+y' (U2) R2 F' R U R' U2 R' F2
+(U') R' F R F' U R U' R' U R2 U R'"
+LS-7,U,U1,y' (U') R2 F R F' R U' R' U R
+LS-7,U,U2,"y' (U) R2 U R2 U' F R F' R'
+y (U) R' F R U' R U' R' F R' F' R"
+LS-7,U,U3,(U2) R U R' U' R U' R' F R' F' R
+LS-7,U,U4,"y' (U) R' U' R U R' U R
+y' (U2) R U2 R U2 R'"
+LS-7,U,U5,R' U R' U' R U' R
+LS-7,U,U6,"(U') R F' R2 F R2 F R'
+(U') R2 F R F' R F R' F' R2"
+LS-7,L,L1,"y' (U2) R U2 R' F R F' R U2 R'
+y (U2) F' R' F R2 U' R2 F' R F"
+LS-7,L,L2,"y (U') R' F R U' R U' R' F
+R U R' U R' U2 R U2 R"
+LS-7,L,L3,y' (U) R2 F' U' F R U R2
+LS-7,L,L4,"y' R U2 R U2 R' F R F'
+(U2) R U R' U R U R' U' R' F R F'"
+LS-7,L,L5,"(U) R2 F R F' R U' R2
+y' R' U2 F R F' R U R'"
+LS-7,L,L6,"R2 B' R' B R'
+(U) F R' F' R2 U' R'"
+LS-7,T,T1,"y' (U) R' U' R U R2 F R F' U R
+(U2) R2 U' R' U R' U' F R' F'"
+LS-7,T,T2,(U2) R' F R' F' R2 U R' U R' U' R
+LS-7,T,T3,"y' (U') R' U' R U' F R F'
+y R' U R' F' R F' R"
+LS-7,T,T4,"(U) R U' R' F' U F
+y R' F R U R U' R' F"
+LS-7,T,T5,"y R' U R' F R U' R' F2 R2
+R U R' U2 R U R' U R U2 R'"
+LS-7,T,T6,y R U2 R' U2 R U2 R' F2
+LS-7,H,H1,"(U2) R U R' U R U' R' F R' F' R
+y' (U2) R2 F R F' R' F R F' U R"
+LS-7,H,H2,"F' U R' F R F
+(U2) R' U' R' F R F' R U' R2 U2 R
+y' (U') R2 F R U R U' R' F' U R"
+LS-7,H,H3,"y' (U2) R U2 R U2 R' F R2 F'
+y (U2) R' F' R U R' F R2 U' R' F"
+LS-7,H,H4,"(U') R U' R' U' R U R' U' R U R'
+(U2) R U R2 U2 R U R' U R"
+LS-7,H,H5,"(U') F R' F R F' U2 R U' R' F
+(U') R U' R' F2 R U' R' U2 R' F R"
+LS-7,H,H6,"R U2 R' F' U2 R U' R' F2
+(U2) R U2 R' U R U' R' y U' R' F' R
+(U') R U R' U2 R U2 R' y U' R' F' R"
+LS-8,Hammer,H1,"y' (U) R' U R2 U R' U' R' F R F'
+y' (U) R' F R F' R' U R2 U R'
+(U') R U R U' R' F R' F' R U R'
+(U2) R2 F R F' R U' R2 U' R U R'"
+LS-8,Hammer,H2,(U2) F R' F' R
+LS-8,Hammer,H3,(U2) R' F2 R2 U' R' U2 R U' R' F
+LS-8,Hammer,H4,"y R' F R U2 R' F R U2 R' F R
+y R' F2 R2 U R' U R U2 R'
+y' (U2) R2 U' R' F' R U' R' F2
+y R U' R2 F2 R U R U2 R'"
+LS-8,Hammer,H5,"y R' F2 R2 U' R' F R' F' R
+y' (U2) R U R' F R F' U R U R'
+y' R' U2 R U2 R U' R' F R' F' R
+y' (U2) R U R' F R F' R' U' R U R"
+LS-8,Hammer,H6,"(U') R U R' U2 R U R'
+(U2) R U2 R' U R U2 R'"
+LS-8,Spaceship,SS1,"(U') F R' F' R U2 R U' R'
+(U') F U R U' R2 F' R"
+LS-8,Spaceship,SS2,"y (U2) R' U2 R U' R' F R' F2 R2
+y (U) R U' R' F' R U' R' F2 U' F
+y' (U2) R' F2 R U' R' U R' F2 R2"
+LS-8,Spaceship,SS3,"(U') R U' R' F R' F' R2 U R'
+(U') R2 U2 R' F R F' U2 R2
+y' (U2) R' U R U2 R' U2 R U R' U' R"
+LS-8,Spaceship,SS4,"y' (U') F R F' R' U2 R
+y (U) F R U R' F'"
+LS-8,Spaceship,SS5,"y (U) F2 R F' R U R2 F'
+y' (U2) R U R' U R U2 R' F R2 F'
+(U2) R' F2 R U R' F R2 U2 R'"
+LS-8,Spaceship,SS6,"(U2) R U' R' F R U2 R2 F R
+(U2) R U' R' F R' F' R2 U2 R'"
+LS-8,Two-Face,TF1,R U' R' U' F R' F' R
+LS-8,Two-Face,TF2,"y R U2 R' U' R U2 R' F U'
+ R2 U' R' F R' F' R U R'"
+LS-8,Two-Face,TF3,"y' (U') R U2 R U2 R' U R' U2 R
+(U2) F' U F R F' U F R2
+y (U2) R' F R F R' F R F2"
+LS-8,Two-Face,TF4,y R' F R2 U2 R' F' R U2 R'
+LS-8,Two-Face,TF5,(U2) R U R'
+LS-8,Two-Face,TF6,"y (U) F R F' R U R' U2 R' F
+y' (U) F U F' R F U' F2 U' F
+(U) L U L' F L U' L2' U' L"
+LS-8,Turtle,T1,"y (U) R' F' R U2 R U' R' F
+y (U2) R U' R2 F' R U F"
+LS-8,Turtle,T2,"y' (U2) R2 F2 R U2 R U' R' F R
+y' (U') R U2 R U2 R' U' F R F'
+(U') R U2 R' U2 F R F' R U R2"
+LS-8,Turtle,T3,y (U) R' F R2 U' R' F R' F' R
+LS-8,Turtle,T4,"y (U') R U2 R' F' R U R' F
+y' (U2) R U' R U2 R' U R' F R F'"
+LS-8,Turtle,T5,"y (U2) F R' F' R U2 R U2 R2 F R
+y (U2) F R' F' R U2 R' F' R2 U2 R'"
+LS-8,Turtle,T6,"y (U') R' F R U2 R' F R
+y' (U') R' U2 R U R' U2 R"
+LS-8,Pinwheel-Poser-A,PPA1,"y' (U) F R' F' U' R' U2 R
+y (U') R' F2 R U' R U' R' F
+y' (U) F R' F' R U R2 U' R'"
+LS-8,Pinwheel-Poser-A,PPA2,"y' (U2) R U' R U' R' U2 R U' R'
+y (U') R' U' R U' R' U2 F R"
+LS-8,Pinwheel-Poser-A,PPA3,"y' (U) R U R U' R' F R F'
+y' R' U R U F R F'"
+LS-8,Pinwheel-Poser-A,PPA4,"y' (U2) R' F R' F' R2 U' F R F'
+R U R' U R U2 R' U2 R U2 R'
+(U2) F' R U' R' F2 U' R U R'
+y (U2) R' U2 R' F2 R2 U' R' U R "
+LS-8,Pinwheel-Poser-A,PPA5,(U') R U' R' U' F R' F' R2 U R'
+LS-8,Pinwheel-Poser-A,PPA6,"y' (U') R F R' F' R2 U R' U2 R2
+y F' R' F2 R2 U R' U' R U' R'"
+LS-8,Pinwheel-Poser-B,PPB1,"y' (U') R' U R U' F R F'
+(U') F' U F U' R U R'"
+LS-8,Pinwheel-Poser-B,PPB2,y R U' R' F U2 R U' R' F
+LS-8,Pinwheel-Poser-B,PPB3,"y' (U2) F R F' R' F R F' R U R'
+y' R' U R U' R' U R U' R' U2 R
+y R' F R U' R' F R U' R' F2 R"
+LS-8,Pinwheel-Poser-B,PPB4,(U) R' F' R U' R' F R2 U2 R' F'
+LS-8,Pinwheel-Poser-B,PPB5,"(U) R' U2 R U' R' U2 R U' R
+y (U2) R' U' R' F R2 U' R' U2 R
+ R' U' R U2 R' U' R U' R"
+LS-8,Pinwheel-Poser-B,PPB6,y (U2) F' U F U R U2 R' F
+LS-8,Pinwheel-Poser-C,PPC1,(U') F R' F' R U' R U2 R'
+LS-8,Pinwheel-Poser-B,PPC2,"(U) F R F' R U2 R U' R2
+R U2 R' F2 R U' R' U2 R' F R
+y' (U2) R2 U R' U R U' R2 F R F'
+y' (U2) F R F' R U R' U' R' F R F'"
+LS-8,Pinwheel-Poser-B,PPC3,"y (U) R' F R F' R U R' U' R' F R
+R U2 R' U' R U R' U' R U R'
+y (U2) R' F' R U' R' F R2 U' R' F"
+LS-8,Pinwheel-Poser-B,PPC4,"F R' F' U R' U' R U' R
+y (U2) R2 U R U2 R' F R'
+R' F R F' R2 U R' U' R2"
+LS-8,Pinwheel-Poser-B,PPC5,"y' (U') F R F' U R' U R
+(U') R U R' U F' U F"
+LS-8,Pinwheel-Poser-B,PPC6,y' R' U2 F2 R U R' F R
+LS-8,Gun-A,GA1,"y' F R F' U' R U2 R' U2 R'
+(U') R U R2 F R F' U2 F R' F' R
+R' F' R U R' U' R U2 R' F' R2
+y' R U R2 F R F' R' U' R U2 R"
+LS-8,Gun-A,GA2,"(U2) R U' R' U2 F' U' F
+(U2) R U' F R' F' U2 R'
+y' (U) R U' R2 U2 R F R' F' R
+y' (U2) F R' F' U2 R' U' R
+y' (U2) F R2 U' R' U' R U R' F'"
+LS-8,Gun-A,GA3,"y R U2 R' F R U2 R2 F2 R
+(U') R U R' U R' U' F R F' U R
+(U2) R U2 R' F R F' R' U2 R2 U R2
+y (U) R U' R' F' R U R' F' U' F2
+y R U2 R' F R' F' R2 U2 R2 F R
+y' (U2) R' U R U2 R' U R' F R F' R"
+LS-8,Gun-A,GA4,"y' (U2) R2 U2 F R F' U R'
+y' R2 U2 R2 F R F' U R'"
+LS-8,Gun-A,GA5,y' (U) R' U R
+LS-8,Gun-A,GA5,(U') R' F2 R F' R U' R2 F2 R
+LS-8,Gun-B,GB1,"R' U R' U' F R F' R U R' U2 R
+(U) R' U' R U2 R U2 R2 F R F' R"
+LS-8,Gun-B,GB2,"(U') F R2 F' R U2 R' U' R
+y (U') R' F R2 U2 R' F R U2 R' 
+y' R U' R' U R U' R U R' F R F'
+y' (U') R2 U' R2 U R2 U2 F R F'
+(U2) x R U' R U' R' U R' U"
+LS-8,Gun-B,GB3,"y' (U) R' F R' F' R U R
+y (U) R' U R' F' R F R
+y R U R' U' R U2 R' F R U R'
+(U2) R' F' U' F R' U R"
+LS-8,Gun-B,GB4,"(U) R' U R U2 F R F' R
+y' (U2) R' U R U2 R2 U' R2 U R2"
+LS-8,Gun-B,GB5,"y (U2) R U' R' U2 R' F R U2 F
+(U) R U R2 U' F R F' U R
+(U) R2 U F' U F U' R2"
+LS-8,Gun-B,GB6,"(U') F2 R U R' F R U R'
+y (U) R2 F' R2 U R' U' R' F R2"
+LS-9,Hammer-A,HA1,"y' (U2) R2 U R' U' R U' R2 F R F'
+y R' F2 R2 U R' U' R' F R F'
+y R2 F2 R U' R' F2 R F' R
+y R U' R2 F2 R U' R' F R F'"
+LS-9,Hammer-A,HA2,"(U2) R U' R2 F R F' R U2 R'
+(U') R' U R U F R' F' R U' R'
+y (U') F2 U' R U' R' U2 F"
+LS-9,Hammer-A,HA3,"y' (U2) R U2 R U' F R' F' R'
+y' (U) R' U' R U R' F R' F' R U R
+y' (U') R U2 R U2 R' F R F' R' U2 R"
+LS-9,Hammer-A,HA4,"(U) R' U R U2 R2 F R2 F' 
+y' R' F2 R U R' F U' R
+y' (U') R U R' U R U2 R' U R' U' R
+(U) R' F R F' R' U2 R U2 R"
+LS-9,Hammer-A,HA5," y R2 F2 R U2 R' F2 R2
+y' R2 F2 R F2 R' F2 R2"
+LS-9,Hammer-A,HA6,"y F R' F' R U R U' R2 F' R
+y F R' F2 R U2 R U' R'
+y' R' U' R U' R' U' R' F R F' R
+y' R' U2 F' R U R U' R' F"
+LS-9,Hammer-B,HB1,"y' (U2) R' F R U2 R2 F R U R
+y' (U') F' R U R' U' R' F U' R
+y (U) R' F R2 U2 R' U2 R' F R F'
+y' (U2) R' F R U R' U' R' F' R2
+y (U2) R' U R' F' R2 U2 R' F R"
+LS-9,Hammer-B,HB2,"y' (U') R' F R F' R U R2 U2 R
+y R U2 R' F' R U2 R' U R' F R"
+LS-9,Hammer-B,HB3,F' U2 F
+LS-9,Hammer-B,HB4,"R U2 R' F R' F' R2 U R'
+y (U2) F R' F R F' R U R' F'
+(U2) R U R' F R F' U' R' U' R"
+LS-9,Hammer-B,HB5,y (U) R' F2 R F' R U R'
+LS-9,Hammer-B,HB6,"(U) F R' F' R2 U2 R' F R' F' R
+y F' R U' R' U R' F2 R F'
+y' R U' R' F R' F' R U R' U2 R"
+LS-9,Spaceship-A,SA1,"y' R' U' R U2 R2 F R F' R
+y' (U) R' U F' R U R U' R' F"
+LS-9,Spaceship-A,SA2,"y (U2) R U R' U2 R' F2 R F'
+y (U) R' F R2 U R' U' R' F R F'
+R U' R' U R U' R' U' F R' F' R"
+LS-9,Spaceship-A,SA3,"y (U') R' F' R U' R U' R' F
+y' R U2 R2 F R F' U2 R'"
+LS-9,Spaceship-A,SA4,"R U' R' U' R U R'
+(U2) R U' R' U' R U' R'
+R2 U R' U' R2"
+LS-9,Spaceship-A,SA5,"y (U') R' F U' R U' R' U2 F R
+y' (U) R' U' F2 R U R' F U' R"
+LS-9,Spaceship-A,SA6,"(U') F R' F' R U R' F R F'
+(U2) R U R' U R' F R F' R U R'"
+LS-9,Spaceship-B,SB1,"y' F R F' R U R' U R' U2 R'
+y (U') R U R' F' R' F' R2 U R'
+F' U' R U' R' F2 R U' R'
+y (U2) F R U R' U' R U' R' U F'
+y' R2 U' R' U' R U' R2 F R F' R'"
+LS-9,Spaceship-B,SB2,"y' (U2) R U' R U' R' U R' F R F'
+y R U2 R' U R' F2 R F' "
+LS-9,Spaceship-B,SB3,y R U' R' F R' F2 R
+LS-9,Spaceship-B,SB4,"y R' F2 R F' R U R' U' R' F R
+y' R U2 R2 F R F' R' U' R U' R'
+y' (U) R' U2 R U' F R F' U R' U' R"
+LS-9,Spaceship-B,SB5,"y (U) R' F U' R U' R' U2 R
+(U2) F U2 R2 F R U' R
+U2 F R2 F' R2 U2 R' U' R"
+LS-9,Spaceship-B,SB6,"(U) R U' R' U R U R'
+(U) R U R' U R U R'
+(U) R2 U R U' R2"
+LS-9,Stollery,S1,(U') R U2 R' U R U2 R2 F R F'
+LS-9,Stollery,S2,"y (U2) R U2 R' F2 R U2 R'
+y' (U) F R F' U' R' U2 R
+R' F R F' U2 F R' F' R"
+LS-9,Stollery,S3,"y (U) R U2 R' F' R U2 R'
+y' F R' F' U2 R' U R"
+LS-9,Stollery,S4,"y (U') R' U R U2 R2 F2 R U' R
+F' R U2 R' F2 R U2 R' F
+R2 U R' U2 R U2 R' U2 R U' R2"
+LS-9,Stollery,S5,F R' F' R U2 R U' R' U2 R' F R F'
+LS-9,Stollery,S6,"y (U') R U2 R' F R U2 R'
+(U) R' U' F R F' U R
+y' (U) R' U' R U2 F R F'"
+LS-9,Pinwheel,P1,"(U2) R U R2 F R F' R U R'
+y' (U2) F' R U R' F2 R F2"
+LS-9,Pinwheel,P2,y' (U2) R' F R F' R U' R' U2 R'
+LS-9,Pinwheel,P3,"y' (U') F' U F U2 R' U2 R'
+(U2) R U R2 F' R U' R' F2 R"
+LS-9,Pinwheel,P4,"(U') R U R2 F R F' U2 R U R'
+y F' U R' F2 R F' R U' R'
+R U R' U' R' F R F' U' R' F R F'"
+LS-9,Pinwheel,P5,"(U2) R U' R' U2 R' F R F'
+y' F R' F' U R' U2 R
+y' R' U R' F R F' U R"
+LS-9,Pinwheel,P6,"y (U') R U2 R' F U2 R' F R F'
+y' (U) R2 U2 R' U2 R U' R
+y' (U') R U2 R' U' R U R' U2 R'"
+LS-9,Turtle-A,TA1,R U R' U' R' F R F' R U' R'
+LS-9,Turtle-A,TA2,"R U R' U R U2 R2 F R F'
+y' R' U2 R U' R' F R F' R U R'"
+LS-9,Turtle-A,TA3,"y' R' U R U' R' U R' F R F' U R
+y' (U') F R F' U' R' U2 R U2 R' U R"
+LS-9,Turtle-A,TA4,(U) F R' F' R U' R' F R F'
+LS-9,Turtle-A,TA5,y' (U2) R U' R U R' U' R U2 R' 
+LS-9,Turtle-A,TA6,(U) R' U R' U2 R U' R
+LS-9,Turtle-B,TB1,y (U2) R U2 R' F' R U2 R2 F R
+LS-9,Turtle-B,TB2,y R U2 R' F U' R U2 R' F
+LS-9,Turtle-B,TB3,"y' R F R F' U R' U2 R'
+U' R2 U R' U' R U' R2 F R2 F'"
+LS-9,Turtle-B,TB4,"y' R U2 R' U R U' R' U R'
+y' (U) R U R' U2 R U2 R' U R'
+(U2) R2 U R2 F R F' R' F R F'"
+LS-9,Turtle-B,TB5,y' R' U2 R2 U' R' F R' F' R
+LS-9,Turtle-B,TB6,"y F' R U R' U R' F R
+(U2) R2 U' R' U R' F R2 F'"
+LS-9,Pinwheel Poser,PP1,"(U) R U' R' F R' F' R2 U' R'
+y' F2 R' F2 R U' R' F"
+LS-9,Pinwheel Poser,PP2,"y' (U2) R U2 R U R' F R' F' R
+y' (U2) R' F R F' R U' R2 U' R U' R'
+R U R' U R F R F' U R'"
+LS-9,Pinwheel Poser,PP3,"F U2 F U2 R' F' R
+y' R' U2 R F' R U R' U' R' F R"
+LS-9,Pinwheel Poser,PP4,"y' (U) R' U R' U2 R U2 R2
+y R U R' U R U2 R2 F' R"
+LS-9,Pinwheel Poser,PP5,"y' (U') R' U2 R U' F R F'
+F R' F' R U2 R U R'"
+LS-9,Pinwheel Poser,PP6,"y (U2) R U' R' U R U' R' F2 R U' R'
+(U) F R' F' R U R' F R F' R U2 R'"

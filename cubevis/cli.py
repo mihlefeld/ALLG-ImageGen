@@ -1,24 +1,10 @@
 import typer
 from pathlib import Path
 
-from cubevis.scripts.bin_search_dupes import bin_search_dupes
-from cubevis.scripts.combine_scrambles import (combine_scrambles,
-                                               write_missing_scrambles)
-from cubevis.scripts.full_pipeline import full_pipeline
-from cubevis.scripts.images import gen_images
-from cubevis.scripts.jsons import gen_jsons
 from cubevis.pipeline import SolverJsonMode, run_pipeline
 from cubevis.vis import Visualizer
 
 app = typer.Typer()
-
-app.command("full")(full_pipeline)
-app.command("jsons")(gen_jsons)
-app.command("images")(gen_images)
-app.command("write-missing")(write_missing_scrambles)
-app.command("combine-missing")(combine_scrambles)
-app.command("find-duplicates")(bin_search_dupes)
-
 
 @app.command("draw")
 def draw(
@@ -39,7 +25,10 @@ def draw(
 @app.command("pipeline")
 def pipeline(
     entry_path: Path,
-    destination: Path,
+    destination: Path | None = typer.Argument(
+        None,
+        help="Output directory. Defaults to the pipeline's destination.",
+    ),
     solver_json_mode: SolverJsonMode | None = typer.Option(
         None,
         "--solver-json-mode",

@@ -1,6 +1,7 @@
 name: FTO L6X Trainer
 vis: config/FTO/L6X/vis.yaml
 puzzle: config/FTO/puzzle.yaml
+destination: alggen/FTO/L6X
 metadata:
   trainerTitle: FTO L6X Trainer
   preRotations:
@@ -42,7 +43,7 @@ parser:
   document_format: allg-csv
   notation: fto-bracket
   source_link: null
-  source_path: data/FTO/L6X/ftol6x.csv
+  source_path: algdocs/FTO/l6x.csv
   algsets:
   - L6X
   refrot:

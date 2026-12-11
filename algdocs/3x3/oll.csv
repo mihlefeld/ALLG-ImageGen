@@ -1,0 +1,84 @@
+Algset,Group,Name,Algs
+OLL,OCLL,21,R U R' U R U' R' U R U2 R'
+OLL,OCLL,22,R U2' R2' U' R2 U' R2' U2' R
+OLL,OCLL,23,"R2 D R' U2 R D' R' U2 R'
+R2' D' R U2 R' D R U2 R"
+OLL,OCLL,24,"r U R' U' r' F R F'
+y2 R' F' r U R U' r' F
+y R U R D R' U' R D' R2
+y' R' U' R' D' R U R' D R2"
+OLL,OCLL,25,"F R' F' r U R U' r'
+y F' r U R' U' r' F R 
+y R2 D R' U R D' R' U' R'
+y' R2' D' R U' R' D R U R"
+OLL,OCLL,26,"R U2' R' U' R U' R'
+y' R' U' R U' R' U2 R"
+OLL,OCLL,27,R U R' U R U2' R'
+OLL,T-shape,33,R U R' U' R' F R F'
+OLL,T-shape,45,"F R U R' U' F'
+R' F' U' F U R
+f U R U' R' f'"
+OLL,Square,5,r U2' R' U' R U' r'
+OLL,Square,6,r' U2 R U R' U r
+OLL,P-Shape,31,R' U' F U R U' R' F' R
+OLL,P-Shape,32,S R U R' U' R' F R f'
+OLL,P-Shape,43,"y R' U' F' U F R
+y2 F' U' L' U L F "
+OLL,P-Shape,44,F U R U' R' F'
+OLL,Lightning,7,"r U R' U R U2 r'
+y2 l U L' U L U2 l' "
+OLL,Lightning,8,"y2 r' U' R U' R' U2 r
+l' U' L U' L' U2 l "
+OLL,Lightning,11,"S R U R' U R U2 R' U2 S'
+r' R2 U R' U R U2 R' U M' "
+OLL,Lightning,12,y' M' R' U' R U' R' U2 R U' M
+OLL,Lightning,39,"y' f' r U r' U' r' F r S 
+y L F' L' U' L U F U' L'"
+OLL,Lightning,40,"y' f R' F' R U R U' R' S' 
+y R' F R U R' U' F' U R"
+OLL,Fish,37,F R' F' R U R U' R'
+OLL,Fish,35,R U2 R2' F R F' R U2 R'
+OLL,Fish,9,"R U R' U' R' F R2 U R' U' F'
+U' R U2 R' U' S' R U' R' S"
+OLL,Fish,10,"R U R' U R' F R F' R U2 R'
+R' U2 R U S' R' U R S"
+OLL,EO,28,"R' F R S R' F' R S'
+r U R' U' M U R U' R'"
+OLL,EO,57,"S R' F R S' R' F' R
+U R U R' U' M' U R U' r'"
+OLL,C-Shape,46,R' U' R' F R F' U R
+OLL,C-Shape,34,f R f' U' r' U' R U M'
+OLL,W-Shape,36,"y2 L' U' L U' L' U L U L F' L' F
+y R U R2 F' U' F U R2 U2 R' "
+OLL,W-Shape,38,R U R' U R U' R' U' R' F R F'
+OLL,L-Shape,47,y' F R' F' R U2 R U' R' U R U2 R'
+OLL,L-Shape,48,F R U R' U' R U R' U' F'
+OLL,L-Shape,49,y2 r U' r2 U r2 U r2 U' r
+OLL,L-Shape,50,r' U r2 U' r2 U' r2 U r'
+OLL,L-Shape,53,"r' U' R U' R' U R U' R' U2 r
+y2 l' U' L U' L' U L U' L' U2 l "
+OLL,L-Shape,54,r U R' U R U' R' U R U2 r'
+OLL,Knight,13,F U R U2 R' U' R U R' F'
+OLL,Knight,14,"R' F R U R' F' R F U' F'
+F' U' L' U L2 F L' U' L' U L "
+OLL,Knight,15,r' U' r R' U' R U r' U r
+OLL,Knight,16,r U r' R U R' U' r U' r'
+OLL,Line,51,F U R U' R' U R U' R' F'
+OLL,Line,52,R U R' U R U' B U' B' R'
+OLL,Line,55,y R' F U R U' R2 F' R2 U R' U' R
+OLL,Line,56,r U r' U R U' R' M' U R U2 r'
+OLL,Awkward,29,"r2 D' r U r' D r2 U' r' U' r
+y R U R' U' R U' R' F' U' F R U R' "
+OLL,Awkward,30,"y' r' D' r U' r' D r2 U' r' U r U r'
+y2 F U R U2 R' U' R U2 R' U' F' "
+OLL,Awkward,41,y2 R U R' U R U2 R' F R U R' U' F'
+OLL,Awkward,42,"R' U' F2 u' R U R' D R2 B
+R' U' R U' R' U2 R F R U R' U' F' "
+OLL,Dot,1,R U2' R2' F R F' U2' R' F R F'
+OLL,Dot,2,f U R U' R' S' U R U' R' F'
+OLL,Dot,3,f U R U' R' S' R' F' R U R U' R'
+OLL,Dot,4,R' F R F' U' S R' U' R U R S'
+OLL,Dot,17,F R' F' R U S' R U' R' S
+OLL,Dot,18,F S' R U' R' S R U2' R' U' F'
+OLL,Dot,19,S' R U R' S U' R' F R F'
+OLL,Dot,20,S R' U' R U R U R U' R' S'

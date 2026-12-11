@@ -1,0 +1,17 @@
+Algset,Group,Name,Algs
+L6C,L6C,Double U1,"y r' R r R' B R b' R r' R r' R'	
+x z' R r b R' B' R' r' R r' R 	"
+L6C,L6C,Double U2,"x' z r' R' r R' z' R b' R r R' B R B'		
+y' r' R' r R x' r B R B' R' r'		"
+L6C,L6C,Super O1,B r' z r B r' R r R' z2 R
+L6C,L6C,Super X1,r R r R' x z r B r' R r R
+L6C,L6C,Super W1,"y x R B r' z r B r' R r R'
+y z' b R' r' R r B r' z' r' R' r"
+L6C,L6C,Super W2,"y z2 R' r' R r B r' z' r' R' r2
+y' x' r' z r B r' R r R' z' r B"
+L6C,L6C,Super S1,y2 z' R' B R r R' r' R r b
+L6C,L6C,Super S2,y2 B R r R' b z r B r' z' r'
+L6C,L6C,Double O1,y' r B r' z' r' R r R' r z' b B r'
+L6C,L6C,Double O2,B r' z' B' r' R r' R' r R b' R'
+L6C,L6C,Double O3,"x z' R' B r' R b' r R' r B' r
+y' r' b' B r' R r z R r R z R B'"

@@ -1,6 +1,7 @@
 name: Megaminx OLL Trainer
 vis: config/Megaminx/OLL/vis.yaml
 puzzle: config/Megaminx/puzzle.yaml
+destination: alggen/MEGAMINX/OLL
 metadata:
   trainerTitle: Megaminx OLL Trainer
   preRotations:
@@ -38,7 +39,7 @@ parser:
   document_format: allg-csv
   notation: cleanup
   source_link: null
-  source_path: data/Megaminx/OLL/megaminx_oll.csv
+  source_path: algdocs/Megaminx/oll.csv
   algsets:
   - ND
   - D

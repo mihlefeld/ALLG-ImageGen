@@ -72,12 +72,13 @@ class PipelineConfig(BaseModel):
     name: str = Field(min_length=1)
     vis: str | None = None
     puzzle: str = Field(min_length=1)
+    destination: str | None = None
     metadata: TrainerMetadata
     solver: SolverConfig
     parser: ParserConfig
     output: OutputConfig
 
-    @field_validator("name", "vis", "puzzle")
+    @field_validator("name", "vis", "puzzle", "destination")
     @classmethod
     def validate_paths(cls, value: str | None) -> str | None:
         if value is not None and not value.strip():
@@ -108,7 +109,7 @@ SolverJsonMode = Literal["full", "missing", "skip"]
 
 def run_pipeline(
     entry_path: str | Path,
-    destination: str | Path,
+    destination: str | Path | None = None,
     *,
     runner: SolverRunner = run_batch,
     node_path: Path = Path("node"),
@@ -117,6 +118,10 @@ def run_pipeline(
     entry = Path(entry_path)
     data = _load_yaml_mapping(entry)
     config = PipelineConfig.model_validate(data)
+    if destination is None:
+        destination = config.destination
+    if destination is None:
+        raise ValueError("destination is required when the pipeline has no default")
     base_path = Path.cwd()
     cube = Cube.from_yaml(_resolve(base_path, config.puzzle))
     visualizer = (

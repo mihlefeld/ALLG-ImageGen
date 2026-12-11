@@ -1,0 +1,335 @@
+Algset,Group,Name,Algs,Setup
+LT,S-Pair,S-Pair L,"(U') {U,R} R F R' U R U' F' R'
+(U) {U,R} R F U R' U' R F' R'
+{U,R} R r' U' R U R' r U' R'",BR R U BR' U' BR R' BR' U
+LT,S-Pair,S-Pair R,"(U) {U,R} R U R r' U' R' U R' r",F' R' U' F U F' R F U'
+LT,S-Flip,S-Flip L,"{U,R} F r U R' U' R r' F'",R U F' U' F R' BR' F BR F'
+LT,S-Flip,S-Flip R,"(U') {U,R} R BR r' L R' L' R r BR' R'
+(U') {U,R} R r' F r U R' U' R r' F' R' r
+(U') {U,R} F U R U' R' r U R' U' R r' F'",R U F' U' F R' U BR U' BR' U
+LT,S-Flip,S-Flip D,"{U,R} F R' r U R U' r' U R U' R' F'
+{U,R} F R U R' U' r U R' U' R r' F'",R U' R U BR U' BR' R' U R' BR U' BR'
+LT,S-Right,S-Right L,"(U') {U,R} L' U r U R' U R U r' L
+(U) {U,R} F' U R U' R' F' R U' R' U F'",R F BR' F' BR R' BR' F BR F'
+LT,S-Right,S-Right F,"(U') {U,R} F R U R' U' F'
+(U') {U,R} R' r U R U' R r' U R",R U BR U' BR' R' U
+LT,S-Right,S-Right RF,"(U') {U,R} R U' BR' U' R' U R BR R'
+(U') {U,F} R' F' B' U F U' B R
+(U) {U,R} F' U' R2 r' U' R' U r U' R' U' F",
+LT,S-Right,S-Right LF,"{U,R} R U' BR' U R' U' R BR R'
+(U') {U,R} R BR r' U' R U R' r BR' R'",
+LT,S-Right,S-Right RB,"{U,R} F r BR' R' U R U' BR r' F'",
+LT,S-Right,S-Right LB,"(U) {U,R} R BR R r' U' R' U r BR' R'
+(U) {U,R} L R' L' R F' U' R U R' F",
+LT,S-Right,S-Right D,"{U,R} F r BR U R' U' R BR' r' F'
+(U) {U,R} F' BR' R U' R' U BR F",F BR' F' BR R F' U F U' R' U'
+LT,S-Left,S-Left R,"(U') {U,R} R BR' R' U R U' BR U R'",R U' F' U F R' U BR U' BR' U
+LT,S-Left,S-Left F,"{U,R} F U R U' R' F'
+(U) {U,R} R U' R' r U R' U' R r'
+(U') {U,R} R U R' U r U R' U' R r'",R BR U BR' U' R'
+LT,S-Left,S-Left RF,"(U') {U,R} F r F' U' R' U' R U' F r' F'
+(U') {U,R} R U' R' U F R' L R L' F'
+(U') {U,R} F' U R U' R' F L R' L' R",
+LT,S-Left,S-Left LF,"{U,R} r' R2 U' r' U R U' R2' r U r U' R'
+{U,F} R' U R U' F' U F R' U' R",
+LT,S-Left,S-Left RB,"(U') {U,R} R BR' R' U' R U BR U R'
+(U) {U,R} F r F' U R' U R U F r' F'",
+LT,S-Left,S-Left LB,"{U,R} F r BR' U R' U' R BR r' F'
+(U') {U,R} F' R U' R' U F U' R U R'
+(U') {U,R} F' R U' R' U F U R U' R'",
+LT,S-Left,S-Left D,"{U,R} F R' r U R U' r' F'",F BR' F' BR R' F' U F U' R U
+LT,T-Pair,T-Pair L,"(U') {U,R} F' R U R' U' F R U R'",BR U' BR' R' U BR U' BR' R U
+LT,T-Pair,T-Pair R,"{U,R} R BR R' U R U' BR' U R'",F' U F R U' F' U F R' U'
+LT,T-Pair,T-Pair D,"{U,R} R' L R L' R U' R'
+{U,R} R U' R' L' U' L",F' U F BR U BR'
+LT,T-Flip,T-Flip L,"(U') {U,R} R U R' F R U' R' U F'",R U' BR U BR' R' BR U' BR' U
+LT,T-Flip,T-Flip R,"(U') {U,R} R U R' F' R U' R' U F
+(U) {U,R} F U' R U R' F' R U' R'",R' U' BR U BR' R BR U' BR' U
+LT,T-Flip,T-Flip F,"{U,R} F R' r' L R L' R U' R' U r F'",R' U R' BR' F BR F' R U' R BR U BR'
+LT,T-Right,T-Right L,"(U') {U,R} F' r U R' U' R r' F R U R'
+(U) {U,R} R U' BR' r' U' R U R' r BR U' R'",R' U BR U' BR' U F' U' F R U
+LT,T-Right,T-Right F,"(U) {U,R} R U R U BR' R' U R U' BR U' R",BR R' F BR F' BR U' BR' U BR' R BR' U'
+LT,T-Right,T-Right RF,"{U,R} R U R' F' L R' L' R F
+{U,R} R U R' F' r U R' U' R r' F",
+LT,T-Right,T-Right LF,"(U) {U,R} R U R' F' R U R' U' F",
+LT,T-Right,T-Right RB,"(U') {U,R} BR' R U' R' U BR r U R' U' R r'
+{U,R} F' R U R2' L R L U' L F
+(U') {U,R } R BR U R' U' R BR R' U R U' BR R'",
+LT,T-Right,T-Right LB,"(U) {U,R} F' U R U' R' F R U' R'",
+LT,T-Right,T-Right D,"{U,R} (U) R U r' L R' L' r",R F' U' F U R' F' U' F
+LT,T-Left,T-Left R,"{U,R} R U' R' F' R' r U R U' r' F
+{U,R} R BR R r2' U R U' R r' BR' U R'
+{U,R} U' L' r2 U' R U' R' U' r L R U R'",R U' F' U F U' BR U BR' R' U'
+LT,T-Left,T-Left F,"{U,R} R' U BR' U R' U' R BR U' R' U' R'",F' R F' U F' U' F BR' F BR R' F U
+LT,T-Left,T-Left RF,"(U') {U,L} BR U' R' U R BR' R' U R
+{U,R} R U' R' BR' F' U' R U R' F BR
+{U,R} R' r U R U' r' BR' U' R U R' BR",
+LT,T-Left,T-Left LF,"{U,R} F' U r' L R L' r U' R' F
+(U) {U,R} R U R' F' R U R' U R U' R' U' F",
+LT,T-Left,T-Left RB,"{U,R} F' R' L R L' F R U' R'
+(U) {U,R} R U' BR R' r U R' U' R2 r' BR' R'",
+LT,T-Left,T-Left LB,"{U,R} R U' R' r BR U R' U' R BR' r'
+(U) {U,R} R U R' F U L' U' L F'",
+LT,T-Left,T-Left D,"{U,R} R  U' BR U R' U' R BR' R'
+{U,R} R U' R' F' U R U' R' F",R' BR U BR' U' R BR U BR'
+LT,R-Pair,R-Pair L,"{U,R} R' r2 U' R' U r U' R'",BR R U BR' U' BR R' U' BR' U
+LT,R-Pair,R-Pair F,"(U) {U,R} R' BR' U' R U' R' U' BR R
+(U) {U,R} r B' R B r' U' R'",BR R' BR R U' R' BR' R BR' U
+LT,R-Pair,R-Pair RF,"(U) {U,R} r U R' U' R' r2 U' R'",F U R F U F' U' R' U' F' U'
+LT,R-Pair,R-Pair LF,"(U) {U,R} R' r2 U' R' U R' r",F' U F R' U' F' U F R
+LT,R-Pair,R-Pair RB,"(U') {U,R} R U R'
+(U) {U,R} R U' R'",BR U' BR' U
+LT,R-Pair,R-Pair LB,"(U) {U,R} R U' F R' U R U' F' R'
+(U') {U,R} L R BR' R' L' R BR U' R'",BR R BR' U BR U' R' U' BR' U
+LT,R-Pair,R-Pair D,"(U) {U,R} r R' U R U' r' R U' R'
+(U') {U,R} R U' R r' U' R' U r R'",F' U F R BR U BR' U' R'
+LT,R-Headlights,R-Headlights R,"(U) {U,R} R U' R' F R' r U R U' r' F'
+(U) {U,L} r' F' U' R U R' F r R' U' R",R' U F' U' F R' BR U BR' U' R' U'
+LT,R-Headlights,R-Headlights F,"{U,R} F r' L R L' R' r F'
+{U,R} r BR r' U R U' R' r BR' r'",R F R' F U' F' R F' R' U
+LT,R-Headlights,R-Headlights RF,"{U,R} R U' R' F' U' R U R' F
+(U') {U,R} R U BR' R' U R U' BR U R'",R U' F' U F R' BR U' BR'
+LT,R-Headlights,R-Headlights LF,"{U,R} F' U L' U L R U R' F
+{U,F} R' F' U F BR U BR' U R
+(U) {U,F} R' U R F' U F U' R' U' R",R' U' BR U' BR' F' U' F R
+LT,R-Headlights,R-Headlights RB,"(U) {U,L} BR' U R' U R U BR
+(U) {U,F} R' U F' U F U R
+(U) {U,R} R U' R' F U R U' R' F'
+(U') {U,R} R' r' U' R' U r U R'",R' U' F' U' F U' R U'
+LT,R-Headlights,R-Headlights LB,"(U') {U,R} R U BR' R' U' R U BR U R'",R U' F' U F R' U F' U' F U'
+LT,R-Headlights,R-Headlights D,"{U,R} r BR R' U R U' BR' r'
+{U,R} F R' L R L' F'",R F BR' F' BR R'
+LT,R-Axe,R-Axe L,"{U,R} F' R U' BR U R' F' R U' BR R'
+(U') {U,R} F' r BR R' U R U' BR' r' F
+{U,R} r' F r U R U R' U r' F' r",R F BR' F' BR R U' F' U F R U'
+LT,R-Axe,R-Axe R,"(U) {U,L} R' F U' R U R' F' U' R
+(U') {U,R} F U' F' R' L R L' F U F'
+(U) {U,R} R U' R' F' BR' R U' R' U BR F",R U' R' F BR' F' BR R U R' U
+LT,R-Axe,R-Axe F,"(U) {U,R} F R r' L R' L' r F'",BR R' BR R U R' BR' R BR'
+LT,R-Axe,R-Axe RF,"{U,R} R U BR R' U R U' BR' R'",R' BR U' BR' U R F' U' F U
+LT,R-Axe,R-Axe RB,"(U') {U,R} R r' L R' L' R r U R'
+(U) {U,R} R U' BR U' R' U R BR' R'",R' F' U F BR U' BR' R U
+LT,R-Axe,R-Axe LB,"(U) {U,R} R U' BR R r' U' R' U r BR' R'",BR U R' BR R U R' BR' R BR' U'
+LT,R-Axe,R-Axe D,"(U') {U,R} R BR' U R' U' R BR R'",R BR U BR' F' U' F R'
+LT,R-Bow,R-Bow L,"(U) {U,R} F U R U' R' F' U R U' R'
+(U') {U,R} r R' U R2 r' U' R' U r U' r'",R F BR' F' BR R' F' U' F U
+LT,R-Bow,R-Bow R,"(U) {U,R} F R' L R L' F' R' L R L'",F BR' F' BR R F BR' F' BR R' U'
+LT,R-Bow,R-Bow F,"(U') {U,R} r U r' U' R U R' r U' r'",R F R' F U F' R F' R'
+LT,R-Bow,R-Bow RF,"{U,R} F' R U R' U' F' R' L R L' F'",R F BR' F' BR R U BR U' BR' R
+LT,R-Bow,R-Bow LF,"{U,R} R U' R' F R' L R L' F'
+{U,R} R U' R' r BR R' U R U' BR' r'
+{U,R} R U' R' F R U' R' U F' R U' R'
+(U') {U,F} B' R U' BR U BR' R' B",R F BR' F' BR R' BR U BR'
+LT,R-Bow,R-Bow RB,"(U') {U,R} r U R' U' R r'",R' U' F' U F R BR U' BR' U
+LT,R-Bow,R-Bow D,"{U,L} BR R' U' R U BR'
+(U') {U,R} R BR' R' L R' L' R2 BR R'
+{U,R} R U R' F' U' R U R' F",R U' F' U F R'
+LT,R-Arrow,R-Arrow L,"(U') {U,R} F R BR U' R' U R BR' R' F'
+{U,R} L R' L' R F' R U R' U' F
+{U,R} R r' F R U' R' U F' r U' R'",BR R' BR R U R' BR' R U BR'
+LT,R-Arrow,R-Arrow R,"(U) {U,R} F' R U' BR U R' F' U' R BR R'
+(U) {U,L} R' U' F U' R U R' F' U' R",BR' U' BR' R' F BR' F' BR R BR U BR U
+LT,R-Arrow,R-Arrow F,"{U,R} BR R' BR' U' BR R BR'
+(U) {U,R} R' BR' F' U R U' R' F BR R",R' BR U' BR' U R U F' U' F U'
+LT,R-Arrow,R-Arrow LF,"(U) {U,R} R U BR' U R' U' R BR R'
+(U) {U,R} r' F' R2 r' U R U' r2' F r
+{U,R} F' U R U' R' U' R U R' F
+{U,R} F' R U' R' U R U R' U' F",BR U BR' R' F' U' F U R
+LT,R-Arrow,R-Arrow RB,"{U,R} r U R' U' R2 r' U R'
+(U) {U,F} R' U F' U' F R
+(U) {U,L} BR' U R' U' R BR",R' F' U F U' R U'
+LT,R-Arrow,R-Arrow LB,"(U) {U,R} BR r' F' L R L' R' F r BR'
+{U,R} R BR' U R' F R U' BR' U R' F",R' U' BR U BR' R' BR U BR' U' R' U
+LT,R-Arrow,R-Arrow D,"(U') {U,R} R BR' U' R' U R BR R'",R F' U' F' BR' F' BR U R'
+LT,R-Flip,R-Flip L,"(U') R U' R U BR U' BR' R' U R'
+(U) {U,R} R U' R' F r U R' U' R r' F'
+{U,R} L R' L' R F' R U' R' U F",R U F' U' F R' F' U' F U
+LT,R-Flip,R-Flip R,"(U) {U,R} F U' F R U R' U' F' U F'
+(U') {U,R} F' R U R' F' U' R U R' F U' F",R U' R U BR U' BR' R' U R' U'
+LT,R-Flip,R-Flip F,"{U,R} L R' L' R F R U' R' U F'
+(U) {U,R} F' U F' U R U' R' F U' F
+(U) {U,R} F' U L' r' L' r L U' F",R U' BR U BR' R' BR' F BR F'
+LT,R-Flip,R-Flip RF,"(U') {U,R} R U BR r' L R' L' R r BR' R'
+(U') {U,L} R' U R BR' R' U R U' BR",R U F' U' F R' BR U' BR'
+LT,R-Flip,R-Flip LF,"{U,F} R' F' U F U' R
+{U,R} F' L R' L' R F R U' R'",R' U F' U' F R
+LT,R-Flip,R-Flip LB,"(U) {U,R} R U' R' U F r U R' U' R r' F'
+{U,L} R' U' R U BR R' U R U' BR'
+(U) {R,D} U' B U' R' L R L' U B' U",R U F' U' F R' U F' U' F U'
+LT,R-Flip,R-Flip D,"{U,L} BR R' U R U' BR'
+{U,R} F L R' L' R F' R U' R'",R U F' U' F R'
+LT,R-Front,R-Front L,"{U,R} F' R U' R' U F' R U' R' U F'
+(U) {U,F} R B U' F' U F B' R'",R U R U' F' U' F U' R' U' R' U'
+LT,R-Front,R-Front R,"(U') {U,R} R U R' F R' r U R U' r' F'
+(U) {U,L} R' U F U' R U R' F' U' R",R' BR U' BR' U R' BR U BR' U' R' U'
+LT,R-Front,R-Front RF,"{U,R} R U R' F R' L R L' F'
+(U) {U,R} R BR' R' r' L R L' r BR R'",R F BR' F' BR R' BR U' BR'
+LT,R-Front,R-Front LF,"{U,R} F' U' R U R' F",R' BR U' BR' U R
+LT,R-Front,R-Front RB,"(U) {U,R} F L R' L' R F'
+(U) {U,L} BR U' R' U R BR'
+(U') {U,F} R U' F' U F R'",R BR' F BR F' R' U'
+LT,R-Front,R-Front LB,"(U') {U,R} R BR U BR' U R' F' R U' R' F",R' U R' U' BR U BR' R U' R U
+LT,R-Front,R-Front D,"{U,R} F R U R' U' L R' L' R F'
+{U,R} R BR U' BR' R' U F' R U R' F",R F BR' F U' F U BR R'
+LT,R-Bottom,R-Bottom L,"(U') {U,L} R' U R BR R' U' R U BR'
+{U,R} L R' L' R F' L R' L' R F",R U' F' U F R' F' U' F U
+LT,R-Bottom,R-Bottom R,"(U) {U,R} F' R' L R L' F U R U' R'
+(U) {U,L} R' F' U' R U R' F U' R
+(U') {U,R} r U' r U' R U' R' U' r' U r'",F BR' F' BR R' F BR' F' BR R U'
+LT,R-Bottom,R-Bottom F,"(U') {U,R} F L R BR' R' L' R BR R' F'",R F R F' BR F BR' R' BR F' BR' R'
+LT,R-Bottom,R-Bottom RF,"(U) {U,R} R U' BR r' U' R U R' r BR' R'
+{U,R} R U R' F R U R' U' F' R U' R'",F BR' F' BR R' U F' U' F R U'
+LT,R-Bottom,R-Bottom LF,"{U,R} F' R U R' U R U R' F
+{U,R} F' R' U R U R' U R F",R' BR U' BR' U' BR U' BR' R
+LT,R-Bottom,R-Bottom RB,"(U') {U,R} r' L R L' r U R'
+(U') {U,R} L' r U R' U' r' L R
+{U,R} R' L' r U R U' r' L
+(U') {U,R} F R U R' U R U R' F'",R BR' U' F' U F BR R' U'
+LT,R-Bottom,R-Bottom LB,"(U') {U,R} R U' R' F R r' L R' L' r F'
+{U,R} R U F' R F U' F' R' F R'",BR R' BR R U R' BR' R U' BR'
+LT,L-Pair,L-Pair R,"(U') {U,R} r U R' U' R r' L' U' L
+(U') {U,R} L R' L' r2 U' R' U R' r
+(U') {U,R} L' r U R' U R U r' U' L
+{U,L} R r U R U' r' U R",F' R' U' F U F' R U F U'
+LT,L-Pair,L-Pair F,"{U,R} L r R2' L' R L r' R L'
+(U') {U,L} r' L R' L' r U R
+(U') {U,L} F' R F U' F' R' F",BR U' R U BR' U' BR R' BR'
+LT,L-Pair,L-Pair RF,"(U) {U,R} R' L' r U R U' r' U L
+(U') {U,L} r' R' L R L' r R' U R
+(U') {U,L} R' U BR' R U' R' U BR R",F' R' U' F U F' R U' F U
+LT,L-Pair,L-Pair LF,"{U,R} L R' L' R
+{U,L} (U') R' U R",F' U' F U
+LT,L-Pair,L-Pair RB,"(U') {U,R} BR U' R U' R' U' BR'
+{U,R} F R U R' U' F' R U R'
+(U') {U,L} R r2' U R U' R r'",BR U' BR' R U BR U' BR' R'
+LT,L-Pair,L-Pair LB,"{U,R} R BR' U' R' U R BR U R'
+(U') {U,L} r' U' R U R r2' U R",BR R' U' BR' U' BR U' R U' BR'
+LT,L-Pair,L-Pair D,"{U,R} F' U R U' R' F L' U' L
+(U) {U,L} R' U r R' U R U' r' R
+(U') {U,L} r' R U' R' U r R' U R",F' U F R' BR U BR' U' R
+LT,L-Headlights,L-Headlights L,"(U') {U,R} R U BR U R' U' R BR' U R'
+(U) {U,L} R' U' F L R' L' R F' U' R
+(U') {U,L} R' U R BR' R r' U' R' U r BR",R F' R U F U F' U R' F R' U
+LT,L-Headlights,L-Headlights F,"(U) {U,R} F' R' F R2 U' R2' F' R F
+{U,L} R' U F L R' L' R F' R
+{U,L} r' F' r U' R' U R r' F r",R' BR' R BR' U BR R' BR R U'
+LT,L-Headlights,L-Headlights RF,"{U,R} R U R' U' F' R U R' U' F
+(U) {U,L} R' U' F R U R' U' F' U' R",R' U BR U' BR' R U BR U' BR'
+LT,L-Headlights,L-Headlights LF,"(U') {U,R} F U' R U' R' U' F'
+(U) {U,L} R r U R U' r' U' R",R U BR U BR' U R' U
+LT,L-Headlights,L-Headlights RB,"{U,R} F U F' U R U' R' F U' F'
+{U,L} BR U R' F' U' F R U' BR U BR",R U F' U F BR U BR' R'
+LT,L-Headlights,L-Headlights LB,"(U') {U,R} R U BR U' R' U R BR' U R'
+{U,R} R BR' R r' U' R' U r BR U R'
+{U,L} R' U R BR U R' U' R BR'",R F' U F U' R' F' U' F
+LT,L-Headlights,L-Headlights D,"{U,R} F' L R' L' R F
+{U,L} r' F' R U' R' U F r",R' BR' F BR F' R
+LT,L-Axe,L-Axe L,"(U') {U,R} R BR' U R' U' R BR U R'
+(U) {U,L} F' U' R BR' R' BR U R' F U' R
+(U') {U,L} B r' L U' L' U r U B'
+(U) {U,L} L F' U F' L R L' R' F U' F L'",R' U R BR' F BR F' R' U' R U'
+LT,L-Axe,L-Axe R,"(U') {U,R} F R U R' U' F L R' L' R F
+(U) {U,L} BR r' F' R U' R' U F r BR'
+{U,L} r BR' r' U' R' U' R U' r BR r'",R' BR' F BR F' R' U BR U' BR' R' U
+LT,L-Axe,L-Axe F,"{U,R} R' L R L' F' U' R U R' F
+{U,L} R' U F U' L' U L F' R
+{U,L} R' BR R' BR' U BR R BR' R",F' R F' R' U' R F R' F
+LT,L-Axe,L-Axe RF,"(U) {U,R} R' L R L' U' F' R U R' U' F
+(U') {U,L} R' U F' r R' U R U' r' F R",F' U' R F' R' U' R F R' F U
+LT,L-Axe,L-Axe LF,"(U') {U,R} R U' R' F U' R U R' F'
+(U) {U,L} BR U R' L' U' L R BR'
+(U') {U,L} R' U F' U R U' R' F R",R BR U' BR' F' U F R' U'
+LT,L-Axe,L-Axe LB,"{U,R} L R BR' R' L' U' R U BR U R'
+{U,L} R' U' F' R U' R' U F R",R F' U F U' R' BR U BR' U'
+LT,L-Axe,L-Axe D,"{U,R} F' R U' R' L' U L F
+(U) {U,L} R' F U' R U R' F' R",R' F' U' F BR U BR' R
+LT,L-Bow,L-Bow L,"(U') {U,R} R U' BR U R' U' R BR' U R'
+(U) {U,L} R' U' F' L R' L' R F U' R",BR' F BR F' R' BR' F BR F' R U
+LT,L-Bow,L-Bow R,"(U) {U,R} R U' R' F' L R' L' R F
+(U') {U,L} BR' U' R' U R BR U R' U' R
+(U) {U,L} R r' U' R r2' U R U' r' U r",R' BR' F BR F' R BR U BR' U'
+LT,L-Bow,L-Bow F,"(U') {U,R} R U' BR U' R' U R BR' U R'
+(U) {U,L} r' U' r U R' U' R r' U r
+(U') {U,L} R' U F R U R' U' F' U' R",R' BR' R BR' U' BR R' BR R
+LT,L-Bow,L-Bow LF,"{U,R} R r' L R' L' r
+(U) {U,L} r' U' R U R' r",BR U R U BR' U' BR R' BR' U
+LT,L-Bow,L-Bow RB,"{U,R} F R U' R' U R U R' U' F'
+{U,L} BR U' R' L' U' L R U' BR'",R' BR' F BR F' R F' U' F
+LT,L-Bow,L-Bow LB,"(U') {U,R} F U' R U R r2' U R U' r' F'
+(U) {U,L} BR' U' R' U' F' U F U' R BR",R' BR' F BR F' R' U' F' U F R'
+LT,L-Bow,L-Bow D,"{U,R} F' R U R' U' F
+{U,L} R' U' R BR U R' U' R BR'",R' U BR U' BR' R
+LT,L-Arrow,L-Arrow L,"(U') {U,R} R U BR' U R' U' R BR U R'
+(U') {U,L} BR R' U F' U' R BR U R' F' R
+(U) {U,L} BR R' U' R BR' U R' F' U F R",F U F R BR' F BR F' R' F' U' F' U'
+LT,L-Arrow,L-Arrow R,"{U,R} R U R' F' R' r U R U' r' F
+{U,L} R' r BR' R' U R U' BR r' U R",R U' F' U F R' F BR' F' BR
+LT,L-Arrow,L-Arrow F,"(U') {U,R} F r' R U' R U r R2' F'
+{U,L} F' R F U F' R' F",R F' U F U' R' U BR U' BR'
+LT,L-Arrow,L-Arrow RF,"(U') {U,R} F R U' R' U F R U' R' U F
+(U) {U,L} BR' U r R' U R' U' r2 R' U' BR
+(U') {U,L} F' r BR R' U R2 U' R' BR' r' F",R' U' BR U BR' R' U' BR U BR' R' U
+LT,L-Arrow,L-Arrow LF,"(U') {U,R} F U' R U R' F'
+{U,L} r' U' R U R r2' U' R",R BR U' BR' U R' U
+LT,L-Arrow,L-Arrow RB,"{U,R} F U R U' R' F' L' U L
+(U') {U,L} R' U' F U' R U R' F' R",F' U' F R BR U BR' U' R'
+LT,L-Arrow,L-Arrow D,"{U,R} F' U L R' L' R2 U' R' F
+(U) {U,L} R' F U R U' R' F' R
+{U,L} R' F' R U' R' U F R",R' BR U BR F BR F' U' R
+LT,L-Flip,L-Flip L,"(U) {U,R} F U R BR' U R' U' R BR R' U' F'
+(U) {U,R} F' U F' L R' L' R F U' F
+(U') {U,L} BR' U BR' R' U' R U BR U' BR",R' U R' BR' F BR F' R U' R U'
+LT,L-Flip,L-Flip R,"(U) {U,R} R U' R' F' R U' R' U F",R' U' BR U BR' R BR U BR' U'
+LT,L-Flip,L-Flip F,"{U,R} R U R' U' F R U' R' U F'
+{U,R} F r2 R' U' R' U r R' F'
+{U,L} R' U F U L' U' L F' R
+(U) {U,L} R' F' r' L R L' r R' F R",R U' BR U BR' R' U BR U' BR'
+LT,L-Flip,L-Flip RF,"{U,R} R U R' U' F' R U' R' U F
+{U,R} BR' F R U' R' U F' BR
+(U') {U,L} R' U' F' R' L R L' F R
+{U,L} r' F U L' U' L F' r",R' U' BR U BR' R U BR U' BR'
+LT,L-Flip,L-Flip RB,"{U,R} F R U' R' U F'
+(U') {U,L} r U' r U' R2' U R2 r' U r'
+{U,L} BR R' U R' L R L' U' R BR'",R U' BR U BR' R'
+LT,L-Flip,L-Flip LB,"(U) {U,R} R U' R' F R U' R' U F'
+{U,L} R' U' F' U L' U' L F R",R U' BR U BR' R' BR U BR' U'
+LT,L-Flip,L-Flip D,"{U,R} F' R U' R' U F
+(U) {U,L} r' F R' L R L' F' r",R' U' BR U BR' R
+LT,L-Front,L-Front L,"{U,R} R' U BR R' U R U' BR' U' R
+(U') {U,R} R U' BR' U R' U' R BR U R'
+(U') {U,L} R' U F' L R' L' R F U' R
+(U) {U,L} R' U' R BR' R r' U' R' U r BR",R F' U F U' R F' U' F U R U
+LT,L-Front,L-Front R,"(U') {U,R} F' r' L R L' r R' F
+(U) {U,L} R' F' L' U L U' F R
+{U,L} BR R' U R U' BR R' U R U' BR",R' BR U' BR' U R' U BR U' BR' R' U'
+LT,L-Front,L-Front RF,"(U) {U,R} F' r R' U R U' r' F
+{U,L} R' F L R' L' R F' R",R U' R U F' U' F R' U R' U'
+LT,L-Front,L-Front LF,"(U) {U,R} F' U R U' R' F
+(U) {U,L} BR R' L R' L' R2 BR'
+(U') {U,L} R' U' R r' U' R U R' r",R' F BR' F' BR R U
+LT,L-Front,L-Front RB,"(U) {U,R} r BR U R' U' R BR' r'
+{U,L} BR U R' U' R BR'",R F' U F U' R'
+LT,L-Front,L-Front LB,"(U') {U,R} R r' F' R U' R' U F r U' R'
+(U) {U,L} R U' F R' L R L' F' U R'
+(U') {U,L} R' U F' U L' U' L F U' R",R' BR' F BR F' R F' U F
+LT,L-Front,L-Front D,"{U,R} F' R U R' U R U' R' U' F
+{U,R} F' R U' R' U' R U R' U F
+{U,R} F' U R U R' U' R U' R' F
+{U,R} F' U' R U' R' U R U R' F
+{U,L} R' F' R U' R' F U' R BR U BR'",R' U' F BR' F' BR' U BR' R
+LT,L-Bottom,L-Bottom L,"(U') {U,R} R BR U R' U' R BR' U R'
+(U) {U,L} R' U' R BR F R' U R U' F' BR'",BR' F BR F' R BR' F BR F' R' U
+LT,L-Bottom,L-Bottom R,"(U) {U,R} R U' R' F' R U R' U' F
+(U) {U,L} R' F' L' U' L U F R",R' U BR U' BR' R BR U BR' U'
+LT,L-Bottom,L-Bottom F,"(U) {U,R} F' L R' L' r U R U' r' F
+{U,L} R' F' R U' BR U R' F' R U' BR",R BR F R' U BR' U' BR R F' BR' R'
+LT,L-Bottom,L-Bottom RF,"(U') {U,R} R U' R' U F' L R' L' R F
+{U,L} R' F U' L' U L F' R
+{U,L} BR' U' R' U' F' U F R U' BR",R' BR' F BR F' R U BR U' BR'
+LT,L-Bottom,L-Bottom LF,"(U) {U,R} R U' r' L R' L' r
+(U) {U,L} BR R' L R BR' R' L' R",R F U BR U' BR' F' R' U'
+LT,L-Bottom,L-Bottom RB,"{U,R} F R U' R' U' R U' R' F'
+{U,L} BR R' U' R U' R' U' R BR'
+(U') {U,L} R' U' F U R U' R' F' R",R BR U BR' U BR U BR' R'
+LT,L-Bottom,L-Bottom LB,"(U') {U,R} F R U' R' U F' L R' L' R
+(U') {U,L} R' U F' r U R' U' R r' F R",BR' F BR F' R U' BR U BR' R' U

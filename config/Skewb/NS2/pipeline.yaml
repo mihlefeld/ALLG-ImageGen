@@ -1,6 +1,7 @@
 name: Skewb Alg Trainer
-vis: config/Skewb/Full/vis.yaml
+vis: config/Skewb/L2L/vis.yaml
 puzzle: config/Skewb/puzzle.yaml
+destination: alggen/SKEWB/NS2
 metadata:
   trainerTitle: Skewb Alg Trainer
   preRotations:
@@ -46,7 +47,7 @@ parser:
   document_format: allg-csv-skewb
   notation: cleanup
   source_link: null
-  source_path: data/Skewb/NS2/skewb_algs.csv
+  source_path: algdocs/Skewb/ns2.csv
   algsets:
   - NS2
   - EG2

@@ -1,6 +1,7 @@
 name: 2×2 FH Trainer
 vis: config/2x2/LL/vis.yaml
 puzzle: config/2x2/puzzle.yaml
+destination: alggen/2X2/FH
 metadata:
   trainerTitle: 2×2 FH Trainer
   preRotations:
@@ -52,7 +53,7 @@ parser:
   document_format: allg-csv
   notation: cleanup
   source_link: null
-  source_path: data/2x2/FH/2x2_fh.csv
+  source_path: algdocs/2x2/fh.csv
   algsets:
   - FH-U
   - FH-T

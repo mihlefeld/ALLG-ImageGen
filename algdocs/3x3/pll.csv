@@ -1,0 +1,58 @@
+,Algset,Group,Name,Algs
+1,PLL,Adjacent,Aa,"x R' U R' D2 R U' R' D2 R2
+R' B' R2 D R' U' R D' R' U R' B R
+R' D' R U2 R' D R U' R' D' R U' R' D R
+U F' R' F R U' R' F' R2 U R' U' R' F R"
+2,PLL,Adjacent,Ab,"x R2 D2 R U R' D2 R U' R x'
+R' B' R U' R D R' U R D' R2' B R
+R' D' R U R' D R U R' D' R U2 R' D R
+R' F' R U R U' R2' F R U R' F' R F"
+3,PLL,Adjacent,F,"R' U' F' R U R' U' R' F R2 U' R' U' R U R' U R
+S' R U' R2' F R U R U' R2' F' R f R' F' R
+U' R' U R U' R2 F' U' F U R F R' F' R2"
+4,PLL,Adjacent,Ga,"R2 U R' U R' U' R U' R2 D U' R' U R D'
+R2 u R' U R' U' R u' R2 F' U F"
+5,PLL,Adjacent,Gb,"R' U' R U D' R2 U R' U R U' R U' R2 D
+y' l U R' D R U R' D' F r U' r' R U2 R' x
+y F' U' F R2 u R' U R U' R u' R2"
+6,PLL,Adjacent,Gc,"y2 R2 F2 R U2 R U2 R' F R U R' U' R' F R2
+R2 U' R U' R U R' U R2 D' U R U' R' D
+R2 u' R U' R U R' u R2 f R' f'"
+7,PLL,Adjacent,Gd,R U R' U' D R2 U' R U' R' U R' U R2 D'
+8,PLL,Adjacent,Ja,"y2 x R2 F R F' R U2 r' U r U2 x'
+y R' U L' U2 R U' R' U2 R L"
+9,PLL,Adjacent,Jb,R U R' F' R U R' U' R' F R2 U' R'
+10,PLL,Adjacent,Ra,"R U' R' U' R U R D R' U' R D' R' U2 R'
+R U R' F' R U2 R' U2 R' F R U R U2 R'"
+11,PLL,Adjacent,Rb,"R' U2 R U2 R' F R U R' U' R' F' R2
+R' U2 R' D' R U' R' D R U R U' R' U' R"
+12,PLL,Adjacent,T,R U R' U' R' F R2 U' R' U' R U R' F'
+13,PLL,Opposite,E,"x' R U' R' D R U R' D' R U R' D R U' R' D'
+R' U' R' D' R U' R' D R U R' D' R U R' D R2"
+14,PLL,Opposite,Na,"R F U' R' U R U F' R2' F' R U R U' R' F
+F' R U R' U' R' F R2 F U' R' U' R U F' R'
+R U R' U R U R' F' R U R' U' R' F R2 U' R' U2 R U' R'
+f R' F R2 f' U S R' F R2 f' U F'"
+15,PLL,Opposite,Nb,"r' D' F r U' r' F' D r2 U r' U' r' F r F'
+R' U R U' R' F' U' F R U R' U' R U' f R f'
+z U' R D' R2' U R' D U' R D' R2 U R' D z'
+R2' U' R2 U D R2' D' R2 U2 R2' U' R2 U D R2' D' R2"
+16,PLL,Opposite,V,"R' U R' d' R' F' R2 U' R' U R' F R F
+U F' U F' U' R' F' R2 U' R' U R' F R F
+R' U R U' R' f' U' R U2 R' U' R U' R' f R
+R' U R' U' R D' R' D R' U D' R2 U' R2' D R2"
+17,PLL,Opposite,Y,"F R U' R' U' R U R' F' R U R' U' R' F R F'
+F R' F R2 U' R' U' R U R' F' R U R' U' F'
+F R' F' R U R U' R2' U' R U R f' U' f"
+18,PLL,Solved,Ua,"M2 U M U2 M' U M2
+U' R2 U' S' U2 S U' R2
+U2 M2 U M' U2 M U M2
+U2 R U R' U R' U' R2 U' R' U R' U R"
+19,PLL,Solved,Ub,"M2 U' M U2 M' U' M2
+U' R2 U' S R2' S' R2 U R2
+U2 M2 U' M' U2 M U' M2
+U' R2' U R2 S R2' S' U' R2"
+20,PLL,Solved,H,"M2 U' M2 U2 M2 U' M2
+M2 U M2 U2 M2 U M2"
+21,PLL,Solved,Z,"M2 U2 M U' M2 U' M2 U' M
+M2 U2 M U M2 U M2 U M"

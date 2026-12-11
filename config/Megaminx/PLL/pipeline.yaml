@@ -1,6 +1,7 @@
 name: Megaminx PLL Trainer
 vis: config/Megaminx/LL/vis.yaml
 puzzle: config/Megaminx/puzzle.yaml
+destination: alggen/MEGAMINX/PLL
 metadata:
   trainerTitle: Megaminx PLL Trainer
   preRotations:
@@ -37,7 +38,7 @@ parser:
   document_format: allg-csv
   notation: cleanup
   source_link: null
-  source_path: data/Megaminx/PLL/megaminx_pll.csv
+  source_path: algdocs/Megaminx/pll.csv
   algsets:
   - PLL
   refrot:

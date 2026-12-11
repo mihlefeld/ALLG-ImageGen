@@ -1,6 +1,7 @@
 name: FTO LT Trainer
 vis: config/FTO/LT/vis.yaml
 puzzle: config/FTO/puzzle.yaml
+destination: alggen/FTO/LT
 metadata:
   trainerTitle: FTO LT Trainer
   preRotations:
@@ -32,7 +33,7 @@ parser:
   document_format: allg-csv
   notation: fto-bracket
   source_link: null
-  source_path: data/FTO/LT/ftolt.csv
+  source_path: algdocs/FTO/lt.csv
   algsets:
   - LT
   refrot:

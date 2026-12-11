@@ -1,6 +1,7 @@
 name: 5×5 L2E Trainer
 vis: config/5x5/L2E/vis.yaml
 puzzle: config/5x5/puzzle.yaml
+destination: alggen/5X5/L2E
 metadata:
   trainerTitle: 5×5 L2E Trainer
   preRotations:
@@ -27,7 +28,7 @@ parser:
   document_format: allg-csv
   notation: cleanup
   source_link: null
-  source_path: data/5x5/L2E/5x5l2e.csv
+  source_path: algdocs/5x5/l2e.csv
   algsets:
   - L2E
   refrot: null

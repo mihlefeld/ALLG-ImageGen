@@ -1,6 +1,7 @@
 name: 3x3 EFSO Trainer
 vis: config/3x3/EFSO/vis.yaml
 puzzle: config/3x3/puzzle.yaml
+destination: alggen/3X3/EFSO
 metadata:
   trainerTitle: 3x3 EFSO Trainer
   preRotations:
@@ -34,7 +35,7 @@ parser:
   document_format: allg-csv
   notation: cleanup
   source_link: null
-  source_path: data/3x3/EFSO/3x3efso.csv
+  source_path: algdocs/3x3/efso.csv
   algsets:
   - EFSO
   refrot:

@@ -1,6 +1,7 @@
 name: Skewb L6C Trainer
-vis: config/Skewb/Full/vis.yaml
+vis: config/Skewb/L2L/vis.yaml
 puzzle: config/Skewb/puzzle.yaml
+destination: alggen/SKEWB/L6C
 metadata:
   trainerTitle: Skewb L6C Trainer
   preRotations:
@@ -46,7 +47,7 @@ parser:
   document_format: allg-csv-skewb
   notation: cleanup
   source_link: null
-  source_path: data/Skewb/Other/skewbl6c.csv
+  source_path: algdocs/Skewb/l6c.csv
   algsets:
   - L6C
   refrot:

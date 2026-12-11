@@ -1,6 +1,7 @@
 name: Square-1 CPEP Trainer
 vis: config/Square-1/Full/vis.yaml
 puzzle: config/Square-1/puzzle.yaml
+destination: alggen/SQUARE-1/CPEP
 metadata:
   trainerTitle: Square-1 CPEP Trainer
   preRotations:
@@ -57,7 +58,7 @@ parser:
   document_format: allg-csv
   notation: sq1-slash
   source_link: null
-  source_path: data/Sq1/CPEP/sq1cpep.csv
+  source_path: algdocs/Square-1/cpep.csv
   algsets:
   - CP
   - EP

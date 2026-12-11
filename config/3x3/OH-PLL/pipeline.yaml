@@ -1,6 +1,7 @@
 name: OH PLL Trainer
 vis: config/3x3/LL/vis.yaml
 puzzle: config/3x3/puzzle.yaml
+destination: alggen/3X3/OH-PLL
 metadata:
   trainerTitle: OH PLL Trainer
   preRotations:
@@ -33,7 +34,7 @@ parser:
   document_format: allg-csv
   notation: cleanup
   source_link: null
-  source_path: data/3x3/OH-PLL/oh-pll.csv
+  source_path: algdocs/3x3/oh-pll.csv
   algsets:
   - PLL
   refrot:

@@ -1,0 +1,244 @@
+Algset,Group,Name,Algs
+FH-U,Sune,Sune easy,R' F R2 F' U' R2
+FH-U,Sune,Sune Diag,R2 U' R U R2 U' R U' R
+FH-U,Sune,Suen Niklas Diag,F R2 F' U2 R U' R
+FH-U,Sune,Sune Niklas,L' U L U2 R U' R F
+FH-U,Sune,Sune opposite,R U' R U2 F' U2 F
+FH-U,Sune,Sune Opp/Opp,"F R F2 L' U2 B2 L F
+F R U2 F2 R F2 R F"
+FH-U,Anti-Sune,Anti easy,R2 U F R2 F' R
+FH-U,Anti-Sune,Anti Diag,R2 U R' U' R2 U R' U R'
+FH-U,Anti-Sune,Anti Niklas Diag,F' U2 F U2 R' U R'
+FH-U,Anti-Sune,Anti Niklas,"F' R2 U' R' U' F' R U R
+F R F' U2 R U R U2 R
+F' R' U R' U2 R' F' R"
+FH-U,Anti-Sune,Anti Opposite,R' U R' U2 F R2 F'
+FH-U,Anti-Sune,Anti Opp/Opp,R' F R' F' U2' R2' F R2 F'
+FH-U,Pi,Pi easy,"R' U' F R' F' R' U' R2 U' R'
+F2 R U R' F R F' U' F R2"
+FH-U,Pi,Pi Diag,(y) F2 U' R' F2 R2 U R' U' F' (y')
+FH-U,Pi,Pi Bars,R' F R F' R' U R'
+FH-U,Pi,Pi Schach,F' U2 R' U R' F U2 R' F'
+FH-U,Pi,Pi DL,R' U' R' U2' R' F R2 F'
+FH-U,Pi,Pi DR,"R' F' U F R U' R U' R
+F R2 F' R2 U R U R2"
+FH-U,U,U easy,R U R2 U' R2 U R2 U' R2 U R'
+FH-U,U,U RU,R' U' R2 U2 R2 F' U F R
+FH-U,U,U Bars,"(y) R F2 R2 U2 R (y')
+y' F R U' R' F R U' R' F R U' R' y"
+FH-U,U,U Opp,R U' F' U2 R U' R' F' R2 F'
+FH-U,U,U B,"y L' F2 L U' L U' L'
+R F' U' R2 F U2 F'"
+FH-U,U,U F,R' F R U2 F' R2 F
+FH-U,L,L left,R F' U F R2 U2 R' U R'
+FH-U,L,L right,R' F R' F' R2 U2 R U' R
+FH-U,L,L Diag,"R' U R2' U' R
+R U' R2 U R'"
+FH-U,L,L RU,"R F' U' F R2 U2' F R2 F'
+F' U R' F2 U' R F U2 R' U"
+FH-U,L,L Top Equal ADJ,(y') R U R' U R' F2 R (x y')
+FH-U,L,L Top Equal Opp,F' R2 F U2' R' F' R
+FH-U,T,T right,R' U R' U2 R2 F R F' R
+FH-U,T,T left,R U' R U2 R2 F' U' F R'
+FH-U,T,T doof,"R2 F' U' R2 F' R2 U' F R2
+R U R' U R U2 R2 U R2 U' R"
+FH-U,T,T RU,R' F' U' F R2 U2 R2 U R
+FH-U,T,T Opp ,R F' U F U' R' U R U2 R2
+FH-U,T,T PLL,R2 F R2 F' R2
+FH-U,H,H easy,R' F R U2 R2 U F R'
+FH-U,H,H Diag,R U R2 U R2 U R
+FH-U,H,H lang,"F' U' R2 F U' F U' R2 F'
+F' U2 F2 R2 F' R U2 R2"
+FH-U,H,H kurz,"F R F' U' R U' R
+R U' R F R' F' R"
+FH-U,O,AS,R' F2 U R2 U' F2 R
+FH-U,O,DS,R2 U R' U2 R' U2 R' U R2
+FH-U,O,S,x2 F R U R' U2 F' R U' R' F (x2)
+FH-T,Sune,Sune easy,R' F R' F' R U' F R' F' R
+FH-T,Sune,Sune Diag,R' U2 R U2 R' U R U' R'
+FH-T,Sune,Suen Niklas Diag,x) R U' R2 U R2 U (x')
+FH-T,Sune,Sune Niklas,"R' F' U2 F R U R'
+R' U R U' R' F' U2 F"
+FH-T,Sune,Sune opposite,(y') R U2 R U2' R' F (z')
+FH-T,Sune,Sune Opp/Opp,"F' U' F U' R U R' U' R
+R U' R' U R U' F R' F'"
+FH-T,Anti-Sune,Anti easy,R2 F' R U' F R' F2 R
+FH-T,Anti-Sune,Anti Diag,R U R' U' R U2 R' U2 R
+FH-T,Anti-Sune,Anti Niklas Diag,(y') B' R U2 R' U2 R' (y)
+FH-T,Anti-Sune,Anti Niklas,R U' R' F' U2 F R
+FH-T,Anti-Sune,Anti Opposite,(x) U' R2' U' R2 U R' (x')
+FH-T,Anti-Sune,Anti Opp/Opp,F R F' U R' U' R U R'
+FH-T,Pi,Pi easy,"R' F' U' R U' R' F2
+R2' F R F' U' R' F R F"
+FH-T,Pi,Pi Diag,R2 U R' U R U2' R2' U R
+FH-T,Pi,Pi Bars,R' U2 R2 F R F' R U' R' U R'
+FH-T,Pi,Pi Schach,R2 U' R' U R U' F R' F' R
+FH-T,Pi,Pi DL,"F R F' U2' R' F' U2' F
+(y) R U R' U' R U2 R' F' (y') "
+FH-T,Pi,Pi DR,(y') R' U' R U R' U2 R B (y)
+FH-T,U,U easy,"F2 R U R' F U R
+R' U R U' R U R' U R U2 R2"
+FH-T,U,U RU,F' U R' F2 R U2 F U R
+FH-T,U,U Bars,F2 R F2 R' F2
+FH-T,U,U Opp,R' F R' F' R U2 F' U F
+FH-T,U,U B,R' U' R U R2 F R F'
+FH-T,U,U F,R U R' F R' F' R2
+FH-T,L,L left,(y') B' R U' R U' R' U R'
+FH-T,L,L right,(y') R2' U' R2 U R2' U' F (z')
+FH-T,L,L Diag,F2 R2 U' R' U R' F R2 U' R
+FH-T,L,L RU,"R' F R2 U R' F U' F' R
+R' F R2 F' U' R' U2 R2 U R2
+R' F R2 F' R U R' U R' U' R"
+FH-T,L,L Top Equal ADJ,F R' F' R2 U' R' U R
+FH-T,L,L Top Equal Opp,R2' F R F' R U' R'
+FH-T,T,T right,"R2 F R F' U R U2 R'
+R' D R2 U' R2 U R2"
+FH-T,T,T left,"F R' F' R2 U2 R' U2 R
+R D' R2 U R2 U' R2"
+FH-T,T,T doof,"R' U R2 U R2 U' R2
+R U' R2 U' R2' U R2"
+FH-T,T,T RU,"R' F R F' U R U' F R' F'
+R2 F' R U' F U R' F R"
+FH-T,T,T Opp ,F' U' F U2 R' F R F' R
+FH-T,T,T PLL,R' F R' F' R2 U R' F' U2 F
+FH-T,H,H easy,R' U2 F2 R F2 R' F2 R'
+FH-T,H,H Diag,"R' U2 R U2 R' U2 R U2 R'
+R U2 R' U2 R U2 R' U2 R"
+FH-T,H,H lang,R' F R F' U2 R U R' U' R
+FH-T,H,H kurz,R2' F' R F R' F R2 U R' F'
+FH-T,O,AS,R U' R' U R' F R F' R
+FH-T,O,DS,"R U R' U' R U' R' U R
+R U2 R U2 R' U2 R'
+R' U2 R' U2 R U2 R"
+FH-T,O,S,F' R F U2 F2 R F R' F
+U-FH,Sune,Sune easy,"R U2' R' U R' U' R2 U R' U' R
+F2 R U R U2 R2 F' U R"
+U-FH,Sune,Sune Diag,R' U' R F' U' F R2
+U-FH,Sune,Suen Niklas Diag,R2 U' R2 U' R U' R' F R' F'
+U-FH,Sune,Sune Niklas,R F R' F' R U2' R' U R
+U-FH,Sune,Sune opposite,R2 U R2 F' U' F U2 R
+U-FH,Sune,Sune Opp/Opp,"R' U' F' U' F R' U R'
+R U' R2' F R' F' R U' R2
+F R F' U2 R' U2 R' U R'"
+U-FH,Anti-Sune,Anti easy,R' U2 R U' R U R2 U' R U R'
+U-FH,Anti-Sune,Anti Diag,"R U R' F R F' R2
+R2 U' F R F' R U2 R'"
+U-FH,Anti-Sune,Anti Niklas Diag,R2 F2 R U R' U2 F U' R2
+U-FH,Anti-Sune,Anti Niklas,"R2' U' R U2 R' F R F'
+R F R' F' R U2' R' U R"
+U-FH,Anti-Sune,Anti Opposite,R2 U' R2 F R F' U2 R'
+U-FH,Anti-Sune,Anti Opp/Opp,"R U F R F' R U' R
+F' U' F U2 R U2 R U' R"
+U-FH,Pi,Pi easy,R2 U R' U R' U R
+U-FH,Pi,Pi Diag,"F' U R' U2 F R F R
+F2 R U' R2 U2 R' F R2"
+U-FH,Pi,Pi Bars,R' F R' F' U' R' U2 R'
+U-FH,Pi,Pi Schach,R U2 R2' F' R' U' R U' F
+U-FH,Pi,Pi DL,F' U' F R2 U R' U2' R
+U-FH,Pi,Pi DR,"R U' R' U' R2 U' F R F'
+F R F' R2 U' R U2 R'"
+U-FH,U,U easy,R F R' F U2 R' U' R U' F2
+U-FH,U,U RU,R2 U R2' U2 R
+U-FH,U,U Bars,"F' U' F R2 U2 R' U R
+F R F' R2' U2' R U' R'"
+U-FH,U,U Opp,(y') R2 U' R2 U R2 B2 U' B
+U-FH,U,U B,"R' F2 R' U' R2 U R' F
+R2 U' R2 U R' F R' F' R"
+U-FH,U,U F,"R' F R' F' R U' R' U R'
+R F R' F' R U R' U2 R"
+U-FH,L,L left,F' U' R' F U' R U' F R2
+U-FH,L,L right,F R U R' F U' R F' R2
+U-FH,L,L Diag,R2 U' R2 U' F R' F' R'
+U-FH,L,L RU,"R U2 R U2 R' U R2 U R'
+R U' R U R' U2 R U' R U R'"
+U-FH,L,L Top Equal ADJ,F' U2 F R U R U' R
+U-FH,L,L Top Equal Opp,"R' F' U2 F R' U R'
+R' U R' F' U' F R2 U2 R'"
+U-FH,T,T right,"R2 U' R U2 F' U' F
+R F U2 R' U' R' F2 R2"
+U-FH,T,T left,R2 U R' U2 F R F'
+U-FH,T,T doof,F' U' F R2 U' F R F'
+U-FH,T,T RU,R2 U2 R U R' U R U' R' U R'
+U-FH,T,T Opp ,F' R' U' R U' F R2
+U-FH,T,T PLL,R F R' F' R2 U' R2 F' U' F R2
+U-FH,H,H easy,R F R' F' R U' F R F'
+U-FH,H,H Diag,R2 U R' U R' F' U F R
+U-FH,H,H lang,R' F U R U' R' U2' R2' F
+U-FH,H,H kurz,R' F U2' F R2 F
+U-FH,O,AS,"R2 U' F2 R U2 R U2 R' F2
+R2 F' R2 F' R2 F R2 U' R2"
+U-FH,O,DS,F R F R' U' R F2 R2
+U-FH,O,T,"F2 R2 U' R' U R' F U' R
+R2 U R2 F2 R U R' F U' R"
+T-FH,Sune,Suen easy,"R U' R' U R2 U' R' U R' U2 R
+R' U2 R U' R U' R' U R2 U' R'"
+T-FH,Sune,Sune Diag,"R2 F R' F' R U' R'
+R U2 R' F R' F' U R2"
+T-FH,Sune,Suen Niklas Diag,R U2 F R' F' R2 U R2
+T-FH,Sune,Sune Niklas,"F R' F' R U2' R' U R2
+R U2 R U R2 F R2 F'"
+T-FH,Sune,Sune opposite,"R' F' U' F U2 R' F R2 F' R'
+F U' R2 U' R' U F2 R'"
+T-FH,Sune,Sune Opp/Opp,"R' U R' F R' F' U' R'
+y F R U R' U2 R U R' F R U' R'
+R2' U' R F' U' F R2 U' R"
+T-FH,Anti-Sune,Anti easy,"F' R U' R' F2 R' U R2
+y F' R U R' F' R U2 R' U' R U R'"
+T-FH,Anti-Sune,Anti Diag,"R2 F' U F R' U R
+R U2 R2 F R F' R' U R2"
+T-FH,Anti-Sune,Anti Niklas Diag,F R' F' U' R' U' R2 U' R2
+T-FH,Anti-Sune,Anti Niklas,"R' U' R U2 R' F R F' R'
+R U R2 F' U' F R' U2 R2"
+T-FH,Anti-Sune,Anti Opposite,"F R F' R U R' U R2 U R2
+F' R U' F2 R U' R2 F2"
+T-FH,Anti-Sune,Anti Opp/Opp,"R2 U R' F R F' R2 U R'
+R' U' R2 U2 R2 F R F' R U R2"
+T-FH,Pi,Pi easy,"R U R' U R' U R2
+R U2 R2 U' R U2 R2"
+T-FH,Pi,Pi Tiag,R2 F' R' U2 R2 U' R' F2
+T-FH,Pi,Pi Bars,"F U2 F R2 F R'
+y' x' R F2 R U2 R U' x y"
+T-FH,Pi,Pi Schach,"F' R2 U2 R U R' U' F' R
+R' U' R2 U' R2 F R F' R' U' R"
+T-FH,Pi,Pi DL,"F R' F' U2 R U R' U2 R2
+F R' F' U2 R U R U2 R2"
+T-FH,Pi,Pi DR,R' U2 R U' R2 F' U F
+T-FH,U,U easy,"R U R' U R' F R F' R' U R2
+R' U' R U' R F' U' F R U' R2"
+T-FH,U,U RU,"R' U R' U' R U R' U R U2 R2
+R2 U2 R' U2 R U2 R2 U' R2"
+T-FH,U,U Bars,R U R' U2' R2 F R' F'
+T-FH,U,U Opp,"y F2 R U' R' U' R' F' R
+B2 R' U R U R B R'"
+T-FH,U,U B,R' U R' F R2 F' R'
+T-FH,U,U F,"R U' R F' U2 F R
+R2 U R U R' U' F R2 F'"
+T-FH,L,L left,F R' F' U2 R U' R2
+T-FH,L,L right,"F' U F U2 R' U R2
+R2 F2 R U R U2 F' R"
+T-FH,L,L Diag,"R' F' U' F U' R2 U' R2
+F2 R2 U R' U R' U' F R2"
+T-FH,L,L RU,R U' R' U R' U2 R U' R' U R'
+T-FH,L,L Top Equal ADJ,R' F R F' R U' R2 U R2
+T-FH,L,L Top Equal Opp,"R' U2 R U' R' F R F' R'
+R U' R U R' F R F' R"
+T-FH,T,T right,"(y) F' U R' F' R2 U R' F' (y')
+R2 F2 U' R' U R2 F' R'"
+T-FH,T,T left,"(y) F U' R U R2 F' R F (y')
+R U' F R F2 U' F R"
+T-FH,T,T doof,"(y) R' F R U' F2 R U' R' (y')
+R' U2 R U' F R F' R U' R2"
+T-FH,T,T RU,"R' U2 R2 U' R2
+R U2 R2 U R2"
+T-FH,T,T Opp ,R U2 R' F R F' U R U2 R
+T-FH,T,T PLL,"F' R U' R U' R2 F' R2 F'
+R U' R2 F R2 F' U R' U2 R"
+T-FH,H,H easy,R U' R' U R' U R' U2 R'
+T-FH,H,H Diag,"R' F' U' F R U' R U' R2
+R U2 F R2 F' R2 U R2"
+T-FH,H,H lang,F' U R' U R' U2 R2 F' R
+T-FH,H,H kurz,R U2' R U F R F' R
+T-FH,O,AS,R' F R' F' U2 R U' R U R'
+T-FH,O,DS,"(y) R' F R F R' F R2 U' R' (y')
+R2 F2 R F' R' F U F"
+T-FH,O,S,R' U F' R U' R U R2 F2

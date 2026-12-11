@@ -1,6 +1,7 @@
 name: 2×2 TEG Trainer
 vis: config/2x2/LL/vis.yaml
 puzzle: config/2x2/puzzle.yaml
+destination: alggen/2X2/TEG
 metadata:
   trainerTitle: 2×2 TEG Trainer
   preRotations:
@@ -52,7 +53,7 @@ parser:
   document_format: allg-csv
   notation: cleanup
   source_link: null
-  source_path: data/2x2/TEG/2x2teg.csv
+  source_path: algdocs/2x2/teg.csv
   algsets:
   - TCLL+
   - TCLL-

@@ -1,0 +1,796 @@
+Algset,Group,Name,Algs
+T-ZBLL,2GLL,2GLL1,"R U R' U R U2 R' U2 R' U' R U' R' U2 R
+R U R' U R U2 R' z U' R' U R' U' R2 U z' 
+R U R' U' R' U R U2 R U2 R' U R' U2 R"
+T-ZBLL,2GLL,2GLL2,"(U) R' U R U2 R' U' R U' R U R' U' R' U' R U R U' R' 
+(U') R U' R' U2 R U R' U R' U' R U R U R' U' R' U R"
+T-ZBLL,2GLL,2GLL3,(U) R U2 R' U' R U' R2 U2 R U R' U R
+T-ZBLL,2GLL,2GLL4,(U') R' U2 R U R' U R2 U2 R' U' R U' R'
+T-ZBLL,2GLL,2GLL5,"R U R' U R U2 R' U' R U2 R' U' R U' R'
+(U) R' U R U2 R' U' R U2 R' U' R U' R' U R"
+T-ZBLL,2GLL,2GLL6,(U') R U' R' U2 R U R' U2 R U R' U R U' R'
+T-ZBLL,2GLL,2GLL7,(U) R U2 R' U' R U' R' U R U R' U R U2 R' 
+T-ZBLL,2GLL,2GLL8,(U') R' U2 R U R' U R U' R' U' R U' R' U2 R
+T-ZBLL,2GLL,2GLL9,R U R' U R U' R' U R' U' R2 U' R2 U2 R
+T-ZBLL,2GLL,2GLL10,"(U') R' U R' U2 R' U2 R U' R' U' R U R U' R
+(U) R' U R2 U R' U R' U' R U' R' U' R U R U' R'
+R' U' R U' R' U R U' R U R2 U R2 U2 R'
+z U' R' U R' U' R U R' U R U2 R U2 R2 U'"
+T-ZBLL,2GLL,2GLL11,R U R2 U' R2 U' R2 U2 R U' R U' R'
+T-ZBLL,2GLL,2GLL12,"R' U' R2 U R2 U R2 U2 R' U R' U R
+(U) R U2 R' U2 R' U2 R U R U' R' U R' U R
+(U') R' U2 R U2 R U2 R' U' R U' R' U R' U R"
+T-ZBLL,Diag,Diag1," (U') R U' R2 D' r U2 r' D R2 U R'
+(U) L' U2 R U' R' U2 L R U R' U' R U' R'"
+T-ZBLL,Diag,Diag2,"(U') R' U' R U' R' U R U' F U' R' U' R U F'
+(U) R' U R2 D r' U2 r D' R2 U' R"
+T-ZBLL,Diag,Diag3,"(U2) R U R' U R U R2 D' r U2 r' D R2 U R'
+(U) R' U2 R U R' U' R L U' R' U L' U R U' R' U2 R"
+T-ZBLL,Diag,Diag4,"(U2) R U' R2 D' r U2 r' D R2 U' R' U' R U' R'
+(U2) R' U' R U' R' U' R2 D r' U2 r D' R2 U' R"
+T-ZBLL,Diag,Diag5,"R U2 R' U' R U L' U L U2 R' L' U L
+R U2 R' U' R U L' U R' U' L R U2 R'"
+T-ZBLL,Diag,Diag6,R' U2 R U R' U' L U' R U L' R' U2 R
+T-ZBLL,Diag,Diag7,"(U2) R U2 R' L' U R U' L U' R' U R U2 R'
+R2 U' R U F' U2 R' U2 R F U' R
+(U2) L' U' L R U2 L' U' L U' R' U R U2 R'"
+T-ZBLL,Diag,Diag8,(U2) R' U2 R L U' R' U L' U R U' R' U2 R
+T-ZBLL,Diag,Diag9,"(U) F U' R U' R' U R' U2 R U R' U R U' R U' R' U' F'
+(U') R' U2 R U' z U' R D' R' U2 R' D R U'
+L U' R' U L2 U R U' L U R' U2 R"
+T-ZBLL,Diag,Diag10," (U') R2 F R U R' U' R' F' R' U' R2 U2 R U2 R
+(U) R U R' U R U' R' U R L' U L U2 R' U' L' U2 L"
+T-ZBLL,Diag,Diag11,"(U') R U' R' U2 R D' R U R' U2 R U R' D R'
+(U') R U' D R' U2 R D' R U R' U2 R U R2"
+T-ZBLL,Diag,Diag12,"R D' R U' R' U2 R U' R' D R' U2 R U R'
+(U) R' U D' R U2 R' D R' U' R U2 R' U' R2"
+T-ZBLL,Same/Opposite,SO1,"(U') R U' R' U2 R L U' R' U L' 
+(U) L U' R U L' R' U2 R U R'"
+T-ZBLL,Same/Opposite,SO2,(U) R' U R U2 R' L' U R U' L 
+T-ZBLL,Same/Opposite,SO3,"(U) R U R2 U2 R U R' U2 L U' R U L' R U' R'
+(U') R' U' R U R U' L U2 R' U R U2 L' R2 U R"
+T-ZBLL,Same/Opposite,SO4,"(U') F' r2 U2 R' F' R U2 r' U r'
+(U2) R' F' R U2 R' U' R U' R' F U R U2 R' U' R
+(U') r U' r U2 R' F R U2 r2 F"
+T-ZBLL,Same/Opposite,SO5,"(U') R' U' R U' R' U2 R' D' R U' R' D R U R 
+(U) R U2 R' U' R U' R' U R U' L' U R' U' L 
+R' U2 R U R2 U L U' R U R L'"
+T-ZBLL,Same/Opposite,SO6,R U2 R' U' R2 U' L' U R' U' R' L 
+T-ZBLL,Same/Opposite,SO7,(U) F U' R' U2 R U F' R' U' R U R' U R
+T-ZBLL,Same/Opposite,SO8,"R' U y' R U2 R' U' B R U R' U' R U' R'
+R' U F U2 F' U' R y' R U R' U' R U' R'"
+T-ZBLL,Same/Opposite,SO9,(U') R' U' R U' R' U R F U' R' U2 R U F'
+T-ZBLL,Same/Opposite,SO10,"(U) R U R' U R U' R' z F' R' U' R2 U R F
+(U) R U R' U R U' R' U' L' U2 R U2 R' U2 r"
+T-ZBLL,Same/Opposite,SO11,(U) R' U2 R U R' U R F U R U2 R' U R U R' F'
+T-ZBLL,Same/Opposite,SO12,(U) F R U' R' U' R U2 R' U' F' R' U' R U' R' U2 R
+T-ZBLL,Opposite/Same,OS1,(U') F R U R' U' R U' R' U' R U R' F'
+T-ZBLL,Opposite/Same,OS2,(U2) R U R' U2 R U' y R U' R' U' R U2 R' U2 F'
+T-ZBLL,Opposite/Same,OS3,"(U') F U' R' U2 R U F' U' R' U2 R
+(U') R U2 R' U R U R' y' R' U' R U2 R' U' R
+x R' U2 R' D2 R U2 R' D2 R2"
+T-ZBLL,Opposite/Same,OS4,"(U) R' U2 R U' R' U' R y R U R' U2 R U R' 
+x' R U2 R D2 R' U2 R D2 R2"
+T-ZBLL,Opposite/Same,OS5,R U R2 D' R U2 R' D R U2 R U R' U' R U' R'
+T-ZBLL,Opposite/Same,OS6,(U') R U2 R D R' U2 R D' R U' R U' R' U2 R
+T-ZBLL,Opposite/Same,OS7,"(U2) R U R' U R' D' R U' R' D R U R U2 R'
+(U) R' D' R U R' D R U2 R U2 R' U R U R'"
+T-ZBLL,Opposite/Same,OS8,(U2) R' U' R' D' R U R' D R U' R U' R' U2 R
+T-ZBLL,Opposite/Same,OS9,(U') L' R U R U' L U R' U R' U' R U' R'
+T-ZBLL,Opposite/Same,OS10,(U) L R' U' R' U L' U' R U' R U R' U R
+T-ZBLL,Opposite/Same,OS11,(U2) R' U' R U' F U' R' U R U F' R' U R
+T-ZBLL,Opposite/Same,OS12,"(U2) R U R' L' U2 R U' R' U2 L U R U' R'
+z U R U' R F' R U R' U' R' F U R' U'"
+T-ZBLL,Adjacent/Same,AS1,"r U R' U' r' F R F'
+r U R' U' z U' R z' R U'
+(U') x' D R U' R' D' R U R'"
+T-ZBLL,Adjacent/Same,AS2,R U2 R' U2 R' F R U R U' R' F'
+T-ZBLL,Adjacent/Same,AS3,(U') R' U' R U D' R U' R U R U' R2 D
+T-ZBLL,Adjacent/Same,AS4,"(U) R U R D R' U' R D' U' R' U' R U R U R U' R
+(U2) R' L' U2 R U R' U' R U' L U2 R' U R"
+T-ZBLL,Adjacent/Same,AS5,"(U') R' y' U' R' U2 R U' R' U' R B
+z F' R' U' R2 U R' U' R' U F
+(U2) f' z U' R' U2 R U' R' U' R B"
+T-ZBLL,Adjacent/Same,AS6,R U R' U' R U' R' L U' R U R' L' 
+T-ZBLL,Adjacent/Same,AS7,"(U2) R U R' U R U R' U2 R L U' R' U L' 
+(U') R' U' R U F U' R' U2 R U F' R' U2 R"
+T-ZBLL,Adjacent/Same,AS8,"R U2 R2 D R' U' R U D' R U' R2 U' R'
+(U2) R2 U R' U' R' U R' U' D U' R' U2 R u'
+(U) z U R2 U' F' R U R' U' R' F U R' U'"
+T-ZBLL,Adjacent/Same,AS9,R' U2 R U2 R' U R U' L U' R' U L' U R
+T-ZBLL,Adjacent/Same,AS10,"(U') L' U R U' L U' R' U' R U R' U' R U' R'
+(U') L' R U R' U' L U R U R' U' R U' R'"
+T-ZBLL,Adjacent/Same,AS11,R U' r' U2 y' R' U2 R U2 S'
+T-ZBLL,Adjacent/Same,AS12,"(U') R U2 R' U R U' y R U' R' U' R U2 R' U2 F'
+(U') R2 U2 R U' R' U R' U2 R' U' L U' R' U L' 
+(U') F R U R' U' R' F' U2 R U R U' R2 U2 R"
+T-ZBLL,Adjacent/Opposite,AO1,"r' U' R U L U' R' U
+F R F' r U R' U' r'
+(U2) R' F' r U R U' z U' R
+(U') x' R U R' D R U' R' u'"
+T-ZBLL,Adjacent/Opposite,AO2,(U2) R U R' U' R' F' R U2 R U2 R' F
+T-ZBLL,Adjacent/Opposite,AO3,"(U) R U R' U' D R' U R' U' R' U R2 u'
+R' U2 R' U2 R2 U F' R U R' U' R' F"
+T-ZBLL,Adjacent/Opposite,AO4,"R D R' U' R D' R2 U R U' R' U' R U R' U' R
+(U2) R L U2 R' U' R U R' U L' U2 R U' R'"
+T-ZBLL,Adjacent/Opposite,AO5,(U2) F U R U2 R' U R U R' F'
+T-ZBLL,Adjacent/Opposite,AO6,R' U' R U R' U R L' U R' U' R L 
+T-ZBLL,Adjacent/Opposite,AO7,(U2) R' U' R U' R' U' R U2 R' L' U R U' L 
+T-ZBLL,Adjacent/Opposite,AO8,(U) R' U2 R F U' R' U R U F' R' U R
+T-ZBLL,Adjacent/Opposite,AO9,R U2 R' U2 R U' R' U L' U R U' L U' R'
+T-ZBLL,Adjacent/Opposite,AO10,F U R' U' R F' R' U' R U R' U R
+T-ZBLL,Adjacent/Opposite,AO11,"R' U r U2 y R U2 R' U2 S'
+(U2) r' F R U2 y' R U2 R' U2 S'"
+T-ZBLL,Adjacent/Opposite,AO12,(U) R2 U2 R' U R U' R U2 R U L' U R U' L 
+U-ZBLL,2GLL,2GLL1,"(U) R U2 R' U' R U' R' U2 R' U2 R U R' U R
+(U) R U2 R' U' R U' R' z U' R2 U R U' R U
+(U) R' U2 R U' R U2 R' U2 R' U' R U R U' R'"
+U-ZBLL,2GLL,2GLL2,"R U R' U' R U' R U2 R2 U' R U R' U' R2 U' R2
+(U2) R' U' R U R U' R' U' R' U R U' R U' R' U2 R U R'"
+U-ZBLL,2GLL,2GLL3,(U2) R U R' U R U2 R2 U' R U' R' U2 R
+U-ZBLL,2GLL,2GLL4,R' U' R U' R' U2 R2 U R' U R U2 R'
+U-ZBLL,2GLL,2GLL5,"(U') R' U' R U R' U R U2 R' U R U2 R' U' R
+(U2) R U R' U R U2 R' U R U2 R' U' R U' R'"
+U-ZBLL,2GLL,2GLL6,(U') R U R' U' R U' R' U2 R U' R' U2 R U R'
+U-ZBLL,2GLL,2GLL7,(U) R U2 R' U' R U' R' U' R U R' U R U2 R'
+U-ZBLL,2GLL,2GLL8,(U) R' U2 R U R' U R U R' U' R U' R' U2 R
+U-ZBLL,2GLL,2GLL9,"(U) R U2 R2 U' R2 U' R' U R' U' R U R' U R
+(U) R' U R' U' R' U R U R' U2 R U2 R U' R"
+U-ZBLL,2GLL,2GLL10,"(U) R U' R U R U' R' U' R U2 R' U2 R' U R'
+(U) R' U2 R2 U R2 U R U' R U R' U' R U' R'"
+U-ZBLL,2GLL,2GLL11,"(U2) R U R' U R' U2 R2 U R2 U R2 U' R'
+(U2) R U R' U R' U' R U R U2 R' U2 R' U2 R"
+U-ZBLL,2GLL,2GLL12,"R' U' R U' R U2 R2 U' R2 U' R2 U R
+R' U' R U' R U R' U' R' U2 R U2 R U2 R'"
+U-ZBLL,Diag,Diag1,R U R' L' U2 R U' R' U' R U' R' L 
+U-ZBLL,Diag,Diag2,"(U2) R U R' U L' R U R' U' L U' R U' R'
+z U' R' U D R2 U' R U R U R U' u'
+(U2) R U' F' U2 R' U R U R' U2 R U' F R'"
+U-ZBLL,Diag,Diag3,R' U2 R F U' R' U' R U F'
+U-ZBLL,Diag,Diag4,z U R2 U' F' R U R U' R' F 
+U-ZBLL,Diag,Diag5,"R U' R' U' R U R D R' U R D' R2
+R' D R2 U' R' U' R U2 R2 D' R
+R U' R' U' R U2 R2 D' R U R' D R"
+U-ZBLL,Diag,Diag6,(U') F U' R' U R U F' R' U2 R
+U-ZBLL,Diag,Diag7,"(U') R U2 R' L' U R U' R' L U' R U' R'
+(U') R U2 R' U' L' U2 R U' R' U' R U' R' L"
+U-ZBLL,Diag,Diag8,"(U) R' U' R U' R' L U' R U L' R' U2 R
+F U R' U' R U' R' U' R U F' R' U2 R
+(U') z U' R' U R' U' z' R U' R' U2 L R U' R'"
+U-ZBLL,Diag,Diag9,"(U) F U R U' R' F' R U R' U' M' U R U' r'
+(U')  r U R' U' r' R U R U' R' F R U R' U' F'"
+U-ZBLL,Diag,Diag10,F R U' R' U' R U2 R' U' R U' R' U' R U2 R' U' F'
+U-ZBLL,Diag,Diag11,F U R U2 R2 U2 R U R' U R U2 R U R' F' 
+U-ZBLL,Diag,Diag12,F R U' R' U2 R' U' R U' R' U2 R2 U2 R' U' F'
+U-ZBLL,Same/Same,SS,"R U' R' U R U' f' y' U' R U' R' U' r y R2
+R U' R' U F' r U' r' x U2 R' U R U'
+R U' R2 U' R U' F U' R' U' R U F' U2 R U R'"
+U-ZBLL,Same/Same,SS,"(U2) F R U R' U' R2 U' R' U R U R F' U R' U' R
+(U2) R' U R U' x' z R U' R U R2 z' R U' R' U
+(U2) R' U R U' x' z R U' R U z' U2 R U' R' U"
+U-ZBLL,Same/Same,SS,"R U' R' U R U' L U r' F U2 R U2 R2
+R U' R' U R U' z U R U' R U z' R' U2 R U2 R' L'"
+U-ZBLL,Same/Same,SS,"(U) R' U2 L U' L' R U R' U2 L U' R U' L' 
+R' U2 R U R' U2 R U2 F U' R' U R U F' U R' U' R
+(U) R' U R U' F U' R' U' R U F' U2 R' U2 R U' R' U2 R"
+U-ZBLL,Same/Same,SS,"R F U R' U2 R' U' R U R F' R U R U' R2
+(U) R U' z U R U' R z' R' U' L U2 R U2 R' L'"
+U-ZBLL,Same/Same,SS,"R U R U' R2 U' R F U R' U2 R' U' R U R F'
+(U') L' U R' U' R U' L U R' U2 z U' R2 U D
+(U) R' U z U' R' U R' D R U' z' U2 R' U2 R L"
+U-ZBLL,Same/Same,SS,(U') r U R' U' r' F R2 U' R' U' R U2 R' U' F'
+U-ZBLL,Same/Same,SS,"F R U R U2 R' U' R U' R' U2 R' U2 R U' R' U' F'
+R' U' R F' U L' U2 R' U2 R U2 L U' F
+(U) F U R U2 R' U R U2 R' U' R' F' R U2 R U2 R'"
+U-ZBLL,Same/Same,SS,(U) F U R U2 R' U R U R2 F' r U R U' r'
+U-ZBLL,Same/Same,SS,"(U2) F U R U R' U2 R U2 R U R' U R U2 R' U' R' F'
+F' U L' U2 R' U2 R U2 L U' F R' U R"
+U-ZBLL,Same/Same,SS,(U') R' U' R F R' U R U' R' F' r U R U' r'
+U-ZBLL,Same/Same,SS,(U') r U R' U' r' F R U R' U' R F' R' U R
+U-ZBLL,Opposite/Opposite,OO,F R U' R' U R U R' U R U' R' F'
+U-ZBLL,Opposite/Opposite,OO,(U') F U2 R U2 R' U R U R' U y' R' U2 R U' R'  
+U-ZBLL,Opposite/Opposite,OO,"R' U2 R U F U' R' U2 R U F'
+R' U R U2 R' U R y R U' R' U' R U2 R'
+(U2) x R2 D2 R U2 R' D2 R U2 R"
+U-ZBLL,Opposite/Opposite,OO,"(U2) R U' R' U2 R U' R' y' R' U R U R' U2 R
+x' R2 D2 R' U2 R D2 R' U2 R'"
+U-ZBLL,Opposite/Opposite,OO,(U') R U2 R' U' R U' R D' R U2 R' D R U2 R
+U-ZBLL,Opposite/Opposite,OO,"(U') R' U2 R U R' U R' D R' U2 R D' R' U2 R'
+(U) R2 D' R U2 R' D R U2 R U R' U' R U' R' U2 R"
+U-ZBLL,Opposite/Opposite,OO,R' U2 R U R' U R' D' R U' R' D R U R
+U-ZBLL,Opposite/Opposite,OO,R F U' R' U' R U2 R' U' R F' R'
+U-ZBLL,Opposite/Opposite,OO,(U) R U R' U R U' R U' L' U R' U' R' L 
+U-ZBLL,Opposite/Opposite,OO,(U) R' U' R U' R' U R' U L U' R U R L' 
+U-ZBLL,Opposite/Opposite,OO,R' U' R F U' R' U' R U F' U R' U R 
+U-ZBLL,Opposite/Opposite,OO,"(U2) R U R' U' L' U2 R U R' U2 L R U' R'
+z U R U' F' R U R U' R' F R' U R' U'"
+U-ZBLL,Adjacent/Same,AS1,R2 D' R U2 R' D R U2 R
+U-ZBLL,Adjacent/Same,AS2,"R2 D' r U2 r' D R U2 R
+(U2) R U' L U' R' U L' U2 R U' R'"
+U-ZBLL,Adjacent/Same,AS3,"(U) R' U' R2 D R' U' R D' R2 U2 R
+(U) R2 D' R U' R' D R2 U' R' U2 R"
+U-ZBLL,Adjacent/Same,AS4,(U2) R U R' U R U2 R2 U L U' R U L' 
+U-ZBLL,Adjacent/Same,AS5,"R U' R' D R' U' R D' R2 U R' U' R' U2 R'
+(U') F U2 R U' R U2 R' U' R U' R2 y' R' U' R U' R'
+(U) R U2 R' U R U' z U R U' R U z' R' U' R U2 R' L'"
+U-ZBLL,Adjacent/Same,AS6,(U) R U L' U R' U' L U' R U R' U R U' R'
+U-ZBLL,Adjacent/Same,AS7,(U') R' U R U R' U2 R U2 y R U' R' U2 R U' R'
+U-ZBLL,Adjacent/Same,AS8,"R U' R' D R' U' R D' R2 U2 R2 U' R' U' R2
+(U') L U2 R' F R U' R U R' U F' R U2 R' L'
+R2 D' R U2 R' U' D R' U' R2 U R U R2"
+U-ZBLL,Adjacent/Same,AS9,"(U') R U R' U' R U' R' U L' U R U' L R' U R U2 R'
+(U2) R U' L U' R' U L' U' R' U' R2 U' R' U R' U R"
+U-ZBLL,Adjacent/Same,AS10,"(U) R' U' R U' R' U R U' R' U R F R' U R U' F'
+(U) F R U' R' U' R U2 R' U' F' U R' U' R U' R' U2 R"
+U-ZBLL,Adjacent/Same,AS11,R' U L U' R U L' R U R' U R U2 R' 
+U-ZBLL,Adjacent/Same,AS12,(U') R' U R U' R' U' R U R' U' R U R' U' L' U R U' L 
+U-ZBLL,Adjacent/Opposite,AO1,"(U2) R2 D R' U2 R D' R' U2 R'
+x' R U' R' D R U2 R' D' R U' R'"
+U-ZBLL,Adjacent/Opposite,AO2,"R' U L' U R U' L U2 R' U R
+R' U2 R U2 F U' R' U R U F'
+R' U2 R U' L U2 R' U R U2 r'"
+U-ZBLL,Adjacent/Opposite,AO3,"(U) R U R2 D' R U R' D R2 U2 R'
+(U) R U R' U R U' R' U' R' F R U R U' R' F'"
+U-ZBLL,Adjacent/Opposite,AO4,"R' U' R U' R' U2 R2 U' L' U R' U' L 
+(U2) r U' r' U' r U r' R y R U2 R' U' F'"
+U-ZBLL,Adjacent/Opposite,AO5,"(U2) F U' f' U' F R U R' U R U' R' F' U S
+(U2) R' U R D' R U R' D R2 U' R U R U2 R"
+U-ZBLL,Adjacent/Opposite,AO6,(U) R' U' L U' R U L' U R' U' R U' R' U R
+U-ZBLL,Adjacent/Opposite,AO7,(U') R U' R' U' R U2 R' y' U2 R' U R U2 R' U R
+U-ZBLL,Adjacent/Opposite,AO8,"(U) R' U R' U' D' R U' R' U2 R U' R' D R U' R
+(U2) R U2 R' U R U R2 D' r U2 r' D R2 U' R'"
+U-ZBLL,Adjacent/Opposite,AO9,"(U') R' U' R U R' U R U' L U' R' U L' R U' R' U2 R
+(U') R' U' R U R' U R U2 F R' U R U' F' R' U2 R
+ L' R U R' U' L R' U' R U R U R' U' R U' R2 U2 R"
+U-ZBLL,Adjacent/Opposite,AO10,(U) R U R' U R U' R' U R U' R' U' L' U R U' R' L  
+U-ZBLL,Adjacent/Opposite,AO11,"(U2) R U' z U' R z' R' U' L R' U' R U' R' U2 R
+L U' R' U L' U' R U2 R' U' R U' R' U2 R"
+U-ZBLL,Adjacent/Opposite,AO12,(U') R U' R' U R U R' U' R U R' U' R U L U' R' U L' 
+L-ZBLL,2GLL,2GLL1,"(U2) R U2 R' U2 R' U' R U' R' U2 R U2 R U R'
+(U) R' U2 R U2 R U R' U R U2 R' U2 R' U' R
+(U2) R U R' U' r' F R F' R' F R F' r U R'"
+L-ZBLL,2GLL,2GLL2,(U2) R U2 R' U' R U R' U' R U R' U' R U' R'
+L-ZBLL,2GLL,2GLL3,R U2 R' U' R U' R' U2 R U R' U R U2 R'
+L-ZBLL,2GLL,2GLL4,R U R' U R U2 R' U2 R U2 R' U' R U' R'  
+L-ZBLL,2GLL,2GLL5,R U R' U R U2 R' U R' U' R U' R' U2 R
+L-ZBLL,2GLL,2GLL6,R2 U' R U R U' R' U' R U' R' U R' U R2
+L-ZBLL,2GLL,2GLL7,(U') R' U' R U' R' U2 R U' R U R' U R U2 R'
+L-ZBLL,2GLL,2GLL8,"(U) R' U2 R' U' R2 U' R U R' U' R U2 R U' R
+(U') R2 U R' U' R' U R U R' U R U' R U' R2"
+L-ZBLL,2GLL,2GLL9,R U2 R' U' R U' R' U R' U2 R U R' U R
+L-ZBLL,2GLL,2GLL10,(U2) R2 U R' U R' U' R U' R' U' R U R U' R2
+L-ZBLL,2GLL,2GLL11,(U') R' U2 R U R' U R U' R U2 R' U' R U' R'
+L-ZBLL,2GLL,2GLL12,(U) R2 U' R U' R U R' U R U R' U' R' U R2
+L-ZBLL,Diag,Diag1,(U') F R U R' U' R U' R' U2 R U2 R' U' F'
+L-ZBLL,Diag,Diag2,"R' U' D R' U' R D' R2 U R' U' R2 U2 R
+(U') R U2 R2 U' R' U R2 D' R U' R' D U' R'
+(U) R U R' U F' R U2 R' U' R' U' R' F R U R"
+L-ZBLL,Diag,Diag3,"(U2) R' U' R U' F U' R' U' R U F'
+R U2 R' L' U R U' L U2 R'"
+L-ZBLL,Diag,Diag4,"(U2) L' U2 R U' R' U2 L R U' R'
+(U') z U R U' R F' R U R U' R' F
+(U') R' U2 R L U' R' U L' U2 R"
+L-ZBLL,Diag,Diag5,"R U2 R' U' F' R U R' U R U2 R' F R U' R'
+(U') R' U F' R U R' U' R' F R2 U' R' U' R U R' U' R"
+L-ZBLL,Diag,Diag6,R' D' R U' R' D R2 U R' U' R U' R' U' R U R'
+L-ZBLL,Diag,Diag7,"(U') r U2 r2 x R U R' U' r x' r U2 r'
+(U') r U2 r2 R F R' F' r2 U2 r'
+(U') r U2 r' L' R U R' U' L r U2 r'
+R' U2 R' U2 R U R2 F U' R' U R U F' R2"
+L-ZBLL,Diag,Diag8,"r U2 r' L' U R U' R' r x' r U2 r'
+r U2 r' L' U' R U' R' L r U2 r'
+r U2 r2 F R F' R' r2 U2 r'
+R2 F U' R' U' R U F' R2 U' R' U2 R U2 R"
+L-ZBLL,Diag,Diag9,R U R' U L' U R U' R' L U' R U R' U' R U' R'
+L-ZBLL,Diag,Diag10,"(U') r U r' R U R' U' r U' r' U' R y U R U' R' F'
+(U') r U r' R U R' U' r U' r' F U R U' R' F'"
+L-ZBLL,Diag,Diag11,(U') R U2 R' U' L' U2 R U R' z U R U' R U
+L-ZBLL,Diag,Diag12,R' U2 R U L U2 R' U' R z U' R' U R' U'
+L-ZBLL,Opposite/Same,OS1,"(U) r U' r' y' r U R U' r'
+(U') x' R U' R' D R U R' u'
+F R' F' r U R U' r'"
+L-ZBLL,Opposite/Same,OS2,F R U R' U' R' F' R U2 R U2 R'
+L-ZBLL,Opposite/Same,OS3,(U') R U R' U R U' R' U' R U' R' L U' R U R' L' 
+L-ZBLL,Opposite/Same,OS4,"R U' R' U R U' R' U' R U R2 D' R U' R' D R
+R' U' R U2 L' U R' U R U' R' U2 R L"
+L-ZBLL,Opposite/Same,OS5,"(U2) R' y' R' U R U R' U2 R U B
+(U') z F' U' R U R U' R2 U R F 
+(U) f' z R' U R U R' U2 R U B"
+L-ZBLL,Opposite/Same,OS6,(U') L R U' R' U R L' U R' U R U' R' 
+L-ZBLL,Opposite/Same,OS7,(U') L U' R U R' L' U2 R U' R' U' R U' R'
+L-ZBLL,Opposite/Same,OS8,"(U2) R' U2 R U' D' U' R U' R U R U' R2 D
+(U) z U R U' F' R U R U' R' F U R2 U' z'
+R' U' R U z U' R2 U R U' R z' R' U R U' r"
+L-ZBLL,Opposite/Same,OS9,(U) R' U' L U' R U L' U R' U' R U2 R' U2 R
+L-ZBLL,Opposite/Same,OS10,(U') R U R' U R U' R' U' L' U R U' R' L  
+L-ZBLL,Opposite/Same,OS11,"S U2 R' U2 R U2 F R f'
+(U') M' U2 y R' U2 R U2 F R f'"
+L-ZBLL,Opposite/Same,OS12,(U') L U' R U L' U R U2 R U' R U R' U2 R2
+L-ZBLL,Opposite/Adjacent,OA1,"(U') x' U' R U L' U' R' U r
+(U) F' r U R' U' z U' R D
+x R' U R D' R' U' R D
+(U2) D R U R' D' R U' R'
+(U2) F U R' U' R F' R' U R"
+L-ZBLL,Opposite/Adjacent,OA2,R2 U' R U R U' R U D' R U' R' D
+L-ZBLL,Opposite/Adjacent,OA3,(U') R U R' U2 L U' R U' R' U R U2 R' L'
+L-ZBLL,Opposite/Adjacent,OA4,(U) F' R U2 R' U2 R' F R U R U' R'
+L-ZBLL,Opposite/Adjacent,OA5,(U2) F R U' R' U' R U2 R' U' F'
+L-ZBLL,Opposite/Adjacent,OA6,L' R' U R U' R' L U' R U' R' U R
+L-ZBLL,Opposite/Adjacent,OA7,"L' U R' U' R L U2 R' U R U R' U R
+(U2) R' U R U2 R' z U' R D R U R U' R U"
+L-ZBLL,Opposite/Adjacent,OA8,R' U' R F U' R' U' R U F' R' U2 R
+L-ZBLL,Opposite/Adjacent,OA9,(U2) R U L' U R' U' L U' R U R' U2 R U2 R'
+L-ZBLL,Opposite/Adjacent,OA10,"(U) R' U' R U' R' U R U' R' U' L U' R U L' 
+R' U' R U' R' U R F R' U R U' F'"
+L-ZBLL,Opposite/Adjacent,OA11,"(U') R' U' R' D' R U2 R' D R U R U' R' U' R
+(U2) M' U2 y R U2 R' y' U2 r' U' R"
+L-ZBLL,Opposite/Adjacent,OA12,"L' U R' U' L U' R' U2 R' U R' U' R U2 R2
+R' U R' U2 R U' R' U' R D' R U R' U2 D R"
+L-ZBLL,Same/Opposite,SO1,"(U') R' U2 R' D' R U2 R' D R2
+(U) z U' R2 U' L' U R2 U' L U2"
+L-ZBLL,Same/Opposite,SO2,"(U') R U R' U2 L U' R U L' U R'
+(U') R U R' U2 L U' R U z U' R u'
+(U') R' U2 R' D' r U2 r' D R2
+r U r' U' L U r U' r2' F r U2 L'"
+L-ZBLL,Same/Opposite,SO3,(U2) R' U2 R U R2 D' R U R' D R2
+L-ZBLL,Same/Opposite,SO4,"(U2) L U' R' U L' U' R2 U2 R' U' R U' R'
+R D R' U2 R D' R' U' R' U2 R U' R' U' R"
+L-ZBLL,Same/Opposite,SO5,"R U2 F' R U R U' R' F R2 U R2 U R' 
+R U2 R U R U' R2 D R' U R D' R U R'
+L R U2 R' U R z U' R' U R' U' R z' R' U' R U2 R'
+(U2) R U R' U R y R2 U R' U R U2 R' U R' U2 F'"
+L-ZBLL,Same/Opposite,SO6,(U') R U R' U' R U' R' U L' U R U' L U' R'
+L-ZBLL,Same/Opposite,SO7,(U') R U R' U2 R U R' U2 y' R' U2 R U' R' U' R
+L-ZBLL,Same/Opposite,SO8,(U') R U' R D R' U' R U2 R' U' R U' D' R' U R'  
+L-ZBLL,Same/Opposite,SO9,"(U') R U2 R' U' R L' U R' U' L U' R U R' U R U' R'
+(U) R' U' R U' R U R2 U R U L U' R U L' U R'"
+L-ZBLL,Same/Opposite,SO10,(U) F U R' U' R F' R' U' R U R' U' R U R' U R
+L-ZBLL,Same/Opposite,SO11,"R U2 R' U' R U' R' L U' R' U L' U' R
+R U2 R' U' R U' R' U2 R U' z U' R z' R' U' r"
+L-ZBLL,Same/Opposite,SO12,(U') L' U R' U' L U R U' R' U R U' R' U R U R' U' R
+L-ZBLL,Same/Adjacent,SA,R U2 R D R' U2 R D' R2
+L-ZBLL,Same/Adjacent,SA,"R' U' R U2 L' U R' U' L U' R
+(U) F U' R' U' R U F' U2 R' U2 R
+R U2 R D r' U2 r D' R2"
+L-ZBLL,Same/Adjacent,SA,"(U) R U2 R2 D' R U' R' D R2 U' R'
+(U) R U2 R' U' R2 D R' U' R D' R2"
+L-ZBLL,Same/Adjacent,SA,"R U R' U R U2 R' U R' U L U' R U L' 
+R U R' U R U2 R' U' z U' R D R' U R u'
+(U) z U' R z' R U' L U R2 U2 R U R' U R"
+L-ZBLL,Same/Adjacent,SA,"(U') R' U2 R' U' R' U R2 D' R U' R' D R' U' R
+(U) F R U R' U' R' F' U' R U R U' R' U' R' U R
+L' R' U2 R U' R' z U R U' R U z' U' R U R' U2 R"
+L-ZBLL,Same/Adjacent,SA,R' U' R U R' U R U' L U' R' U z U' R D
+L-ZBLL,Same/Adjacent,SA,R' U' R U2 R' U' R U2 y R U2 R' U R U R'
+L-ZBLL,Same/Adjacent,SA,R' U R' D' R U R' U2 R U R' U D R U' R
+L-ZBLL,Same/Adjacent,SA,"R' U2 R U R' L U' R U L' U R' U' R U' R' U R
+(U2) R U R' U R' U' R2 U' R' U' L' U R' U' L U' R
+R' U2 R F U R' U' R F' U2 R' U' R U' R' U R"
+L-ZBLL,Same/Adjacent,SA,(U) L' R U R' U' L U R U R' U' R U R' U' R U' R'
+L-ZBLL,Same/Adjacent,SA,"(U') R' U2 R U R' U R U2 R' U L U' R U L' 
+(U') R' U2 R U R' U R z U' R D R' U R u'"
+L-ZBLL,Same/Adjacent,SA,"R U' R2 D' R U' R' D R U2 R U' R' U' R U R'
+L U' R U L' U' R' U R U' R' U R U' R' U' R U R'"
+H-ZBLL,2GLL,2GLL1,"(U) R U' R U R U R U' R' U' R U2 R U R' U' R U R' U R
+R U R' U R U' R' U R U2 R U' R' U' R U R U R U' R"
+H-ZBLL,2GLL,2GLL2,R' U' R U' R' U2 R U R U2 R' U' R U' R'
+H-ZBLL,2GLL,2GLL3,(U') R U2 R' U' R U R' U' R U' R'
+H-ZBLL,2GLL,2GLL4,(U') R' U2 R U R' U' R U R' U R
+H-ZBLL,2GLL,2GLL5,(U2) R U R' U R U' R' U R U2 R'
+H-ZBLL,2GLL,2GLL6,R' U' R U' R' U R U' R' U2 R
+H-ZBLL,2GLL,2GLL7,(U) R U2 R' U' R U' R' U' R' U' R U' R' U2 R
+H-ZBLL,2GLL,2GLL8,(U) R' U2 R U R' U R U R U R' U R U2 R'
+H-ZBLL,Diag,Diag1,(U) F R U R' U' R U R' U' R U R' U' F'
+H-ZBLL,Diag,Diag2,"x' U' R U' R' U R' F2' R U' R U R' U
+R' U L U' R U R' z U' R U R' D R U'"
+H-ZBLL,Diag,Diag3,"(U') R U R' U y' R' U R U' R2 F R F' R
+(U') R U R' U y' R' U R U' x R2 U R U' R"
+H-ZBLL,Diag,Diag4,(U') R' U' R U' y R U' R' U x' R2 U' R' U R'
+H-ZBLL,Diag,Diag5,"(U') F R U R' U' R U R' U' F' U R' y' R' U' R U B
+(U') F R U R' U' R U R' U' F' B' R' U' R U B"
+H-ZBLL,Diag,Diag6,"(U') R' U' R U' R' U2 R U R' U' R U' F U' R' U' R U F'
+(U') R' U' R U' R' U2 R U R' U' R L U2 R' U' R U2 L'"
+H-ZBLL,Diag,Diag7,R' U2 R U R' U R U R' U' R U' F U' R' U' R U F'
+H-ZBLL,Diag,Diag8,"R' U' R F U' R' U' R U F' R' U' L U' R U L'
+R' U' R U' R' U2 R2 U2 L' U R' U' L U' R U' R'"
+H-ZBLL,Corner line,CL1,R U R' U R U L' U R' U' L 
+H-ZBLL,Corner line,CL2,R' U' R U' R' U' L U' R U L' 
+H-ZBLL,Corner line,CL3,(U) R U R' U R U2 R' F R U' R' U' R U2 R' U' F'
+H-ZBLL,Corner line,CL4,R' U' R D' R U' R' U2 R U2 R U R U' R2 D
+H-ZBLL,Corner line,CL5,"(U2) R' U L U' R U L' R' U' R U' R' U2 R
+(U) R U2 R' U' R U' R' U' R' U L U' R U L'
+(U') R U R2 F R F' r U' r' U r U r'"
+H-ZBLL,Corner line,CL6,"(U) R U R' U R U2 R D' R U' R' D R U R
+(U2) R U' L' U R' U' L R U R' U R U2 R'
+(U) R U R' U R U2 R' F U R' U' R F' R' U R"
+H-ZBLL,Corner line,CL7,"(U2) R U R' U R' U' R2 U' R2 U' L U' R U L' 
+L' U R U' L U2 R' U R' U' R2 U' R2 U2 R"
+H-ZBLL,Corner line,CL8,"(U2) R' U' R U' R' U F' R U R' U' R' F R2 U' R' U R
+R' U' R2 U R' U' R2 U' R2 L' U R' U' R' L"
+H-ZBLL,Corner line,CL9,(U2) R2 D R' U2 R D' R U' R2 U' R2 U2 R
+H-ZBLL,Corner line,CL10,(U') R U2 R2 U' R' D R' U' R D' R U2 R
+H-ZBLL,Corner line,CL11,(U') L U' R U L' U2 R' U R U R' U' R U R'
+H-ZBLL,Corner line,CL12,(U) L' U R' U' L U2 R U' R' U' R U R' U' R
+H-ZBLL,Corner column,CC1,"F R U' R' U R U2 R' U' R U R' U' F'"
+H-ZBLL,Corner column,CC2,"F R U' R' U' R U2 R' U' F' R U2 R' U' R U' R'
+F R' U' R U' R' U R U R' F R U R' U' R' F' R2"
+H-ZBLL,Corner column,CC3,L' R U R' U R U' R' U2 L U' R U2 R'
+H-ZBLL,Corner column,CC4,(U2) L R' U' R U' R' U R U2 L' U R' U2 R
+H-ZBLL,Corner column,CC5,(U) R U2 R' U' R U R' U' F' R U R' U' R' F R2 U' R'
+H-ZBLL,Corner column,CC6,(U) R' U2 R U R' U' R U R' U' R U R' U2 L U' R U L' 
+H-ZBLL,Corner column,CC7,(U2) F U' R U2 R' U2 R U' R' U' R U R' U F'
+H-ZBLL,Corner column,CC8,"(U) R' D R' U2 R U2 R' U R U R' U' R D' R
+R U2 R2 U' R2 U' R' U' L' U R' U' L U' R
+(U2) R' F R U R' U' F' R U' R' U R' F R F' U R"
+H-ZBLL,Corner column,CC9,L' U R U' L U' R' U2 L' U R U' R' L 
+H-ZBLL,Corner column,CC10,(U2) R U2 R' U' R U' R D' R U' R' D R U R
+H-ZBLL,Corner column,CC11,"(U) R' U2 R L U2 R' U R U2 L' U R' U R
+(U) R' U2 R U2 R2 F' R U R U' R' F U R"
+H-ZBLL,Corner column,CC12,"(U') F' R U2 R' U2 R' F R U R U R' U' R U' R'
+(U) R U2 R' L' U2 R U' R' U2 L U' R U' R'"
+Pi-ZBLL,2GLL,2GLL1,"R U R' U' R' U' R U R U R' U' R' U R U' R U' R'
+(U') R' U2 R U R' U' R2 U2 R2 U' R2 U' R2 U R"
+Pi-ZBLL,2GLL,2GLL2,"R U2 R' U' R U' R' U' R U2 R' U' R U' R'
+R' U2 R U R' U R U R' U2 R U R' U R
+(U') R' U' R U' R' U2 R U' R' U' R U' R' U2 R"
+Pi-ZBLL,2GLL,2GLL3,"R' U2 R2 U R2 U R2 U2 R'
+(U2) z U' R2 U2 R U2 R U2 R2 U'"
+Pi-ZBLL,2GLL,2GLL4,R U2 R2 U' R2 U' R2 U2 R
+Pi-ZBLL,2GLL,2GLL5,"(U) R U2 R' U' R U' R2 U' R U' R' U2 R
+(U') R' U' R U' R' U2 R2 U2 R' U' R U' R'"
+Pi-ZBLL,2GLL,2GLL6,"(U) R U R' U R U2 R2 U2 R U R' U R
+(U') R' U2 R U R' U R2 U R' U R U2 R'"
+Pi-ZBLL,2GLL,2GLL7,"R' U' R U' R' U2 R U R' U' R U' R' U2 R
+R U R' U' R' U2 R U R' U R2 U2 R'"
+Pi-ZBLL,2GLL,2GLL8,"R U R' U R U2 R' U' R U R' U R U2 R'
+R' U' R U R U2 R' U' R U' R2 U2 R
+(U) R U2 R' U' R U' R' U R U2 R' U' R U' R'"
+Pi-ZBLL,2GLL,2GLL9,(U) R' U2 R U2 R' U R U2 R' U R U2 R' U' R
+Pi-ZBLL,2GLL,2GLL10,(U') R U2 R' U2 R U' R' U2 R U' R' U2 R U R'
+Pi-ZBLL,2GLL,2GLL11,(U2) R U' R' U2 R U R' U2 R U R' U2 R U2 R'
+Pi-ZBLL,2GLL,2GLL12,"(U2) R U' R' U R2 U2 R' U' R U' R2 U R U' R'
+(U2) R' U R U2 R' U' R U2 R' U' R U2 R' U2 R"
+Pi-ZBLL,Diag,Diag1,"(U) R U2 R' U' R U L' U R' U' L U' R U' R'
+(U') R U R' U L' U R U' L U' R' U R U2 R'"
+Pi-ZBLL,Diag,Diag2,"F U R' U' R2 U' R2 U2 R U2 R U R' F'
+F U R' U' R2 U' R2 U2 R F' z U' R U"
+Pi-ZBLL,Diag,Diag3,"F R2 U' R U' R U' R' U2 R' U R2 F'
+R' U' R U' L R' U' R U L' U R' U' R U R' U R"
+Pi-ZBLL,Diag,Diag4,"(U2) F R2 U' R U2 R U R' U R' U R2 F'
+R U R' U L' R U R' U' L U' R U R' U' R U' R'"
+Pi-ZBLL,Diag,Diag5,"z U' R' U z' U' R U' L' U' R' U' R U' R' L 
+R2 D R' U' R D' R' U' R' U R U' R' U' R U' R'"
+Pi-ZBLL,Diag,Diag6,"(U2) L R' U' R U' R' U' L' U' R U' z U R' U'
+(U2) R' U' R U' R' U' R U R' U' R' D' R U' R' D R2"
+Pi-ZBLL,Diag,Diag7,"(U) R U2 R' U' F' R U2 R' U' R U' R' F R U' R'
+(U') R' U2' R U R' U' R U R' U' R F U' R' U' R U F'
+(U) R U2 R2 U' R2 U' R' L U' R' U L' U2 R"
+Pi-ZBLL,Diag,Diag8,"r' U' R U' R' U R U' R' U R' F R F' U r
+R' F' U' F U' R U S' R' U R S
+(U') R U R' F' R U R' U R U2 R' F U R U2 R'"
+Pi-ZBLL,Diag,Diag9,(U2) R U' R' U2 L' R U R' U' L U2 R U R'
+Pi-ZBLL,Diag,Diag10,"(U2) R' U R U F U R' U' R F' U' R' U' R
+(U2) R' U R U2 L R' U' R U L' U2 R' U' R"
+Pi-ZBLL,Diag,Diag11,R U' R' U2 L' U R U' R' L U2 R U R' 
+Pi-ZBLL,Diag,Diag12,R' U R U F R' U R U' F' U' R' U' R
+Pi-ZBLL,Lines,L1,(U2) L' U R U' L U' R' U' R U' R'
+Pi-ZBLL,Lines,L2,"R U' z U' R D' R U R U' R U
+(U2) L U' R' U L' U R U R' U R
+(U) F R' U R U' F' U R' U R U R' U R"
+Pi-ZBLL,Lines,L3,"(U') F U R U2 R' U R U R' F' R U2 R' U' R U' R'
+R U y R U2 R' U R U R' F' R U2 R' U' R U' R'"
+Pi-ZBLL,Lines,L4,"R2 U R' U' R' U2 R' U2 R U R' D R' U R u'
+(U2) R U2 R' U' R U L' U2 L U2 R' U' z U' R U
+z U' R2 U R U' R' z' R U2 R' U2 L U R U' R'"
+Pi-ZBLL,Lines,L5,"(U') R' U' R U' R' U2 R U' R' U L U' R U L' 
+r U' r' U' r U r' U' x' R2 U' R' U R'"
+Pi-ZBLL,Lines,L6,R' U L U' R U L' U R' U' R U' R' U2 R
+Pi-ZBLL,Lines,L7,"R U2 R2 U' R2 U' R' U R' U2 L U' R U L'
+(U2) L' U R U' L U' R2 U' R2 U' R' U R' U R"
+Pi-ZBLL,Lines,L8,"r' U' R U' R' U2 r U' R U2 R' U2 R' F R F'
+(U') L R' U' R' U L' R2 U' R2 U' R' U R2 U' R'"
+Pi-ZBLL,Lines,L9,R U2 R D' R U' R' D R' U' R2 U2 R
+Pi-ZBLL,Lines,L10,R' U' R U' R2 D' R U R' D R2 U' R' U2 R
+Pi-ZBLL,Lines,L11,(U2) R U' R' U R U' R' U' R U2 L U' R' U L' 
+Pi-ZBLL,Lines,L12,(U2) R' U R U' R' U R U R' U2 L' U R U' L 
+Pi-ZBLL,Diagonals,D1,(U) F U R U' R' U R U2 R' U' R U R' F' 
+Pi-ZBLL,Diagonals,D2,"R2 F R U R U' R' F' R U' R' U' R U R' U R
+(U) R U2 R2 U' R U' R' U2 F R U R U' R' F'"
+Pi-ZBLL,Diagonals,D3,R U2 R' U L' U2 R U R' U' R U' R' L 
+Pi-ZBLL,Diagonals,D4,R' U2 R U' L U2 R' U' R U R' U R L' 
+Pi-ZBLL,Diagonals,D5,"F R U R' U' R' F' R U2 R' U' R2 U' R2 U2 R
+(U') R U R' L' U2 R U2 R' U2 L U' R U2 R'"
+Pi-ZBLL,Diagonals,D6,(U) R' U' R L U2 R' U2 R U2 L' U R' U2 R
+Pi-ZBLL,Diagonals,D7,"(U') F U' R U' R' U R U R' U2 R U2 R' U F'
+R U' L U' R' U L' U' R' U' R2 U' R2 U2 R"
+Pi-ZBLL,Diagonals,D8,"(U2) R' D R' U R U' R' U' R U2 R' U2 R D' R
+R' U L' U R U' L U R U R2 U R2 U2 R'"
+Pi-ZBLL,Diagonals,D9,"(U2) R U R D R' U' R D' R U' R U' R' U2 R
+(U) L' R U R' U' L U2 R U L' U R' U' L"
+Pi-ZBLL,Diagonals,D10,(U2) F U R' U' R F' U' R' U' L U' R U L' 
+Pi-ZBLL,Diagonals,D11,"R' U' F' R U R' U' R' F R2 U2 R' U2 R
+R' U' R U' L U2 R' U' R U2 R' L' U2 R"
+Pi-ZBLL,Diagonals,D12,"(U') R U R' U R U' R' U' R' F' R U2 R U2 R' F
+R U R' U L' U2 R U R' U2 L R U2 R'"
+Pi-ZBLL,BL=FR diagonal,BFD1,(U) F U R U' R' U R U' R2 F' R U R U' R'
+Pi-ZBLL,BL=FR diagonal,BFD2,"L U' R U R' L' U2 R U2 R' U R U2 R'
+(U2) R' U2 R U R' U2 R U2 L' R' U R U' L 
+(U2) L U' R' U L' U' R U R U' L' U R' U' L"
+Pi-ZBLL,BL=FR diagonal,BFD3,(U2) R' U R' U2 R' U R U' L U' R U R L' U2 R2
+Pi-ZBLL,BL=FR diagonal,BFD4,"R' U' R U R U' F U' R' U' R U F' U2 R2 U2 R
+(U2) R' U2 R U F R' U R U' F' R' U2 R U R' U R"
+Pi-ZBLL,BL=FR diagonal,BFD5,L' R U2 R2 U' R2 U' R' U' L U R' U2 R 
+Pi-ZBLL,BL=FR diagonal,BFD6,(U') R U2 R' U L U' R' U' R2 U' R2 U2 R L'
+Pi-ZBLL,BL=FR diagonal,BFD7,(U') R' U L U' R U L' U' R U2 R' U' R U' R'
+Pi-ZBLL,BL=FR diagonal,BFD8,"R' U' R U' R' U2 R U R' U L U' R U L'
+R' U' R U' R' U2 R U' z U' R D R' U R u'"
+Pi-ZBLL,BL=FR diagonal,BFD9,(U) L' U R U' L U R2 U' R U' R' U2 R
+Pi-ZBLL,BL=FR diagonal,BFD10,(U) R U2 R' U' R U' R2 U L U' R U L'
+Pi-ZBLL,BL=FR diagonal,BFD11,R' U2 R U R' U' R U F R' U R U' F'
+Pi-ZBLL,BL=FR diagonal,BFD12,(U) L' R U R' U' L U2 R U' R' U R U2 R'
+Pi-ZBLL,BL=BR diagonal,FBD1,R U R' U' R' F R2 U R' U' R U R' U' F'
+Pi-ZBLL,BL=BR diagonal,FBD2,"L' U R' U' R L U2 R' U2 R U' R' U2 R
+(U2) R U2 R' U' R U2 R' U2 L R U' R' U L' 
+R' U L U' R U L' U R' U L U' R U L'"
+Pi-ZBLL,BL=BR diagonal,FBD3,"(U2) R U R' U R U2 F U' R' U' R U2 R' U' R F' R'
+(U2) R U' R U2 R U' R' U L' U R' U' R' L U2 R2"
+Pi-ZBLL,BL=BR diagonal,FBD4,R' U' R U' R' U2 R F U R' U' R F' U' R' U2 R
+Pi-ZBLL,BL=BR diagonal,FBD5,"L R' U2 R2 U R2 U R U L' U' R U2 R'
+R U2 R2 U' R2 U' R D' R U' R' D R U R U' R' U' R"
+Pi-ZBLL,BL=BR diagonal,FBD6,R' F R U R' U' R' F' R2 U' R' U R U' R' U2 R
+Pi-ZBLL,BL=BR diagonal,FBD7,(U') L U' R' U L' U' R U' R' U2 R U R' U R
+Pi-ZBLL,BL=BR diagonal,FBD8,R U R' U R U2 R' U' R U' L' U R' U' L
+Pi-ZBLL,BL=BR diagonal,FBD9,(U') L U' R' U L' U' R2 U R' U R U2 R' 
+Pi-ZBLL,BL=BR diagonal,FBD10,(U') R' U2 R U R' U R2 U' L' U R' U' L
+Pi-ZBLL,BL=BR diagonal,FBD11,R U2 R' U' R U R' U2 L' U R U' R' L 
+Pi-ZBLL,BL=BR diagonal,FBD12,(U2) F U R' U' R F' U' R' U R U' R' U2 R
+Sune-ZBLL,2GLL,2GLL1,R U R' U R U2 R'
+Sune-ZBLL,2GLL,2GLL2,(U') R' U2 R U R' U R
+Sune-ZBLL,2GLL,2GLL3,(U') R' U R2 U R' U R U2 R U2 R U R' U R2
+Sune-ZBLL,2GLL,2GLL4,R U R2 U' R2 U' R2 U2 R2 U2 R'
+Sune-ZBLL,2GLL,2GLL5,"R' U2 R2 U2 R2 U' R2 U' R2 U R
+R' U2 R2 U R' U R U2 R' U2 R' U2 R"
+Sune-ZBLL,2GLL,2GLL6,"z U' R' U R' U R U2 R U2 R2 U'
+ (U') R' U2 R2 U R2 U R U' R U' R'"
+Sune-ZBLL,2GLL,2GLL7,(U') R U R' U' R' U2 R U R U' R' U R' U R
+Sune-ZBLL,2GLL,2GLL8,(U') R' U' R U R U R' U' R' U R U R U' R'
+Sune-ZBLL,2GLL,2GLL9,"(U') R U R' U' R' U2 R U R' U R U' R U' R'
+ (U2) R U' R' U' R U2 R' U2 R U R' U2 R U R'"
+Sune-ZBLL,2GLL,2GLL10,(U') R2 U R U' R' U' R U2 R U' R2 U' R2
+Sune-ZBLL,2GLL,2GLL11,"R U R' U R U R U R U R U' R' U' R2
+
+(U2) R' U' R U' R U R' U R U2 R' U' R' U R"
+Sune-ZBLL,2GLL,2GLL12," R U R' U R U2 R U' R' U' R U R U R U' R
+(U') R2 U' R2 U' R U2 R U' R' U' R U R2"
+Sune-ZBLL,Diag,Diag1,R' U2 L U' R U L' U R' U R
+Sune-ZBLL,Diag,Diag2,(U2) R U R' U L' U R U' L U2 R'
+Sune-ZBLL,Diag,Diag3,"R U F' R U R U' R' F R2 U R2 U2 R'
+F U' R' U R U F' R U R2 U R2 U2 R'
+(U) L U2 R' U R U2 L' U' R U R2 U R2 U2 R'"
+Sune-ZBLL,Diag,Diag4,"(U) R' U' R U' R' U R U' L U' R' U L' U2 R
+(U') R U2 L' U R' U' L R U' R' U R U2 R'"
+Sune-ZBLL,Diag,Diag5,"R' U2 R U R' U' R F U' R' U' R U F'
+(U) R' U2 R U R' U' R L U' R' U L' U2 R"
+Sune-ZBLL,Diag,Diag6,"(U') R' U' R U2 F U' R' U2 R U F' U R' U2 R
+(U') R2 U2 R U' R' U R' U L' U R' U' L U' R'
+R' U R' D' R2 U2 R' U' R U' R2 D R U' R"
+Sune-ZBLL,Diag,Diag7,"F R U' R2 U2 R U R' U R2 U R' F'
+(U2) R U R' F' R U R' U R U2 R' F R U' R'"
+Sune-ZBLL,Diag,Diag8,"(U2) R' U' L U' R' U L' U R' U R' U' R U2 R2
+(U2) R U' R D R2 U' R U' R' U2 R2 D' R' U R'"
+Sune-ZBLL,Diag,Diag9,"(U2) R U R2 U L' U2 R U' R' U2 R2 L U2 R'
+(U') R' U2 R2 L U2 R' U' R U2 L' U R2 U R
+(U') R' U' F U R U' R' F' R2 U R' U' R' F R F'"
+Sune-ZBLL,Diag,Diag10,"R' U2 R U R' U' z U R' U' R2 D R U R2 U'
+(U2) R' U2 R U L U2 R' U' R U' z U' R U R2 U'
+(U2) R' U2 R F U' R' U' R y' U2 R' U R U2 R'
+F R U R' U R U2 R U2 R2 U' R2 U' R2 F'"
+Sune-ZBLL,Diag,Diag11,"(U') R U' R2 D' U2 R U R' U D R2 U R'
+(U) R' U R2 U D R' U R D' U2 R2 U' R"
+Sune-ZBLL,Diag,Diag12,(U) F U R' F R F' R U' R' U R U' R' F'
+Sune-ZBLL,Niklas,N1,"R U' L' U R' U' L 
+(U2) L U' R' U L' U' R"
+Sune-ZBLL,Niklas,N2,R2 D R' U2 R D' R' U' R' U R U2 R'
+Sune-ZBLL,Niklas,N3,(U) R' U2 R U R' U' R' D' R U2 R' D R2
+Sune-ZBLL,Niklas,N4,(U') R' U2 R y R U' R' U' R U2 R' U' y' R' U' R
+Sune-ZBLL,Niklas,N5,"R U' z U' R D' R' U' R U R U' R' U' R' U' R U' z'
+(U2) R U' R' U' y' R' U2 R U' R' U' R y R U2 R'"
+Sune-ZBLL,Niklas,N6,"R U R' U R U' R' U' D R2 U' R U' R' U R' U R2 u'
+R' U2 R2 U R D' R U R' D R2 U' R U' R'"
+Sune-ZBLL,Niklas,N7,"(U') R2 U R U' R2 U' R U R' D R' U R u'
+(U2) R U R' D R' U R U' R2 U' R U R2 u'"
+Sune-ZBLL,Niklas,N8,"z U' R' U R' U' R' z' R U' L U' R' U' R U' R'
+(U2) R' U' R U' R' U' L U' R U' z U' R' U R' U'
+(U') R' U F U2 r U' r' U' R U' R' F' R"
+Sune-ZBLL,Niklas,N9,"z U R2 U F U' R' U' R U F' R2 U'
+(U) R U2 R' U2 R' F R2 U R' U' R U R' U' F'"
+Sune-ZBLL,Niklas,N10,"R U' z U' R U' D' R' U' R' U' R U R U2
+(U2) L U' R' U L' R' U' R' U' R' U R U R2
+R U R' U R U' R' U' R' F R2 U' R' U' R U R' F'"
+Sune-ZBLL,Niklas,N11,(U') R' U2 F' R U R' U' R' F R U2 R
+Sune-ZBLL,Niklas,N12,"(U2) z U2 R U R U' R' U' R' U' D' R U' R' D
+R2 U R U R' U' R' U' R' L' U R' U' L"
+Sune-ZBLL,Diag Niklas,DN1,L' R U R' U' L U2 R U2 R' 
+Sune-ZBLL,Diag Niklas,DN2,"(U') L R U' R' U L' R U R' U2 R U2 R'
+f R' F' R U2 R U2 R' U2 S'"
+Sune-ZBLL,Diag Niklas,DN3,R U2 R2 U' R2 U' R2 U' L U' R U L'
+Sune-ZBLL,Diag Niklas,DN4,(U2) R2 D' r U2 r' D R2 U R' U R
+Sune-ZBLL,Diag Niklas,DN5,R' U' R U R U2 R' U' R U' R2 U' L U' R U L'
+Sune-ZBLL,Diag Niklas,DN6,"(U) R' U2 R U R2 D' R U' R' D R U2 R
+L' R' U2 R U R' U2 L U R U R' U R"
+Sune-ZBLL,Diag Niklas,DN7,R' U2 R U' R' U' L' U R U' L U' R' U R
+Sune-ZBLL,Diag Niklas,DN8,"(U2) R2 D' R U2 R' D R2 U R' U R
+R U R' U R U2 R x D2 R U R' D2 R U' R"
+Sune-ZBLL,Diag Niklas,DN9,(U') L U' R' U L' U2 R F R' U R U' F'
+Sune-ZBLL,Diag Niklas,DN10,"(U') R' U' R U' R U R D' R U R' D R' U2 R'
+(U) L U' R' U L' U R' D' R U2 R' D R2"
+Sune-ZBLL,Diag Niklas,DN11,"F R U R' U' R' F' R U2 R U' R' U R U2 R'
+(U) R U R' U' R' U R U2 R' L' U R2 U' L U2 R'"
+Sune-ZBLL,Diag Niklas,DN12,R2 F R U R U' R' F' R U' R' U R
+Sune-ZBLL,Anti diag Niklas,ADN1,(U2) R' U2 R U F R' U R U' F'
+Sune-ZBLL,Anti diag Niklas,ADN2,"(U) L' R U2 R2 U' R2 U' R2 U' L U' R
+(U2) R' U2 R U2 R' U R L' U R' U' R L"
+Sune-ZBLL,Anti diag Niklas,ADN3,L' U R U' L U' R2 U' R2 U' R2 U2 R
+Sune-ZBLL,Anti diag Niklas,ADN4,(U2) R U R' U R2 D r' U2 r D' R2
+Sune-ZBLL,Anti diag Niklas,ADN5,"(U') R' U' R U R2 U' R' U' R U D' R U R' D R'
+(U) L' U R U' L U' R2 U' R U' R' U2 R U R U' R'
+(U') R2 U' R' U2 R2 U' R L' U R2 U' L U' R'"
+Sune-ZBLL,Anti diag Niklas,ADN6,R U R' U R U L U2 R' U R U2 R' L'
+Sune-ZBLL,Anti diag Niklas,ADN7,(U2) R U R' U R2 D R' U2 R D' R2
+Sune-ZBLL,Anti diag Niklas,ADN8,"R U R' U' L U' R U L' U' R' U' R U2 R'
+(U') R U R' U R U' y R U2 R' U R U R' F'"
+Sune-ZBLL,Anti diag Niklas,ADN9,R L' U R' U' L U R U2 L' U R' U' L 
+Sune-ZBLL,Anti diag Niklas,ADN10,"F' R U R' U R U2 R' F U R U' R' U2 R U' R'
+(U') R' U2 R' D R' U R D' R U R U' R U' R'"
+Sune-ZBLL,Anti diag Niklas,ADN11,"(U) R U R' U' R U R2 D' R U R' D R U R U2 R'
+R' U2 L U' R2 U L' R' U2 R U R' U' R' U R"
+Sune-ZBLL,Anti diag Niklas,ADN12,"F R' U' R2 U' R2 U2 R2 U' R' F'
+R U R2 F' R U2 R U2 R' F R U' R'"
+Sune-ZBLL,shitsune,SS1,"(U2) R2 D' R U' R' D R U' R U R' U R
+R U R' U' R' F R F' r U R' U R U2 r'
+(U) R' U2 R U R' U R U' F R U' R' U' R U2 R' U' F'"
+Sune-ZBLL,shitsune,SS2,(U') F R' U2 R F' R' F U2 F' R
+Sune-ZBLL,shitsune,SS3,(U') R U R' U R U' R D R' U' R D' R2
+Sune-ZBLL,shitsune,SS4,"(U) R U2 R' D R2 U' R U' R2 U R' U R2 u'
+(U') R' U2 R U' L U' R2 U L' U' R2 U' R' U R"
+Sune-ZBLL,shitsune,SS5,"R U R' U' R2 U' L' U R2 U' L U' R U2 R'
+R2 U R' U R2 U' R U' R2 D R' U2 R u'"
+Sune-ZBLL,shitsune,SS6,"(U) R U2 R' L' U2 R U R' U2 L R U2 R'
+(U') R' U2 R U' F U' R' U R U F' U R' U2 R"
+Sune-ZBLL,shitsune,SS7,(U2) R2 D' r U2 r' R U R' D R U' R U R' U R
+Sune-ZBLL,shitsune,SS8,"(U') F R U R' U' R' F' U2 R U R U' R' U R' U R
+(U) R2 U' R2 U' R' U2 R U2 R U D' R U' R' D
+(U) z U' R' U z U' R U2 L' U' R' U2 L U' R U' R'"
+Sune-ZBLL,shitsune,SS9,"(U2) R U2 R' U L' U2 R U R' U2 L U R U' R'
+(U2) R U2 R D R2 U' R U R2 D' R U' R U' R'"
+Sune-ZBLL,shitsune,SS10,"(U2) R U R' U R' D' R U R' D R U' R U2 R'
+(U2) R U R' U R U' R D R' U R D' R' U2 R'"
+Sune-ZBLL,shitsune,SS11,"(U) R' U' R U' R2 F' R U R U' R' F U2 R
+(U) R' U' R U L U2 R' U R U2 L' U R' U2 R"
+Sune-ZBLL,shitsune,SS12,(U') R' U2 R' D' R U R' D R U' R U R' U R
+Antisune-ZBLL,2GLL,2GLL1,(U2) R' U' R U' R' U2 R
+Antisune-ZBLL,2GLL,2GLL2,(U') R U2 R' U' R U' R' 
+Antisune-ZBLL,2GLL,2GLL3,(U') R U' R2 U' R U' R' U2 R' U2 R' U' R U' R2
+Antisune-ZBLL,2GLL,2GLL4,"(U) R' U2 R U2 R U2 R' U' R U' R2 U2 R
+(U2) R' U' R2 U R2 U R2 U2 R2 U2 R"
+Antisune-ZBLL,2GLL,2GLL5,"(U2) R U2 R2 U' R U' R' U2 R U2 R U2 R'
+(U2) R U2 R2 U2 R2 U R2 U R2 U' R'"
+Antisune-ZBLL,2GLL,2GLL6,"R U R' U R' U' R2 U' R2 U2 R
+(U') R U2 R2 U' R2 U' R' U R' U R"
+Antisune-ZBLL,2GLL,2GLL7,(U') R' U' R U R U2 R' U' R' U R U' R U' R'
+Antisune-ZBLL,2GLL,2GLL8,(U') R U R' U' R' U' R U R U' R' U' R' U R
+Antisune-ZBLL,2GLL,2GLL9,"(U') R' U' R U R U2 R' U' R U' R' U R' U R
+R' U R U R' U2 R U2 R' U' R U2 R' U' R"
+Antisune-ZBLL,2GLL,2GLL10,"(U) R' U' R U' R U R2 U R U' R U R' U' R U' R'
+(U2) R2 U R2 U R' U' R2 U R2 U' R U' R2"
+Antisune-ZBLL,2GLL,2GLL11,R U R' U R' U' R U' R' U2 R U R U' R'
+Antisune-ZBLL,2GLL,2GLL12,(U2) R' U' R U' R2 U' R' U' R' U R U R U' R
+Antisune-ZBLL,Diag,Diag1,"(U2) R U2 L' U R' U' L U' R U' R'
+(U') R U' R' F' R U R' U' R' F R2 U' R' U2 R U' R'"
+Antisune-ZBLL,Diag,Diag2,R' U' R U' L U' R' U L' U2 R
+Antisune-ZBLL,Diag,Diag3,(U) R U2 R2 U' R2 U' R' F U' R' U' R U F'
+Antisune-ZBLL,Diag,Diag4,"(U') R' U2 L U' R U L' R' U R U' R' U2 R
+(U) F U' R' U R U F' R' U R U' R' U2 R"
+Antisune-ZBLL,Diag,Diag5,"(U) R' U2 L U' R U L' U R' U' R U R' U R
+(U) R U2 R' U' R U R' L' U R U' L U2 R'"
+Antisune-ZBLL,Diag,Diag6,(U') R2 U2 R' U R U' R U' L U' R U L' U R
+Antisune-ZBLL,Diag,Diag7,"F R U' R2 U' R U' R' U2 R2 U R' F'
+(U2) R U R' F' R U2 R' U' R U' R' F R U' R'"
+Antisune-ZBLL,Diag,Diag8,"R' U F' R U R' U' R' F R U2 R U2 R' U' R
+R U L' U R U' L U' R U' R U R' U2 R2
+(U) R' U2 R U' F U' R' U2 R U F' U2 R' U R"
+Antisune-ZBLL,Diag,Diag9,R' U' R2 U' L U2 R' U R U2 R2 L' U2 R
+Antisune-ZBLL,Diag,Diag10,"R U2 R' U' L' U2 R U R' z R U R' U' R2 U
+(U2) R U2 R' U' R U z U' R U z' U2 R' U' z U' R2 U
+(U2) R U2 R' U' R U2 y R' U R U F' R' U2 R"
+Antisune-ZBLL,Diag,Diag11,(U') R' U R2 D U2 R' U' R U' D' R2 U' R
+Antisune-ZBLL,Diag,Diag12,"(U') R' U' R U' R' U R U' R' U R U' F U' R' U' R U F'
+(U) F R U R' U' R U R' F R' F' R U' F'"
+Antisune-ZBLL,Jean-Niklas,JN1,"(U2) R' U L U' R U L' 
+z U' R D R' U R u'
+L' U R U' L U R'"
+Antisune-ZBLL,Jean-Niklas,JN2,"F U' R' U' R U F' U2 R' U R U' R' U2 R
+(U2) R2 D' R U2 R' D R U R U' R' U2 R"
+Antisune-ZBLL,Jean-Niklas,JN3,(U) R U2 R' U' R U R D R' U2 R D' R2
+Antisune-ZBLL,Jean-Niklas,JN4,"(U) R U R U' R2 D U2 R' U' R U D' R
+(U') R U2 R' y' R' U R U R' U2 R U y R U R'"
+Antisune-ZBLL,Jean-Niklas,JN5,"(U') R U D' R U' R' D U2 R2 U' R U R
+L' U R U' L U R U' R' U' R U R U R U' R
+R' U R U y R U2 R' U R U R' y' R' U2 R"
+Antisune-ZBLL,Jean-Niklas,JN6,"R U R' U R2 D' R U' R' D R' U' R2 U2 R
+(U2) R' U' R U' R' U R z x' U2 r U' R U R' U r' U2"
+Antisune-ZBLL,Jean-Niklas,JN7,"R' U' R D' R U' R' U R2 U R' U' R2 D
+(U') R2 U' R' U R2 U R' U' R D' R U' R' D"
+Antisune-ZBLL,Jean-Niklas,JN8,"R U R' U R U z U' R D' R U R U' R U
+(U2) z U R U' R U R D' R U' R z' R U R' U R
+(U') R' U' R U y R' F R F' R U R' U' R U R'"
+Antisune-ZBLL,Jean-Niklas,JN9,R' U2 R' F' R U R U' R' F U2 R
+Antisune-ZBLL,Jean-Niklas,JN10,"L' U R U' L R U R U R U' R' U' R2
+(U) R U2 R' U' R U R D r' U2 r D' R2"
+Antisune-ZBLL,Jean-Niklas,JN11,"R U2 R2 D' R U' R' D R2 U R' U' R U' R'
+(U) U R2 F U' R' U R U F' U' R2 U' z'"
+Antisune-ZBLL,Jean-Niklas,JN12,"(U2) R2 D' r U2 r' D R U R U' R' U2 R
+(U2) R2 U' R' U' R U R U R L U' R U L'"
+Antisune-ZBLL,Diag Niklas,DN1,(U) F U R' U' R F' U' R' U2 R
+Antisune-ZBLL,Diag Niklas,DN2,(U') L' R' U R U' L R' U' R U2 R' U2 R
+Antisune-ZBLL,Diag Niklas,DN3,"(U) R D R' U' R D' R2 U' R U2 R' U' R
+(U') R U R D R' U R D' R2 U' R U' R'"
+Antisune-ZBLL,Diag Niklas,DN4,R2 D r' U2 r D' R2 U' R U' R'
+Antisune-ZBLL,Diag Niklas,DN5,"(U2) R D' R U' R' U' D R' U R U R2 U' R' U R
+(U2) R' U' R U' R' U2 z U' R2 U R U' R2 z' R U' L 
+(U2) R U R' U' R' U2 R U R' U R2 U L' U R' U' L"
+Antisune-ZBLL,Diag Niklas,DN6,(U2) L R U2 R' U' R U2 L' U' R' U' R U' R'
+Antisune-ZBLL,Diag Niklas,DN7,"(U) F R U' R' U' R U2 R' U y' R' U' R U' R'
+(U2) R U2 R' U R U L U' R' U L' U R U' R'"
+Antisune-ZBLL,Diag Niklas,DN8,R2 D R' U2 R D' R2 U' R U' R'
+Antisune-ZBLL,Diag Niklas,DN9, (U') L' U R U' L U2 R' U' L' U R U' R' L
+Antisune-ZBLL,Diag Niklas,DN10,"(U') R U R' U2 R U R' U' F' R U2 R' U' R U' R' F
+(U') R U R' U R' U' R' D R' U' R D' R U2 R"
+Antisune-ZBLL,Diag Niklas,DN11,"(U) R' U' R U' R U R D R' U' R D' R U2 R
+(U) R' U' R U R U' R' U2 R L U' R2 U L' U2 R"
+Antisune-ZBLL,Diag Niklas,DN12,"z U2 F' U' R' U' R U F U' R U R' U'
+(U2) R U R' F' R U2 R' U2 R' F R2 U' R'"
+Antisune-ZBLL,Anti diag Niklas,ADN1,R U2 R' U2 L' U R U' R' L 
+Antisune-ZBLL,Anti diag Niklas,ADN2,"(U) R U2 R' U2 R U' R' L U' R U R' L' 
+(U') R U2 R' U' F' R U R' U' R' F R2 U' R'"
+Antisune-ZBLL,Anti diag Niklas,ADN3,(U2) R U' R' U2 R U' R2 D' R U' R' D R
+Antisune-ZBLL,Anti diag Niklas,ADN4,R' U' R U' R2 D' r U2 r' D R2
+Antisune-ZBLL,Anti diag Niklas,ADN5,"(U') R U R' U' R2 U R U R' U' D R' U' R D' R
+(U2) R U' L U2 R' U R U2 R' U2 z U' R' U R' U'
+(U') R U2 R' U' R U' R2 U2 R U R' U2 L U' R U L'"
+Antisune-ZBLL,Anti diag Niklas,ADN6,"(U2) R' U' R U' R' U' L' U2 R U' R' U2 R L 
+(U) R' U2 R' D' R U R' D R2 U' R' U2 R"
+Antisune-ZBLL,Anti diag Niklas,ADN7,R' U' R U' R2 D' R U2 R' D R2
+Antisune-ZBLL,Anti diag Niklas,ADN8,"(U') R' U' R U' R' U y' R' U2 R U' R' U' R B
+(U2) R' U' R U L' U R' U' L U R U R' U2 R"
+Antisune-ZBLL,Anti diag Niklas,ADN9,"(U2) R' L U' R U L' U' R' U2 L U' R U L' 
+(U) F U R' U' R F' R' U2 L U' R U L'"
+Antisune-ZBLL,Anti diag Niklas,ADN10,"(U') R U2 R D' R U' R' D R' U' R' U R' U R
+(U2) R2 D' R U2 R' D R U' L U' R U L'"
+Antisune-ZBLL,Anti diag Niklas,ADN11,"(U') R U2 R D' R U' R' D R U R U' R U' R'
+ R U2 R' U' R U R' U2 R' F R U R U' R' F'
+ R U2 R' U' R U R' U2 R' F R U R U' R' F'"
+Antisune-ZBLL,Anti diag Niklas,ADN12,(U2) R' U' R U R' F R U R' U' R' F' R2
+Antisune-ZBLL,Jean-Pétard,JP1,R2 D R' U R D' R' U R' U' R U' R'
+Antisune-ZBLL,Jean-Pétard,JP2,R' F U2 F' R F R' U2 R F'
+Antisune-ZBLL,Jean-Pétard,JP3,(U') R' U' R U' R' U R' D' R U R' D R2
+Antisune-ZBLL,Jean-Pétard,JP4,"(U) R' U2 R D' R2 U R' U R2 U' R U' R2 D
+(U') R U2 R U2 R D R' U2 R D' R U' R U' R'
+(U') R U2 R' U L' U R2 U' L U R2 U R U' R'"
+Antisune-ZBLL,Jean-Pétard,JP5,"(U2) R' U' R U' R D' R U2 R' D R U2 R U2 R
+(U2) R' U' R U R2 U L U' R2 U L' U R' U2 R"
+Antisune-ZBLL,Jean-Pétard,JP6,"(U') R U2 R' L' U2 R U' R' U2 L R U2 R'
+(U) R' U2 R U' F U' R' U' R U F U R' U2 R
+L' U R' U' L U' R U2 R' U' R U2 R' U2 R"
+Antisune-ZBLL,Jean-Pétard,JP7,"(U') R' U' R U' R' U R' D' R U' M' U2 r' D R2
+(U') R' U' R U' R' U R' D' R U' R' r U2 r' D R2
+R2 D r' U2 r R' U' R D' R' U R' U' R U' R'"
+Antisune-ZBLL,Jean-Pétard,JP8,"R' U' R U' R U R' U' R' U2 F R U R U' R' F'
+R' U' R U' R U R' U' R' U' L U' R U R U' R' U L'"
+Antisune-ZBLL,Jean-Pétard,JP9,"R' U2 F' R U R' U' R' F R2 U R' U R
+R' U2 R U' L U2 R' U' R U2 L' U' R' U R"
+Antisune-ZBLL,Jean-Pétard,JP10,R' U' R U' R' U R' D' R U' R' D R U2 R
+Antisune-ZBLL,Jean-Pétard,JP11,"R U2 R U R' U' R2 U' R U' R' U' D R' U' R u'
+(U) R U R' U' L' U2 R U' R' U2 L U' R U2 R'"
+Antisune-ZBLL,Jean-Pétard,JP12,"(U') R U2 R' U R' D' R U' R' D R U' R U' R'
+(U') R U2 R D R' U' R D' R' U R' U' R U' R'"

@@ -1,0 +1,28 @@
+Algset,Group,Name,Algs
+TCP,Even,c+,"H'
+B' R B R'
+{U,BR} S"
+TCP,Even,a-,"{U,BR} H
+{U,BR} R B' R' B
+{U,BL} S'"
+TCP,Even,c0,"{B,U} U' R' D R' U R D' R"
+TCP,Even,a0,"{B,BL} U R D'  R U' R' D R'"
+TCP,Even,a+,"{B,BL} U R' U' R' D' R U R' D R U' R"
+TCP,Even,c-,"{B,U} U' R U R D R' U' R D' R' U R'"
+TCP,Even,s0,"H S
+R B' R' B R' L R L'
+{U,BL} S H
+{U,BL} H' S'"
+TCP,Even,s+,"{R,BR} R' U' R Rw' U' R U R' Rw U"
+TCP,Even,s-,"{L,U} R U R' Rw U R' U' R Rw' U'"
+TCP,Odd,r0,"U {B,BL} R D R' U R D' R U' R"
+TCP,Odd,l0,"U' {B,U} R' D' R U' R' D R' U R'"
+TCP,Odd,r+,"U {B,BL} R D R' U R D R U' R' D R'"
+TCP,Odd,l-,"U' {B,U} R' D' R U' R' D' R' U R D' R"
+TCP,Odd,r-,"{L,U} U' D R' U R  D' {L,D} R' U R U'
+{L,U} U' D R' U R  D' {F,D} S"
+TCP,Odd,l+,"{R,BR} U D' R U' R' D {BR,F} H
+{R,BR} U D' R U' R' D {BR,F} R B' R' B"
+TCP,Odd,b0,"{B,BR} R' U' R D' R U' R' D R' U' R"
+TCP,Odd,b+,"{R,BR} U Rw' U' R U Rw R2' U' R"
+TCP,Odd,b-,"{L,U} U' Rw U R' U' Rw2 R' U R'"

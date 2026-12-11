@@ -1,0 +1,52 @@
+Algset,Group,Name,Algs
+FTLT,RUR,R-Pair,"(U) {U,R} R U' R'
+(U') {U,R} R U R'
+{U,R} R' L R L'"
+FTLT,RUR,R-Bow,"{U,R} F' U' R U R' F
+{U,R} R2 r' U' R' U r R'"
+FTLT,RUR,R-Arrow,"(U) {U,R} R BR R' U' R U BR' U R'
+{U,R} R2 r' U' R' U r U' R' "
+FTLT,RUR,R-Headlights,"{U,R} R U' R' F' U' R U R' F
+(U) {U,R} r U R' U' r2 R' U' R'"
+FTLT,RUR,R-Bottom,"{U,R} F R' L R L' F'
+{U,R} R BR R' U R U' BR' R'
+(U') {U,R} R U' r' R U' R' U r R'"
+FTLT,RUR,R-Axe,"{U,R} R U' r' R U' R' U r U' R'
+(U') {U,R} L R BR' R' L' R BR U' R'"
+FTLT,RUR,R-Front,"{U,R} F r' L R L' R' r F'
+{U,R} R U r' R U' R' U r U' R'"
+FTLT,RUR,R-Shit,"(U) {U,R} F' R' L R L' F U R U' R'
+(U') {U,R} r U' r U' R2' U' R2 U' r' U r'"
+FTLT,LUL,L-Pair,"{U,R} L R' L' R
+(U) {U,L} R' U' R"
+FTLT,LUL,L-Bow,"{U,R} F R U' R' U F'
+(U') {U,L} r R2' U R U' r' R"
+FTLT,LUL,L-Arrow,"(U) {U,R} R U' R' F' R U R' U' F
+(U') {U,R} F' r' L R L' R' r F
+{U,L} r R2' U R U' r' U R"
+FTLT,LUL,L-Headlights,"(U) {U,R} R U' R' F R U' R' U F'
+{U,R} R BR' U' R' U R BR U R'
+(U') {U,L} r' U' R U r R2' U R"
+FTLT,LUL,L-Bottom,"{U,R} F' R U R' U' F
+(U) {U,L} R' U r R' U R U' r' R"
+FTLT,LUL,L-Axe,"(U) {U,R} F' r R' U R U' r' F
+{U,L} R' U r R' U R U' r' U R"
+FTLT,LUL,L-Front,"(U) {U,R} R F' U R' U R U F R'
+{U,R} R F R' U R U' F' U R'
+(U) {U,L} R' U' r U R' U' R r' U R"
+FTLT,LUL,L-Shit,"(U') {U,R} R BR U R' U' R BR' U R'
+(U) {U,L} r' U R r' U R U' R' r U' R' r"
+FTLT,Slot,S-Left,"{U,R} F r U R' U' r' R F'
+{U,R} r' R U' R U r R' U' R'"
+FTLT,Slot,S-Right,"(U) {U,R} R U r' R U' R' U r R'
+{U,R} R U' BR' U' R' U R BR R'
+(U') {U,L} R' r U R' U' R r' U R"
+FTLT,Slot,S-Shit,"{U,R} F r R' U R U' r' F'"
+FTLT,Slot,T-Left,"{U,R} r' L R L' r U' R'
+{U,R} BR' R U' R'  U BR R U R'"
+FTLT,Slot,T-Right,"(U') {U,R} R U R' F' R U R' U' F
+{U,R} R BR R' U R U' BR' U R'
+(U) {U,R} L' r U' R' U r' L R"
+FTLT,Slot,T-Bottom,"{U,R} R U R' L R' L' R"
+FTLT,Slot,T-Shit,"{U,R} R U R U BR R' U R U' BR' U' R
+Never do, don't learn"

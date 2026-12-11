@@ -1,6 +1,7 @@
 name: 3×3 OLL Trainer
 vis: config/3x3/OLL/vis.yaml
 puzzle: config/3x3/puzzle.yaml
+destination: alggen/3X3/OLL
 metadata:
   trainerTitle: 3×3 OLL Trainer
   preRotations:
@@ -35,7 +36,7 @@ parser:
   document_format: allg-csv
   notation: cleanup
   source_link: null
-  source_path: data/3x3/OLL/333oll.csv
+  source_path: algdocs/3x3/oll.csv
   algsets:
   - OLL
   refrot:

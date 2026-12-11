@@ -1,6 +1,7 @@
 name: OH ZBLL Trainer
-vis: config/3x3/Full/vis.yaml
+vis: config/3x3/LL/vis.yaml
 puzzle: config/3x3/puzzle.yaml
+destination: alggen/3X3/OH-ZBLL
 metadata:
   trainerTitle: OH ZBLL Trainer
   preRotations:
@@ -33,7 +34,7 @@ parser:
   document_format: allg-csv
   notation: cleanup
   source_link: null
-  source_path: data/3x3/OH-ZBLL/3x3-zbll.csv
+  source_path: algdocs/3x3/oh-zbll.csv
   algsets:
   - T-ZBLL
   - U-ZBLL
