@@ -92,6 +92,7 @@ class PreparedPipeline:
     records: list[ParsedRecord]
     setups: dict[str, int]
     batch_input: BatchInput
+    visualizer: Visualizer | None = None
 
 
 @dataclass(frozen=True)
@@ -124,7 +125,7 @@ def run_pipeline(
         else None
     )
     parser = Parser(cube, config.parser, visualizer, base_path)
-    prepared = prepare_pipeline(config, cube, parser.parse())
+    prepared = prepare_pipeline(config, cube, parser.parse(), visualizer)
     if solver_json_mode not in (None, "full", "missing", "skip"):
         raise ValueError(f"unknown solver.json mode: {solver_json_mode!r}")
 
@@ -260,7 +261,10 @@ def _merge_solver_results(
 
 
 def prepare_pipeline(
-    config: PipelineConfig, cube: Cube, records: list[ParsedRecord]
+    config: PipelineConfig,
+    cube: Cube,
+    records: list[ParsedRecord],
+    visualizer: Visualizer | None = None,
 ) -> PreparedPipeline:
     setups: dict[str, int] = {}
     setup_list: list[str] = []
@@ -292,7 +296,7 @@ def prepare_pipeline(
         postAdjust=config.solver.post_adjust,
         subgroups=subgroups,
     )
-    return PreparedPipeline(cube, config, records, setups, batch_input)
+    return PreparedPipeline(cube, config, records, setups, batch_input, visualizer)
 
 
 def build_outputs(
@@ -351,11 +355,33 @@ def build_outputs(
         "scrambles.json": scrambles,
         "solver.json": result.to_dict(),
     }
+    adjustment = _equivalent_adjustment(
+        prepared.cube,
+        prepared.config.solver.pre_adjust,
+        prepared.config.solver.post_adjust,
+    )
+    if adjustment is not None and prepared.visualizer is not None:
+        outputs["u_move.json"] = prepared.visualizer.move_cycles(adjustment)
     if any(record.svg is not None for record in prepared.records):
         if len(combined) != len(prepared.records):
             raise ValueError("visualizer produced incomplete SVG output")
         outputs["combined.json"] = combined
     return outputs
+
+
+def _equivalent_adjustment(cube: Cube, pre: str, post: str) -> str | None:
+    pre_tokens = cube._tokenize(pre)
+    post_tokens = cube._tokenize(post)
+    if len(pre_tokens) != 1 or len(post_tokens) != 1:
+        return None
+
+    def signature(token: tuple[str, int]) -> tuple[str, int]:
+        move, quantity = token
+        return move, quantity % cube.max_cycles[move]
+
+    if signature(pre_tokens[0]) != signature(post_tokens[0]):
+        return None
+    return post
 
 
 def _expose_solutions(
@@ -400,6 +426,8 @@ def _write_outputs(
 ) -> tuple[Path, ...]:
     destination.mkdir(parents=True, exist_ok=True)
     (destination / "selected_algsets.json").unlink(missing_ok=True)
+    if "u_move.json" not in outputs:
+        (destination / "u_move.json").unlink(missing_ok=True)
     written: list[Path] = []
     for filename, value in outputs.items():
         target = destination / filename

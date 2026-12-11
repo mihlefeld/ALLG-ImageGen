@@ -1,5 +1,8 @@
+from collections import Counter
+from collections.abc import Callable
 from pathlib import Path
 from typing import Any, Literal
+from xml.etree import ElementTree
 
 import yaml
 from jinja2 import Environment, StrictUndefined
@@ -142,13 +145,19 @@ class Visualizer:
         except KeyError as exc:
             raise ValueError(f"unknown color name: {color!r}") from exc
 
-    def render(self, cube: Cube | None = None) -> str:
+    def render(
+        self,
+        cube: Cube | None = None,
+        sticker_color_hex: Callable[[str, int], str] | None = None,
+    ) -> str:
         rendered_cube = (cube or self.cube).clone()
         environment = self._environment.overlay()
         sticker_color = self._sticker_color_filter(rendered_cube)
         environment.filters["sticker_color"] = sticker_color
         environment.filters["sticker_color_hex"] = (
-            lambda position, sticker_index: self.to_hex(
+            sticker_color_hex
+            if sticker_color_hex is not None
+            else lambda position, sticker_index: self.to_hex(
                 sticker_color(position, sticker_index)
             )
         )
@@ -177,6 +186,108 @@ class Visualizer:
 
     def inverse(self, moves: str, path: str | Path | None = None) -> str:
         return self.scramble(self.cube.clone().invert(moves), path)
+
+    def move_cycles(self, moves: str) -> list[list[int]]:
+        before_cube = self._scrambled_cube("")
+        after_cube = self._scrambled_cube(moves)
+        before = self._polygon_fills(
+            self.render(before_cube, self._sticker_ids(before_cube)),
+            "before",
+        )
+        after = self._polygon_fills(
+            self.render(after_cube, self._sticker_ids(after_cube)),
+            "after",
+        )
+        if Counter(before) != Counter(after):
+            raise ValueError(
+                f"move {moves!r} does not preserve the SVG sticker set"
+            )
+
+        sources_by_id: dict[str, list[int]] = {}
+        for source, sticker_id in enumerate(before):
+            sources_by_id.setdefault(sticker_id, []).append(source)
+        destination_by_source: dict[int, int] = {}
+        for destination, sticker_id in enumerate(after):
+            sources = sources_by_id[sticker_id]
+            if len(sources) == 1:
+                source = sources[0]
+            elif destination in sources:
+                source = destination
+            else:
+                raise ValueError(
+                    f"move {moves!r} produces ambiguous duplicate SVG fill"
+                )
+            destination_by_source[source] = destination
+        cycles: list[list[int]] = []
+        visited: set[int] = set()
+        for start in range(len(before)):
+            if start in visited:
+                continue
+            cycle: list[int] = []
+            current = start
+            while current not in visited:
+                visited.add(current)
+                cycle.append(current)
+                current = destination_by_source[current]
+            if len(cycle) > 1:
+                cycles.append(cycle)
+        return cycles
+
+    def _scrambled_cube(self, moves: str) -> Cube:
+        cube = self.cube.clone()
+        cube.scramble(
+            " ".join(
+                move
+                for move in (self.config.pre_moves, moves, self.config.post_moves)
+                if move
+            )
+        )
+        return cube
+
+    @staticmethod
+    def _polygon_fills(svg: str, description: str) -> list[str]:
+        try:
+            root = ElementTree.fromstring(svg)
+        except ElementTree.ParseError as exc:
+            raise ValueError(f"invalid {description} SVG") from exc
+        fills = [
+            element.attrib["fill"]
+            for element in root.iter()
+            if element.tag.endswith("polygon") and "fill" in element.attrib
+        ]
+        if not fills:
+            raise ValueError(f"{description} SVG contains no polygon fills")
+        return fills
+
+    @staticmethod
+    def _sticker_ids(cube: Cube) -> Callable[[str, int], str]:
+        physical_stickers = sorted(
+            {
+                (piece, sticker_index)
+                for piece, _ in cube.pieces.values()
+                for sticker_index, character in enumerate(piece)
+                if character.isalpha()
+            }
+        )
+        colors = {
+            sticker: f"#{0x100000 + index:06x}"
+            for index, sticker in enumerate(physical_stickers)
+        }
+
+        def sticker_id(position: str, sticker_index: int) -> str:
+            try:
+                piece, orientation = cube.pieces[position]
+            except KeyError as exc:
+                raise ValueError(f"unknown cube position: {position!r}") from exc
+            faces = [character for character in piece if character.isalpha()]
+            if not 0 <= sticker_index < len(faces):
+                raise ValueError(
+                    f"sticker index {sticker_index} is invalid for position {position!r}"
+                )
+            source_index = (sticker_index - orientation) % len(faces)
+            return colors[piece, source_index]
+
+        return sticker_id
 
     def _sticker_color_filter(self, cube: Cube):
         def sticker_color(position: str, sticker_index: int) -> ColorName:

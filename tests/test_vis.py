@@ -54,6 +54,41 @@ class VisualizerTest(unittest.TestCase):
                 ).hexdigest()
                 self.assertEqual(actual, expected)
 
+    def test_fto_l3t_generates_known_u_move_cycles(self) -> None:
+        root = Path(__file__).parents[1]
+        visualizer = Visualizer.from_yaml(root / "config/FTO/L3T/vis.yaml")
+
+        self.assertEqual(
+            visualizer.move_cycles("U"),
+            [
+                [0, 7, 14],
+                [1, 8, 15],
+                [2, 9, 16],
+                [3, 10, 17],
+                [4, 11, 18],
+                [5, 12, 19],
+                [6, 13, 20],
+                [24, 26, 28],
+                [25, 27, 29],
+            ],
+        )
+
+    def test_render_accepts_custom_sticker_color_filter(self) -> None:
+        visualizer = Visualizer.from_dict(
+            {
+                "colors": {"A": "red", "B": "blue", "C": "green"},
+                "svg": "<svg>{{ 'AB' | sticker_color_hex(0) }}</svg>",
+            },
+            {"name": "test", "def": "A: (AB AC)"},
+        )
+
+        self.assertEqual(
+            visualizer.render(sticker_color_hex=lambda position, index: (
+                f"{position}-{index}"
+            )),
+            "<svg>AB-0</svg>",
+        )
+
     def test_standalone_visualizer_loads_relative_cube_path(self) -> None:
         with TemporaryDirectory() as directory:
             root = Path(directory)

@@ -9,6 +9,7 @@ from cubevis.output import convert_solution
 from cubevis.parse import ParsedRecord
 from cubevis.pipeline import PipelineConfig, build_outputs, prepare_pipeline, run_pipeline
 from cubevis.solver.solver import BatchResult, CaseResult
+from cubevis.vis import Visualizer
 
 
 class PipelineTest(unittest.TestCase):
@@ -98,6 +99,78 @@ class PipelineTest(unittest.TestCase):
         self.assertEqual(outputs["scrambles.json"]["1"], ["A B"])
         self.assertEqual(outputs["scrambles.json"]["2"], ["B A"])
         self.assertNotIn("selected_algsets.json", outputs)
+
+    def test_build_outputs_generates_adjustment_cycles_with_visualizer(self) -> None:
+        config = self.config.model_copy(
+            update={
+                "solver": self.config.solver.model_copy(
+                    update={"pre_adjust": "A3", "post_adjust": "A"}
+                )
+            }
+        )
+        visualizer = Visualizer.from_dict(
+            {
+                "colors": {
+                    "A": "red",
+                    "B": "blue",
+                    "C": "green",
+                    "D": "yellow",
+                    "E": "orange",
+                },
+                "svg": (
+                    "<svg><polygon fill='{{ 'ABC' | sticker_color_hex(0) }}'/>"
+                    "<polygon fill='{{ 'ABD' | sticker_color_hex(0) }}'/></svg>"
+                ),
+            },
+            {"name": "test", "def": "A: (ABC ABD)\nB: (ABC ABE)"},
+        )
+        prepared = prepare_pipeline(config, self.cube, self.records, visualizer)
+        result = BatchResult(
+            cases=[
+                CaseResult(index=0, case_num=1, setup="A", solutions=["A"]),
+                CaseResult(index=1, case_num=2, setup="B", solutions=["B"]),
+            ]
+        )
+
+        outputs = build_outputs(prepared, result)
+
+        self.assertEqual(outputs["u_move.json"], [[0, 1]])
+
+    def test_build_outputs_skips_multiple_or_unequal_adjustments(self) -> None:
+        visualizer = Visualizer.from_dict(
+            {
+                "colors": {
+                    "A": "red",
+                    "B": "blue",
+                    "C": "green",
+                    "D": "yellow",
+                    "E": "orange",
+                },
+                "svg": "<svg><polygon fill='{{ 'ABC' | sticker_color_hex(0) }}'/></svg>",
+            },
+            {"name": "test", "def": "A: (ABC ABD)\nB: (ABC ABE)"},
+        )
+        result = BatchResult(
+            cases=[
+                CaseResult(index=0, case_num=1, setup="A", solutions=["A"]),
+                CaseResult(index=1, case_num=2, setup="B", solutions=["B"]),
+            ]
+        )
+
+        for pre, post in (("A B", "A B"), ("A", "B")):
+            with self.subTest(pre=pre, post=post):
+                config = self.config.model_copy(
+                    update={
+                        "solver": self.config.solver.model_copy(
+                            update={"pre_adjust": pre, "post_adjust": post}
+                        )
+                    }
+                )
+                prepared = prepare_pipeline(
+                    config, self.cube, self.records, visualizer
+                )
+
+                self.assertNotIn("u_move.json", build_outputs(prepared, result))
 
     def test_rejects_missing_unknown_and_repeated_solver_setups(self) -> None:
         prepared = prepare_pipeline(self.config, self.cube, self.records)
@@ -197,6 +270,7 @@ class PipelineTest(unittest.TestCase):
             (destination / "selected_algsets.json").write_text(
                 '{"set": true}', encoding="utf-8"
             )
+            (destination / "u_move.json").write_text("[]", encoding="utf-8")
             result = run_pipeline(entry, destination, runner=runner)
 
             self.assertEqual(result.case_count, 1)
@@ -213,6 +287,7 @@ class PipelineTest(unittest.TestCase):
                 },
             )
             self.assertFalse((destination / "selected_algsets.json").exists())
+            self.assertFalse((destination / "u_move.json").exists())
 
     def test_missing_mode_solves_only_empty_cases(self) -> None:
         with TemporaryDirectory() as directory:
