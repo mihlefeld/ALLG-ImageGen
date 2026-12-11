@@ -24,8 +24,8 @@ solver:
     {WBZR WPOB WRGP}
     1: WBZR WPOB WRGP
     {G1 O1 Z1 W1 W2 W3}
-  prune: 6
-  search: 6
+  prune: 8
+  search: 8
   subgroup: R B U L
   pre_adjust: U
   post_adjust: U

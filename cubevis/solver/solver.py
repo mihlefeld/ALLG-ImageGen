@@ -90,6 +90,7 @@ class BatchInput:
     rankesq: str = ""
     showPost: bool = False
     optimise: bool = False
+    batching: str = "auto"
 
     def to_worker_dict(self) -> dict[str, Any]:
         return {
@@ -105,7 +106,7 @@ class BatchInput:
             "showPost": self.showPost,
             "optimise": self.optimise,
             "sortBy": "STM",
-            "batching": "auto"
+            "batching": self.batching
         }
 
     @classmethod
@@ -124,6 +125,7 @@ class BatchInput:
             rankesq=d.get("rankesq", ""),
             showPost=bool(d.get("showPost", False)),
             optimise=bool(d.get("optimise", False)),
+            batching=d.get("batching", "auto"),
         )
 
 

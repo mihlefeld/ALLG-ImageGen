@@ -1,7 +1,7 @@
 name: 3×3 CMLL Trainer
 vis: config/3x3/CMLL/vis.yaml
 puzzle: config/3x3/puzzle.yaml
-destination: alggen/3X3/CMLL
+destination: alggen/3x3/CMLL
 metadata:
   trainerTitle: 3×3 CMLL Trainer
   preRotations:

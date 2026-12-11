@@ -1,0 +1,1 @@
+{"trainerTitle": "FTO LL Trainer", "preRotations": [""], "postRotations": [""], "preMoves": ["U", "U'"], "postMoves": ["U", "U'"], "maxAlgsPerRow": 12, "includeName": true, "includeImage": true, "selectionArrayKey": "ftollSelection", "timesArrayKey": "ftollTimesArray"}

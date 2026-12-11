@@ -1,7 +1,7 @@
 name: 3x3 FSP Trainer
 vis: config/3x3/FSP/vis.yaml
 puzzle: config/3x3/puzzle.yaml
-destination: alggen/3X3/FSP
+destination: alggen/3x3/FSP
 metadata:
   trainerTitle: 3x3 FSP Trainer
   preRotations:
@@ -23,8 +23,8 @@ metadata:
   timesArrayKey: 3x3fspTimesArray
 solver:
   equivalences: ''
-  prune: 7
-  search: 7
+  prune: 9
+  search: 8
   subgroup: R U F
   pre_adjust: U
   post_adjust: U

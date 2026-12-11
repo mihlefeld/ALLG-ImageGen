@@ -1,6 +1,6 @@
 name: 3×3 BLD UF Trainer
 puzzle: config/3x3/puzzle.yaml
-destination: alggen/3X3/BLD-UF
+destination: alggen/3x3/BLD-UF
 metadata:
   trainerTitle: 3×3 BLD UF Trainer
   preRotations:

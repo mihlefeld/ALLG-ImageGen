@@ -1,0 +1,1 @@
+{"trainerTitle": "FTO TCP Trainer", "preRotations": [""], "postRotations": [""], "preMoves": ["", "U", "U'"], "postMoves": ["", "U", "U'"], "maxAlgsPerRow": 6, "includeName": true, "includeImage": true, "selectionArrayKey": "ftoTCPSelection", "timesArrayKey": "ftoTCPTimesArray"}

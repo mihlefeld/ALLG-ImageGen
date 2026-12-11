@@ -1,7 +1,7 @@
 name: OH CMLL Trainer
 vis: config/3x3/CMLL/vis.yaml
 puzzle: config/3x3/puzzle.yaml
-destination: alggen/3X3/OH-CMLL
+destination: alggen/3x3/OH-CMLL
 metadata:
   trainerTitle: OH CMLL Trainer
   preRotations:

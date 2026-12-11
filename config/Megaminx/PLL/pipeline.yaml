@@ -1,7 +1,7 @@
 name: Megaminx PLL Trainer
 vis: config/Megaminx/LL/vis.yaml
 puzzle: config/Megaminx/puzzle.yaml
-destination: alggen/MEGAMINX/PLL
+destination: alggen/Megaminx/PLL
 metadata:
   trainerTitle: Megaminx PLL Trainer
   preRotations:
@@ -27,11 +27,9 @@ metadata:
   timesArrayKey: pllTimesArray
 solver:
   equivalences: ''
-  prune: 8
-  search: 7
-  subgroup: |-
-    R U
-    R U F
+  prune: 9
+  search: 9
+  subgroup: R U F
   pre_adjust: U
   post_adjust: U
 parser:

@@ -1,7 +1,7 @@
 name: 2×2 LS Trainer
 vis: config/2x2/LL/vis.yaml
 puzzle: config/2x2/puzzle.yaml
-destination: alggen/2X2/LS
+destination: alggen/2x2/LS
 metadata:
   trainerTitle: 2×2 LS Trainer
   preRotations:

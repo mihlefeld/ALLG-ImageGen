@@ -1,7 +1,7 @@
 name: Megaminx WV Trainer
 vis: config/Megaminx/WV/vis.yaml
 puzzle: config/Megaminx/puzzle.yaml
-destination: alggen/MEGAMINX/WV
+destination: alggen/Megaminx/WV
 metadata:
   trainerTitle: Megaminx WV Trainer
   preRotations:

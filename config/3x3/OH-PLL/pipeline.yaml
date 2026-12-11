@@ -1,7 +1,7 @@
 name: OH PLL Trainer
 vis: config/3x3/LL/vis.yaml
 puzzle: config/3x3/puzzle.yaml
-destination: alggen/3X3/OH-PLL
+destination: alggen/3x3/OH-PLL
 metadata:
   trainerTitle: OH PLL Trainer
   preRotations:

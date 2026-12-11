@@ -1,7 +1,7 @@
 name: 3×3 ZBLL Trainer
 vis: config/3x3/LL/vis.yaml
 puzzle: config/3x3/puzzle.yaml
-destination: alggen/3X3/ZBLL
+destination: alggen/3x3/ZBLL
 metadata:
   trainerTitle: 3×3 ZBLL Trainer
   preRotations:
@@ -25,8 +25,8 @@ metadata:
   timesArrayKey: 3x3zbllTimes
 solver:
   equivalences: ''
-  prune: 8
-  search: 7
+  prune: 9
+  search: 8
   subgroup: R U F
   pre_adjust: U
   post_adjust: U

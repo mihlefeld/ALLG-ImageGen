@@ -1,6 +1,7 @@
 import json
 import re
 import tempfile
+import warnings
 from collections.abc import Callable
 from dataclasses import dataclass, replace
 from pathlib import Path
@@ -47,6 +48,7 @@ class SolverConfig(BaseModel):
     subgroup: str
     pre_adjust: str
     post_adjust: str
+    batching: Literal["none", "auto"] = "auto"
 
 
 class OutputConfig(BaseModel):
@@ -105,6 +107,7 @@ class PipelineResult:
 
 SolverRunner = Callable[..., BatchResult]
 SolverJsonMode = Literal["full", "missing", "skip"]
+ERROR_DUPLICATE_CASE = "error duplicate case"
 
 
 def run_pipeline(
@@ -172,8 +175,8 @@ def run_pipeline(
 
 def _prompt_solver_json_mode() -> SolverJsonMode:
     answer = Prompt.ask(
-        "solver.json already exists: [f]ull regeneration, "
-        "[m]issing cases only, [s]kip",
+        "solver.json already exists: (f)ull regeneration, "
+        "(m)issing cases only, (s)kip",
         choices=["f", "m", "s"],
         default="m",
     )
@@ -239,19 +242,34 @@ def _merge_solver_results(
         generated_by_setup[case.setup] = case
     omitted = expected_missing - generated_by_setup.keys()
     if omitted:
-        raise ValueError(f"solver omitted setups: {sorted(omitted)!r}")
+        warnings.warn(
+            f"solver omitted setups; using duplicate-case errors: {sorted(omitted)!r}",
+            RuntimeWarning,
+            stacklevel=2,
+        )
 
     cases_by_setup = {case.setup: case for case in existing_result.cases}
     cases_by_setup.update(generated_by_setup)
-    cases = [
-        CaseResult(
-            index=case_id - 1,
-            case_num=case_id,
-            setup=setup,
-            solutions=cases_by_setup[setup].solutions,
-        )
-        for setup, case_id in prepared.setups.items()
-    ]
+    cases = []
+    for setup, case_id in prepared.setups.items():
+        case = cases_by_setup.get(setup)
+        if case is None or not case.solutions or all(
+            not solution.strip() for solution in case.solutions
+        ):
+            case = CaseResult(
+                index=case_id - 1,
+                case_num=case_id,
+                setup=ERROR_DUPLICATE_CASE,
+                solutions=[ERROR_DUPLICATE_CASE],
+            )
+        else:
+            case = CaseResult(
+                index=case_id - 1,
+                case_num=case_id,
+                setup=case.setup,
+                solutions=case.solutions,
+            )
+        cases.append(case)
     return BatchResult(
         num_states=(
             existing_result.num_states
@@ -300,6 +318,7 @@ def prepare_pipeline(
         preAdjust=config.solver.pre_adjust,
         postAdjust=config.solver.post_adjust,
         subgroups=subgroups,
+        batching=config.solver.batching,
     )
     return PreparedPipeline(cube, config, records, setups, batch_input, visualizer)
 
@@ -317,7 +336,32 @@ def build_outputs(
         solutions_by_setup[case.setup] = case.solutions
     missing = expected_setups - solutions_by_setup.keys()
     if missing:
-        raise ValueError(f"solver omitted setups: {sorted(missing)!r}")
+        warnings.warn(
+            f"solver omitted setups; using duplicate-case errors: {sorted(missing)!r}",
+            RuntimeWarning,
+            stacklevel=2,
+        )
+        for setup in missing:
+            solutions_by_setup[setup] = [ERROR_DUPLICATE_CASE]
+
+    solver_cases = list(result.cases)
+    for setup in missing:
+        case_id = prepared.setups[setup]
+        solver_cases.append(
+            CaseResult(
+                index=case_id - 1,
+                case_num=case_id,
+                setup=ERROR_DUPLICATE_CASE,
+                solutions=[ERROR_DUPLICATE_CASE],
+            )
+        )
+    solver_result = BatchResult(
+        num_states=result.num_states,
+        cases=solver_cases,
+        move_weights=result.move_weights,
+        errors=result.errors,
+        bfs_progress=result.bfs_progress,
+    )
 
     algs_info: dict[str, dict[str, Any]] = {}
     groups_info: dict[str, list[int]] = {}
@@ -358,7 +402,7 @@ def build_outputs(
         "groups_info.json": groups_info,
         "algsets_info.json": algsets_info,
         "scrambles.json": scrambles,
-        "solver.json": result.to_dict(),
+        "solver.json": solver_result.to_dict(),
     }
     adjustment = _equivalent_adjustment(
         prepared.cube,
@@ -366,7 +410,14 @@ def build_outputs(
         prepared.config.solver.post_adjust,
     )
     if adjustment is not None and prepared.visualizer is not None:
-        outputs["u_move.json"] = prepared.visualizer.move_cycles(adjustment)
+        try:
+            outputs["u_move.json"] = prepared.visualizer.move_cycles(adjustment)
+        except Exception as exc:
+            warnings.warn(
+                f"could not create u_move.json for adjustment {adjustment!r}: {exc}",
+                RuntimeWarning,
+                stacklevel=2,
+            )
     if any(record.svg is not None for record in prepared.records):
         if len(combined) != len(prepared.records):
             raise ValueError("visualizer produced incomplete SVG output")
@@ -398,6 +449,8 @@ def _expose_solutions(
         without_annotation = re.sub(r"\([^\)]*\)\s*", "", raw).strip()
         if not without_annotation:
             continue
+        if without_annotation == ERROR_DUPLICATE_CASE:
+            return [ERROR_DUPLICATE_CASE]
         inverted = cube.clone().invert(without_annotation)
         converted = convert_solution(output.solution_notation, inverted)
         if converted and converted not in seen:
@@ -406,7 +459,7 @@ def _expose_solutions(
             if len(exposed) == output.solution_limit:
                 break
     if not exposed:
-        return ["error: no solution"]
+        return [ERROR_DUPLICATE_CASE]
     return exposed
 
 

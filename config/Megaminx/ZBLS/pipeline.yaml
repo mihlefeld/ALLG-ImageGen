@@ -1,7 +1,7 @@
 name: Megaminx ZBLS Trainer
 vis: config/Megaminx/ZBLS/vis.yaml
 puzzle: config/Megaminx/puzzle.yaml
-destination: alggen/MEGAMINX/ZBLS
+destination: alggen/Megaminx/ZBLS
 metadata:
   trainerTitle: Megaminx ZBLS Trainer
   preRotations:

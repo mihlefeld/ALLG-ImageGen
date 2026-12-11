@@ -1,7 +1,7 @@
 name: 3x3 EFSO Trainer
 vis: config/3x3/EFSO/vis.yaml
 puzzle: config/3x3/puzzle.yaml
-destination: alggen/3X3/EFSO
+destination: alggen/3x3/EFSO
 metadata:
   trainerTitle: 3x3 EFSO Trainer
   preRotations:

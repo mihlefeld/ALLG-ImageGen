@@ -1,7 +1,7 @@
 name: Pyraminx L4E Trainer
 vis: config/Pyraminx/L4E/vis.yaml
 puzzle: config/Pyraminx/puzzle.yaml
-destination: alggen/PYRAMINX/L4E
+destination: alggen/Pyraminx/L4E
 metadata:
   trainerTitle: Pyraminx L4E Trainer
   preRotations:

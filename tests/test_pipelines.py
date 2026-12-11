@@ -21,9 +21,19 @@ class PipelineConfigTest(unittest.TestCase):
                 self.assertTrue((ROOT / config["puzzle"]).is_file())
                 puzzle_name = path.relative_to(ROOT).parts[1]
                 algset_name = path.relative_to(ROOT).parts[2]
+                output_puzzle_name = {
+                    "2x2": "2x2",
+                    "3x3": "3x3",
+                    "5x5": "5x5",
+                    "FTO": "FTO",
+                    "Megaminx": "Megaminx",
+                    "Pyraminx": "Pyraminx",
+                    "Skewb": "Skewb",
+                    "Square-1": "Square-1",
+                }[puzzle_name]
                 self.assertEqual(
                     config["destination"],
-                    f"alggen/{puzzle_name.upper()}/{algset_name.upper()}",
+                    f"alggen/{output_puzzle_name}/{algset_name.upper()}",
                 )
                 if config.get("vis") is not None:
                     self.assertTrue((ROOT / config["vis"]).is_file())

@@ -1,7 +1,7 @@
 name: OH OLL Trainer
 vis: config/3x3/OLL/vis.yaml
 puzzle: config/3x3/puzzle.yaml
-destination: alggen/3X3/OH-OLL
+destination: alggen/3x3/OH-OLL
 metadata:
   trainerTitle: OH OLL Trainer
   preRotations:

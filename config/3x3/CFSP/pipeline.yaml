@@ -1,7 +1,7 @@
 name: 3x3 CFSP Trainer
 vis: config/3x3/CFSP/vis.yaml
 puzzle: config/3x3/puzzle.yaml
-destination: alggen/3X3/CFSP
+destination: alggen/3x3/CFSP
 metadata:
   trainerTitle: 3x3 CFSP Trainer
   preRotations:

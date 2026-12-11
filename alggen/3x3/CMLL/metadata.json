@@ -1,0 +1,1 @@
+{"trainerTitle": "3×3 CMLL Trainer", "preRotations": [""], "postRotations": [""], "preMoves": ["", "U", "U'", "U2"], "postMoves": ["", "U", "U'", "U2"], "maxAlgsPerRow": 6, "includeName": false, "includeImage": true, "selectionArrayKey": "3x3cmllselection", "timesArrayKey": "3x3cmllTimes"}

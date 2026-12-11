@@ -1,6 +1,6 @@
 name: Square-1 PBL Trainer
 puzzle: config/Square-1/puzzle.yaml
-destination: alggen/SQUARE-1/PBL
+destination: alggen/Square-1/PBL
 metadata:
   trainerTitle: Square-1 PBL Trainer
   preRotations:

@@ -1,7 +1,7 @@
 name: 5×5 LCE Trainer
 vis: config/5x5/Hoya/vis.yaml
 puzzle: config/5x5/puzzle.yaml
-destination: alggen/5X5/LCE
+destination: alggen/5x5/LCE
 metadata:
   trainerTitle: 5×5 LCE Trainer
   preRotations:
@@ -9,19 +9,33 @@ metadata:
   postRotations:
   - ''
   preMoves:
-  - ''
+  - U
+  - U'
+  - U2
   postMoves:
-  - ''
+  - U
+  - U'
+  - U2
   maxAlgsPerRow: 10
   includeName: false
   includeImage: true
   selectionArrayKey: 5x5lceselection
   timesArrayKey: 5x5lceTimes
 solver:
-  equivalences: ''
-  prune: 0
-  search: 0
-  subgroup: ''
+  equivalences: |
+    {DFR DRB DBL DLF URF UFL ULB UBR}
+    {UF2 UL2 UB2 UR2 BR2 FR2 FL2 BL2}
+    {UF1 UL1 UB1 UR1 BR1 FR1 FL1 BL1}
+    {UF UL UB UR BR FR FL BL}
+    {U1 U3 U5 U7 F1 F3 F5 F7}
+    {F2 F4 F6 F8 U2 U4 U6 U8}
+    1: DFR DRB DBL DLF URF UFL ULB UBR UF2 UL2 UB2 UR2 BR2 FR2 FL2 BL2 UF1 UL1 UB1 UR1 BR1 FR1 FL1 BL1 UF UL UB UR BR FR FL BL
+  prune: 10
+  search: 10
+  subgroup: | 
+    r R U F
+    l L U F
+    r R U l L
   pre_adjust: U
   post_adjust: U
 parser:

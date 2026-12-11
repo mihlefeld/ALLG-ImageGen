@@ -1,7 +1,7 @@
 name: Megaminx OLL Trainer
 vis: config/Megaminx/OLL/vis.yaml
 puzzle: config/Megaminx/puzzle.yaml
-destination: alggen/MEGAMINX/OLL
+destination: alggen/Megaminx/OLL
 metadata:
   trainerTitle: Megaminx OLL Trainer
   preRotations:
@@ -29,7 +29,6 @@ solver:
   equivalences: |-
     {UR UF UL UA UB}
     {URF UFL ULA UAB UBR}
-    1: URF UFL ULA UAB UBR
   prune: 7
   search: 6
   subgroup: R U F

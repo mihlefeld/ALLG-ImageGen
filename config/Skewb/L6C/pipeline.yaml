@@ -1,7 +1,7 @@
 name: Skewb L6C Trainer
 vis: config/Skewb/L2L/vis.yaml
 puzzle: config/Skewb/puzzle.yaml
-destination: alggen/SKEWB/L6C
+destination: alggen/Skewb/L6C
 metadata:
   trainerTitle: Skewb L6C Trainer
   preRotations:

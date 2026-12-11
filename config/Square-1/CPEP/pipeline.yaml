@@ -1,7 +1,7 @@
 name: Square-1 CPEP Trainer
 vis: config/Square-1/Full/vis.yaml
 puzzle: config/Square-1/puzzle.yaml
-destination: alggen/SQUARE-1/CPEP
+destination: alggen/Square-1/CPEP
 metadata:
   trainerTitle: Square-1 CPEP Trainer
   preRotations:

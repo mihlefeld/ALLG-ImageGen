@@ -1,7 +1,7 @@
 name: 3×3 ZBLS Trainer
 vis: config/3x3/ZBLS/vis.yaml
 puzzle: config/3x3/puzzle.yaml
-destination: alggen/3X3/ZBLS
+destination: alggen/3x3/ZBLS
 metadata:
   trainerTitle: 3×3 ZBLS Trainer
   preRotations:

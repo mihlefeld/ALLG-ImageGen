@@ -1,0 +1,1 @@
+{"trainerTitle": "OH PLL Trainer", "preRotations": [""], "postRotations": [""], "preMoves": ["", "U", "U'", "U2"], "postMoves": ["", "U", "U'", "U2"], "maxAlgsPerRow": 6, "includeName": true, "includeImage": true, "selectionArrayKey": "3x3ohpllselection", "timesArrayKey": "3x3ohpllTimes"}

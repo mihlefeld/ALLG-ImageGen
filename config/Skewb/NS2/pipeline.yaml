@@ -1,7 +1,7 @@
 name: Skewb Alg Trainer
 vis: config/Skewb/L2L/vis.yaml
 puzzle: config/Skewb/puzzle.yaml
-destination: alggen/SKEWB/NS2
+destination: alggen/Skewb/NS2
 metadata:
   trainerTitle: Skewb Alg Trainer
   preRotations:
@@ -38,6 +38,7 @@ metadata:
   timesArrayKey: skewbTimesArray
 solver:
   equivalences: ''
+  batching: none
   prune: 7
   search: 6
   subgroup: r l B b

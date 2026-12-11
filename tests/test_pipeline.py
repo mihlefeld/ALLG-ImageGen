@@ -73,6 +73,7 @@ class PipelineTest(unittest.TestCase):
         prepared = prepare_pipeline(self.config, self.cube, self.records)
 
         self.assertEqual(set(prepared.setups), {"A", "B"})
+        self.assertEqual(prepared.batch_input.batching, "auto")
         self.assertEqual(
             [subgroup.subgroup for subgroup in prepared.batch_input.subgroups],
             ["A B", "A"],
@@ -83,6 +84,18 @@ class PipelineTest(unittest.TestCase):
 
         with self.assertRaisesRegex(ValueError, "duplicate solver setup"):
             prepare_pipeline(self.config, self.cube, duplicate)
+
+    def test_prepares_solver_with_dynamic_batching_disabled(self) -> None:
+        config = self.config.model_copy(
+            update={
+                "solver": self.config.solver.model_copy(update={"batching": "none"})
+            }
+        )
+
+        prepared = prepare_pipeline(config, self.cube, self.records)
+
+        self.assertEqual(prepared.batch_input.batching, "none")
+        self.assertEqual(prepared.batch_input.to_worker_dict()["batching"], "none")
 
     def test_maps_reordered_batch_results_by_setup(self) -> None:
         prepared = prepare_pipeline(self.config, self.cube, self.records)
@@ -172,14 +185,49 @@ class PipelineTest(unittest.TestCase):
 
                 self.assertNotIn("u_move.json", build_outputs(prepared, result))
 
+    def test_build_outputs_warns_and_skips_failed_move_cycles(self) -> None:
+        visualizer = Visualizer.from_dict(
+            {
+                "colors": {
+                    "A": "red",
+                    "B": "blue",
+                    "C": "green",
+                },
+                "svg": "<svg><polygon fill='{{ 'ABC' | sticker_color_hex(0) }}'/></svg>",
+            },
+            {"name": "test", "def": "A: (ABC)\nB: (ABC)"},
+        )
+        result = BatchResult(
+            cases=[
+                CaseResult(index=0, case_num=1, setup="A", solutions=["A"]),
+                CaseResult(index=1, case_num=2, setup="B", solutions=["B"]),
+            ]
+        )
+        config = self.config.model_copy(
+            update={
+                "solver": self.config.solver.model_copy(
+                    update={"pre_adjust": "A", "post_adjust": "A"}
+                )
+            }
+        )
+        prepared = prepare_pipeline(config, self.cube, self.records, visualizer)
+
+        with patch.object(
+            visualizer,
+            "move_cycles",
+            side_effect=ValueError("move does not preserve the SVG sticker set"),
+        ):
+            with self.assertWarnsRegex(
+                RuntimeWarning,
+                "could not create u_move.json",
+            ):
+                outputs = build_outputs(prepared, result)
+
+        self.assertNotIn("u_move.json", outputs)
+
     def test_rejects_missing_unknown_and_repeated_solver_setups(self) -> None:
         prepared = prepare_pipeline(self.config, self.cube, self.records)
         bad_results = (
-            BatchResult(
-                cases=[
-                    CaseResult(index=0, case_num=1, setup="A", solutions=["A"])
-                ]
-            ),
             BatchResult(
                 cases=[
                     CaseResult(index=0, case_num=1, setup="A", solutions=["A"]),
@@ -198,6 +246,34 @@ class PipelineTest(unittest.TestCase):
             with self.subTest(result=result), self.assertRaises(ValueError):
                 build_outputs(prepared, result)
 
+    def test_exports_duplicate_case_placeholder_when_setup_is_missing(self) -> None:
+        prepared = prepare_pipeline(self.config, self.cube, self.records)
+        result = BatchResult(
+            cases=[
+                CaseResult(index=0, case_num=1, setup="A", solutions=["A"]),
+            ]
+        )
+
+        with self.assertWarnsRegex(
+            RuntimeWarning,
+            "solver omitted setups",
+        ):
+            outputs = build_outputs(prepared, result)
+
+        self.assertEqual(
+            outputs["scrambles.json"]["2"], ["error duplicate case"]
+        )
+        self.assertEqual(
+            outputs["algs_info.json"]["2"]["s"], "error duplicate case"
+        )
+        solver_cases = outputs["solver.json"]["cases"]
+        self.assertEqual(
+            solver_cases[-1]["setup"], "error duplicate case"
+        )
+        self.assertEqual(
+            solver_cases[-1]["solutions"], ["error duplicate case"]
+        )
+
     def test_exports_placeholder_when_case_has_no_solution(self) -> None:
         prepared = prepare_pipeline(self.config, self.cube, self.records)
         result = BatchResult(
@@ -210,13 +286,13 @@ class PipelineTest(unittest.TestCase):
         outputs = build_outputs(prepared, result)
 
         self.assertEqual(
-            outputs["scrambles.json"]["1"], ["error: no solution"]
+            outputs["scrambles.json"]["1"], ["error duplicate case"]
         )
         self.assertEqual(
-            outputs["algs_info.json"]["1"]["s"], "error: no solution"
+            outputs["algs_info.json"]["1"]["s"], "error duplicate case"
         )
         self.assertEqual(
-            outputs["scrambles.json"]["2"], ["error: no solution"]
+            outputs["scrambles.json"]["2"], ["error duplicate case"]
         )
 
     def test_solution_converters_preserve_legacy_transformations(self) -> None:

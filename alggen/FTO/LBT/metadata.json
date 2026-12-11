@@ -1,0 +1,1 @@
+{"trainerTitle": "FTO LBT Trainer", "preRotations": [""], "postRotations": [""], "preMoves": ["U", "U'"], "postMoves": ["U", "U'"], "maxAlgsPerRow": 8, "includeName": false, "includeImage": true, "selectionArrayKey": "ftolbtSelection.1", "timesArrayKey": "ftolbtTimesArray.1"}

@@ -1,0 +1,1 @@
+{"trainerTitle": "3x3 EFSP Trainer", "preRotations": [""], "postRotations": [""], "preMoves": ["U", "U'", "U2"], "postMoves": ["U", "U'", "U2"], "maxAlgsPerRow": 8, "includeName": false, "includeImage": true, "selectionArrayKey": "3x3efspSelection", "timesArrayKey": "3x3efspTimesArray"}

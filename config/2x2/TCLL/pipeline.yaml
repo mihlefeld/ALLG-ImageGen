@@ -1,7 +1,7 @@
 name: 2×2 TCLL Trainer
 vis: config/2x2/LL/vis.yaml
 puzzle: config/2x2/puzzle.yaml
-destination: alggen/2X2/TCLL
+destination: alggen/2x2/TCLL
 metadata:
   trainerTitle: 2×2 TCLL Trainer
   preRotations:

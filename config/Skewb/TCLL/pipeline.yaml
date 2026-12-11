@@ -1,7 +1,7 @@
 name: Skewb TCLL Trainer
 vis: config/Skewb/L2L/vis.yaml
 puzzle: config/Skewb/puzzle.yaml
-destination: alggen/SKEWB/TCLL
+destination: alggen/Skewb/TCLL
 metadata:
   trainerTitle: Skewb TCLL Trainer
   preRotations:
@@ -38,6 +38,7 @@ metadata:
   timesArrayKey: skewbtcll2TimesArray
 solver:
   equivalences: ''
+  batching: none
   prune: 7
   search: 6
   subgroup: r l B b

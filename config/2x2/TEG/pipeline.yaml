@@ -1,7 +1,7 @@
 name: 2×2 TEG Trainer
 vis: config/2x2/LL/vis.yaml
 puzzle: config/2x2/puzzle.yaml
-destination: alggen/2X2/TEG
+destination: alggen/2x2/TEG
 metadata:
   trainerTitle: 2×2 TEG Trainer
   preRotations:

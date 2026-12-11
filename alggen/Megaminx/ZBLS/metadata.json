@@ -1,0 +1,1 @@
+{"trainerTitle": "Megaminx ZBLS Trainer", "preRotations": [""], "postRotations": [""], "preMoves": ["", "U", "U'", "U2", "U2'"], "postMoves": ["", "U", "U'", "U2", "U2'"], "maxAlgsPerRow": 8, "includeName": false, "includeImage": true, "selectionArrayKey": "megazblSelection", "timesArrayKey": "megazblTimesArray"}

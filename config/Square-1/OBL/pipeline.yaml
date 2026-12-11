@@ -1,7 +1,7 @@
 name: Square-1 OBL Trainer
 vis: config/Square-1/OBL/vis.yaml
 puzzle: config/Square-1/puzzle.yaml
-destination: alggen/SQUARE-1/OBL
+destination: alggen/Square-1/OBL
 metadata:
   trainerTitle: Square-1 OBL Trainer
   preRotations:
