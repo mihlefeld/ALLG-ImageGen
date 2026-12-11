@@ -2,6 +2,7 @@ import json
 import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from unittest.mock import patch
 
 from cubevis.cube import Cube
 from cubevis.output import convert_solution
@@ -212,6 +213,137 @@ class PipelineTest(unittest.TestCase):
                 },
             )
             self.assertFalse((destination / "selected_algsets.json").exists())
+
+    def test_missing_mode_solves_only_empty_cases(self) -> None:
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "cube.yaml").write_text(
+                "name: test\ndef: |\n  A: (ABC ABD)\n  B: (ABC ABE)\n",
+                encoding="utf-8",
+            )
+            (root / "algs.csv").write_text(
+                "Algset,Group,Name,Algs\n"
+                "set,group,one,A\n"
+                "set,group,two,B\n",
+                encoding="utf-8",
+            )
+            config = self.config.model_dump(mode="json")
+            config["puzzle"] = str(root / "cube.yaml")
+            config["parser"]["source_path"] = str(root / "algs.csv")
+            entry = root / "pipeline.yaml"
+            entry.write_text(json.dumps(config), encoding="utf-8")
+            destination = root / "output"
+            destination.mkdir()
+            existing = BatchResult(
+                num_states=2,
+                cases=[
+                    CaseResult(0, 1, "A", ["A B"]),
+                    CaseResult(1, 2, "B", []),
+                ],
+            )
+            (destination / "solver.json").write_text(
+                json.dumps(existing.to_dict()), encoding="utf-8"
+            )
+            received_solves: list[str] = []
+
+            def runner(batch_input, **_kwargs):
+                received_solves.append(batch_input.solve)
+                return BatchResult(
+                    cases=[
+                        CaseResult(0, 1, "B", ["B A"]),
+                    ]
+                )
+
+            run_pipeline(
+                entry,
+                destination,
+                runner=runner,
+                solver_json_mode="missing",
+            )
+
+            self.assertEqual(len(received_solves), 1)
+            self.assertIn("B", received_solves[0])
+            self.assertNotIn("A", received_solves[0])
+            merged = json.loads((destination / "solver.json").read_text())
+            self.assertEqual(
+                [case["solutions"] for case in merged["cases"]],
+                [["A B"], ["B A"]],
+            )
+
+    def test_prompt_defaults_to_missing_and_skips_solver_if_nothing_is_missing(
+        self,
+    ) -> None:
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "cube.yaml").write_text(
+                "name: test\ndef: |\n  A: (ABC ABD)\n  B: (ABC ABE)\n",
+                encoding="utf-8",
+            )
+            (root / "algs.csv").write_text(
+                "Algset,Group,Name,Algs\n"
+                "set,group,one,A\n"
+                "set,group,two,B\n",
+                encoding="utf-8",
+            )
+            config = self.config.model_dump(mode="json")
+            config["puzzle"] = str(root / "cube.yaml")
+            config["parser"]["source_path"] = str(root / "algs.csv")
+            entry = root / "pipeline.yaml"
+            entry.write_text(json.dumps(config), encoding="utf-8")
+            destination = root / "output"
+            destination.mkdir()
+            original_json = json.dumps(
+                BatchResult(
+                    num_states=2,
+                    cases=[
+                        CaseResult(0, 1, "A", ["A B"]),
+                        CaseResult(1, 2, "B", ["B A"]),
+                    ],
+                ).to_dict()
+            )
+            solver_json = destination / "solver.json"
+            solver_json.write_text(original_json, encoding="utf-8")
+
+            def unexpected_runner(*_args, **_kwargs):
+                self.fail("solver should not run when every case has solutions")
+
+            with patch("cubevis.pipeline.Prompt.ask", return_value="m") as prompt:
+                run_pipeline(entry, destination, runner=unexpected_runner)
+
+            prompt.assert_called_once()
+            self.assertEqual(prompt.call_args.kwargs["default"], "m")
+            self.assertEqual(solver_json.read_text(encoding="utf-8"), original_json)
+
+            with patch("cubevis.pipeline.Prompt.ask") as prompt:
+                run_pipeline(
+                    entry,
+                    destination,
+                    runner=unexpected_runner,
+                    solver_json_mode="skip",
+                )
+            prompt.assert_not_called()
+            self.assertEqual(solver_json.read_text(encoding="utf-8"), original_json)
+
+            full_solves: list[str] = []
+
+            def full_runner(batch_input, **_kwargs):
+                full_solves.append(batch_input.solve)
+                return BatchResult(
+                    cases=[
+                        CaseResult(0, 1, "A", ["A B"]),
+                        CaseResult(1, 2, "B", ["B A"]),
+                    ]
+                )
+
+            run_pipeline(
+                entry,
+                destination,
+                runner=full_runner,
+                solver_json_mode="full",
+            )
+            self.assertEqual(len(full_solves), 1)
+            self.assertIn("A", full_solves[0])
+            self.assertIn("B", full_solves[0])
 
 
 if __name__ == "__main__":

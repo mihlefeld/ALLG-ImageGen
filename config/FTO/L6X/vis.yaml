@@ -11,28 +11,33 @@ colors:
 piece_overrides: {}
 svg: |
   <svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
-      <polygon fill="#222" points="179.2 75.9 205.7 176.3 291.8 26.7" />
-      <polygon fill="{{ 'WP' | sticker_color_hex(1) }}"   points="95.6 221.3 115.3 333.4 201.2 184.1" />
-      <polygon fill="#222" points="12.2 366.4 25.2 490 110.8 341.2" />
-      <polygon fill="{{ 'P2' | sticker_color_hex(0) }}"   points="13.4 362 112 336.5 92.5 224.4" />
-      <polygon fill="{{ 'P1' | sticker_color_hex(0) }}"   points="96.7 217.1 202.2 179.6 176 79.1" />
-      <polygon fill="#222" points="391.1 497.4 467.2 574.4 564.9 497.9" />
-      <polygon fill="{{ 'R2' | sticker_color_hex(0) }}"   points="386.5 498.9 302.7 575 462.8 575.6" />
-      <polygon fill="{{ 'R1' | sticker_color_hex(0) }}"   points="205.1 498.4 135.2 574.3 294.3 574.9" />
-      <polygon fill="{{ 'WR' | sticker_color_hex(1) }}"   points="298.4 573.7 382 497.4 209.4 496.9" />
-      <polygon fill="#222" points="130.7 573 200.3 496.9 28.8 496.5" />
-      <polygon fill="#222" points="587.6 366.6 481.5 341.2 568.6 491.4" />
-      <polygon fill="{{ 'B1' | sticker_color_hex(0) }}"   points="505.9 223.5 480.5 336.4 586.5 362.1" />
-      <polygon fill="{{ 'B2' | sticker_color_hex(0) }}"   points="421.4 78 389.3 179.1 501.7 216.2" />
-      <polygon fill="{{ 'WB' | sticker_color_hex(1) }}"   points="502.7 220.4 390.2 183.6 477 333.3" />
-      <polygon fill="#222" points="418.1 74.8 299.3 26.7 385.7 175.7" />
-      <polygon fill="#222" points="478 343.3 391.2 493.3 565.2 493.8" />
-      <polygon fill="{{ 'WR' | sticker_color_hex(0) }}"   points="295.5 343.3 209.2 492.9 382.1 493.3" />
-      <polygon fill="#222" points="114.2 343.3 28.4 492.4 200.2 492.8" />
-      <polygon fill="{{ 'WB' | sticker_color_hex(0) }}"   points="300.1 335.4 473.4 335.4 386.6 185.5" />
-      <polygon fill="{{ 'WP' | sticker_color_hex(0) }}"   points="118.7 335.5 291 335.4 204.7 186.1" />
-      <polygon fill="#222" points="209.3 178.2 382 177.7 295.5 28.4" />
-      <polygon fill="{{ 'W2' | sticker_color_hex(0) }}"   points="386.6 490.7 473.4 340.7 300.1 340.7" />
-      <polygon fill="{{ 'W3' | sticker_color_hex(0) }}"   points="204.7 490.2 291 340.7 118.7 340.7" />
-      <polygon fill="{{ 'W1' | sticker_color_hex(0) }}"   points="295.5 332.8 382 182.9 209.3 183.4" />
+      <polygon fill="#000" stroke="#000" stroke-width="12" stroke-linejoin="round" points="295.5 27.3 177.6 77.5 94.9 220.9 12.8 364.2 27.5 493 132.9 573.6 298.5 574.5 465 575 566.2 494.4 587 364.4 503.4 220 419.8 76.4" />      <path fill="none" stroke="#000" stroke-width="5" stroke-linejoin="round" d="M477.3,338.4L386.6,495.2L566.2,494.4ZM295.5,338.1L204.8,494.7L386.6,495.2ZM115,338.4L27.5,493L204.8,494.7ZM295.5,338.1L477.3,338.4L386,180.8ZM115,338.4L295.5,338.1L205.4,181.3ZM205.4,181.3L386,180.8L295.5,27.3ZM386.6,495.2L477.3,338.4L295.5,338.1ZM204.8,494.7L295.5,338.1L115,338.4ZM295.5,338.1L386,180.8L205.4,181.3Z"/>
+      <polygon fill="#222" points="177.6 77.5 205.4 181.3 295.5 27.3" />
+      <polygon fill="{{ 'WP' | sticker_color_hex(1) }}"   points="94.9 220.9 115 338.4 205.4 181.3" />
+      <polygon fill="#222" points="12.8 364.2 27.5 493 115 338.4" />
+      <polygon fill="{{ 'P2' | sticker_color_hex(0) }}"   points="12.8 364.2 115 338.4 94.9 220.9" />
+      <polygon fill="{{ 'P1' | sticker_color_hex(0) }}"   points="94.9 220.9 205.4 181.3 177.6 77.5" />
+      <polygon fill="#222" points="386.6 495.2 465 575 566.2 494.4" />
+      <polygon fill="{{ 'R2' | sticker_color_hex(0) }}"   points="386.6 495.2 298.5 574.5 465 575" />
+      <polygon fill="{{ 'R1' | sticker_color_hex(0) }}"   points="204.8 494.7 132.9 573.6 298.5 574.5" />
+      <polygon fill="{{ 'WR' | sticker_color_hex(1) }}"   points="298.5 574.5 386.6 495.2 204.8 494.7" />
+      <polygon fill="#222" points="132.9 573.6 204.8 494.7 27.5 493" />
+      <polygon fill="#222" points="587 364.4 477.3 338.4 566.2 494.4" />
+      <polygon fill="{{ 'B1' | sticker_color_hex(0) }}"   points="503.4 220 477.3 338.4 587 364.4" />
+      <polygon fill="{{ 'B2' | sticker_color_hex(0) }}"   points="419.8 76.4 386 180.8 503.4 220" />
+      <polygon fill="{{ 'WB' | sticker_color_hex(1) }}"   points="503.4 220 386 180.8 477.3 338.4" />
+      <polygon fill="#222" points="419.8 76.4 295.5 27.3 386 180.8" />
+      <polygon fill="#222" points="477.3 338.4 386.6 495.2 566.2 494.4" />
+      <polygon fill="{{ 'WR' | sticker_color_hex(0) }}"   points="295.5 338.1 204.8 494.7 386.6 495.2" />
+      <polygon fill="#222" points="115 338.4 27.5 493 204.8 494.7" />
+      <polygon fill="{{ 'WB' | sticker_color_hex(0) }}"   points="295.5 338.1 477.3 338.4 386 180.8" />
+      <polygon fill="{{ 'WP' | sticker_color_hex(0) }}"   points="115 338.4 295.5 338.1 205.4 181.3" />
+      <polygon fill="#222" points="205.4 181.3 386 180.8 295.5 27.3" />
+      <polygon fill="{{ 'W2' | sticker_color_hex(0) }}"   points="386.6 495.2 477.3 338.4 295.5 338.1" />
+      <polygon fill="{{ 'W3' | sticker_color_hex(0) }}"   points="204.8 494.7 295.5 338.1 115 338.4" />
+      <polygon fill="{{ 'W1' | sticker_color_hex(0) }}"   points="295.5 338.1 386 180.8 205.4 181.3" />
+      <path fill="none" stroke="#000" stroke-width="4" stroke-linejoin="round" d="M177.6,77.5L205.4,181.3L295.5,27.3ZM94.9,220.9L115,338.4L205.4,181.3ZM12.8,364.2L27.5,493L115,338.4ZM12.8,364.2L115,338.4L94.9,220.9ZM94.9,220.9L205.4,181.3L177.6,77.5Z"/>
+      <path fill="none" stroke="#000" stroke-width="4" stroke-linejoin="round" d="M386.6,495.2L465,575L566.2,494.4ZM386.6,495.2L298.5,574.5L465,575ZM204.8,494.7L132.9,573.6L298.5,574.5ZM298.5,574.5L386.6,495.2L204.8,494.7ZM132.9,573.6L204.8,494.7L27.5,493Z"/>
+      <path fill="none" stroke="#000" stroke-width="4" stroke-linejoin="round" d="M587,364.4L477.3,338.4L566.2,494.4ZM503.4,220L477.3,338.4L587,364.4ZM419.8,76.4L386,180.8L503.4,220ZM503.4,220L386,180.8L477.3,338.4ZM419.8,76.4L295.5,27.3L386,180.8Z"/>
+      <path fill="none" stroke="#000" stroke-width="4" stroke-linejoin="round" d="M477.3,338.4L386.6,495.2L566.2,494.4ZM295.5,338.1L204.8,494.7L386.6,495.2ZM115,338.4L27.5,493L204.8,494.7ZM295.5,338.1L477.3,338.4L386,180.8ZM115,338.4L295.5,338.1L205.4,181.3ZM205.4,181.3L386,180.8L295.5,27.3ZM386.6,495.2L477.3,338.4L295.5,338.1ZM204.8,494.7L295.5,338.1L115,338.4ZM295.5,338.1L386,180.8L205.4,181.3Z"/>
   </svg>

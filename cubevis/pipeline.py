@@ -2,12 +2,13 @@ import json
 import re
 import tempfile
 from collections.abc import Callable
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from pathlib import Path
-from typing import Any
+from typing import Any, Literal
 
 import yaml
 from pydantic import BaseModel, ConfigDict, Field, field_validator
+from rich.prompt import Prompt
 
 from cubevis.cube import Cube
 from cubevis.output import convert_solution, solution_converter_names
@@ -15,6 +16,7 @@ from cubevis.parse import ParsedRecord, Parser, ParserConfig
 from cubevis.solver.solver import (
     BatchInput,
     BatchResult,
+    CaseResult,
     SubgroupSpec,
     run_batch,
 )
@@ -100,6 +102,7 @@ class PipelineResult:
 
 
 SolverRunner = Callable[..., BatchResult]
+SolverJsonMode = Literal["full", "missing", "skip"]
 
 
 def run_pipeline(
@@ -108,6 +111,7 @@ def run_pipeline(
     *,
     runner: SolverRunner = run_batch,
     node_path: Path = Path("node"),
+    solver_json_mode: SolverJsonMode | None = None,
 ) -> PipelineResult:
     entry = Path(entry_path)
     data = _load_yaml_mapping(entry)
@@ -121,11 +125,138 @@ def run_pipeline(
     )
     parser = Parser(cube, config.parser, visualizer, base_path)
     prepared = prepare_pipeline(config, cube, parser.parse())
-    solver_result = runner(prepared.batch_input, node_path=node_path)
-    outputs = build_outputs(prepared, solver_result)
+    if solver_json_mode not in (None, "full", "missing", "skip"):
+        raise ValueError(f"unknown solver.json mode: {solver_json_mode!r}")
+
     destination_path = Path(destination)
-    output_paths = _write_outputs(destination_path, outputs)
+    solver_json_path = destination_path / "solver.json"
+    preserve_solver_json = False
+    if solver_json_path.is_file():
+        mode = solver_json_mode or _prompt_solver_json_mode()
+        if mode == "skip":
+            existing_result = _load_solver_result(solver_json_path)
+            solver_result = existing_result
+            preserve_solver_json = True
+        elif mode == "missing":
+            existing_result = _load_solver_result(solver_json_path)
+            missing_setups = _missing_setups(prepared, existing_result)
+            if missing_setups:
+                missing_input = replace(
+                    prepared.batch_input,
+                    solve="[\n" + ",\n".join(missing_setups) + "\n]",
+                )
+                generated_result = runner(missing_input, node_path=node_path)
+                solver_result = _merge_solver_results(
+                    prepared, existing_result, generated_result, missing_setups
+                )
+            else:
+                solver_result = existing_result
+                preserve_solver_json = True
+        else:
+            solver_result = runner(prepared.batch_input, node_path=node_path)
+    else:
+        solver_result = runner(prepared.batch_input, node_path=node_path)
+
+    outputs = build_outputs(prepared, solver_result)
+    output_paths = _write_outputs(
+        destination_path, outputs, preserve_solver_json=preserve_solver_json
+    )
     return PipelineResult(destination_path, len(prepared.records), output_paths)
+
+
+def _prompt_solver_json_mode() -> SolverJsonMode:
+    answer = Prompt.ask(
+        "solver.json already exists: [f]ull regeneration, "
+        "[m]issing cases only, [s]kip",
+        choices=["f", "m", "s"],
+        default="m",
+    )
+    if answer == "f":
+        return "full"
+    if answer == "s":
+        return "skip"
+    return "missing"
+
+
+def _load_solver_result(path: Path) -> BatchResult:
+    data = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(data, dict) or not isinstance(data.get("cases"), list):
+        raise ValueError(f"invalid solver.json structure: {path}")
+    try:
+        return BatchResult(
+            num_states=data.get("num_states"),
+            cases=[CaseResult(**case) for case in data["cases"]],
+            move_weights=data.get("move_weights", {}),
+            errors=data.get("errors", []),
+            bfs_progress=data.get("bfs_progress", []),
+        )
+    except TypeError as error:
+        raise ValueError(f"invalid solver.json structure: {path}") from error
+
+
+def _missing_setups(
+    prepared: PreparedPipeline, existing_result: BatchResult
+) -> list[str]:
+    existing_by_setup: dict[str, CaseResult] = {}
+    expected_setups = set(prepared.setups)
+    for case in existing_result.cases:
+        if case.setup not in expected_setups:
+            raise ValueError(f"solver.json contains unknown setup: {case.setup!r}")
+        if case.setup in existing_by_setup:
+            raise ValueError(
+                f"solver.json contains setup more than once: {case.setup!r}"
+            )
+        existing_by_setup[case.setup] = case
+    return [
+        setup
+        for setup in prepared.setups
+        if setup not in existing_by_setup or not existing_by_setup[setup].solutions
+    ]
+
+
+def _merge_solver_results(
+    prepared: PreparedPipeline,
+    existing_result: BatchResult,
+    generated_result: BatchResult,
+    missing_setups: list[str],
+) -> BatchResult:
+    generated_by_setup: dict[str, CaseResult] = {}
+    expected_missing = set(missing_setups)
+    for case in generated_result.cases:
+        if case.setup not in expected_missing:
+            raise ValueError(
+                f"solver returned unexpected setup while filling missing cases: "
+                f"{case.setup!r}"
+            )
+        if case.setup in generated_by_setup:
+            raise ValueError(f"solver returned setup more than once: {case.setup!r}")
+        generated_by_setup[case.setup] = case
+    omitted = expected_missing - generated_by_setup.keys()
+    if omitted:
+        raise ValueError(f"solver omitted setups: {sorted(omitted)!r}")
+
+    cases_by_setup = {case.setup: case for case in existing_result.cases}
+    cases_by_setup.update(generated_by_setup)
+    cases = [
+        CaseResult(
+            index=case_id - 1,
+            case_num=case_id,
+            setup=setup,
+            solutions=cases_by_setup[setup].solutions,
+        )
+        for setup, case_id in prepared.setups.items()
+    ]
+    return BatchResult(
+        num_states=(
+            existing_result.num_states
+            if existing_result.num_states is not None
+            else generated_result.num_states
+        ),
+        cases=cases,
+        move_weights=existing_result.move_weights or generated_result.move_weights,
+        errors=existing_result.errors + generated_result.errors,
+        bfs_progress=existing_result.bfs_progress + generated_result.bfs_progress,
+    )
 
 
 def prepare_pipeline(
@@ -261,12 +392,20 @@ def _resolve(base_path: Path, path: str) -> Path:
     return resolved if resolved.is_absolute() else base_path / resolved
 
 
-def _write_outputs(destination: Path, outputs: dict[str, Any]) -> tuple[Path, ...]:
+def _write_outputs(
+    destination: Path,
+    outputs: dict[str, Any],
+    *,
+    preserve_solver_json: bool = False,
+) -> tuple[Path, ...]:
     destination.mkdir(parents=True, exist_ok=True)
     (destination / "selected_algsets.json").unlink(missing_ok=True)
     written: list[Path] = []
     for filename, value in outputs.items():
         target = destination / filename
+        if filename == "solver.json" and preserve_solver_json:
+            written.append(target)
+            continue
         with tempfile.NamedTemporaryFile(
             mode="w",
             encoding="utf-8",
